@@ -1,12 +1,12 @@
 # Maintaining
 
-`.github/workflows/changelog.yml` runs at 00:15 UTC. It summarizes the previous UTC day's merged pull requests into `entries/<year>/<date>.md` and rebuilds the README from the latest 14 days. Days with nothing user-facing get no entry.
+`.github/workflows/changelog.yml` runs at 05:15 UTC, just after midnight Eastern (GitHub often starts it hours late). It summarizes the previous day's merged pull requests, midnight to midnight US Eastern, into `entries/<year>/<date>.md` and rebuilds the README from the latest 14 days. Days with nothing user-facing get no entry.
 
 `feed/` is the same entries as JSON for the web app's changelog page: one file per month (`feed/2026-10.json`, newest day first) and `feed/index.json` listing the months, a hash of each month file, and the sections in use. Panels cache a month under its hash, so a redone day reaches them within about 15 minutes. Both are rebuilt from `entries/` on every run, so only the month that changed shows a diff.
 
 Editing or deleting an entry by hand is fine: `.github/workflows/rebuild.yml` rebuilds `feed/` and the README on any push that touches `entries/`. `npm run rebuild` does the same locally.
 
-To redo a day, run the workflow by hand with a `date`. It overwrites that day's entry.
+To redo a day, run the workflow by hand with a `date`. It overwrites that day's entry. Days through 2026-11-28 were written on UTC days, so redoing one shifts its window by four or five hours and can repeat or lose changes from its neighbors.
 
 ## Sections
 
