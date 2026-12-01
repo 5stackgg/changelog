@@ -2,6 +2,98 @@
   "month": "2026-11",
   "days": [
     {
+      "date": "2026-11-30",
+      "summary": "Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime, and files and GIFs in match chat.",
+      "sections": {
+        "new": [
+          {
+            "area": "Matches",
+            "text": "With Pause at Halftime on, the match pauses at halftime and before each overtime until both teams type .r. Admins can end the break early, and organizers no longer get a Map Paused alert for these breaks."
+          },
+          {
+            "area": "Matches",
+            "text": "Match chat and team match chat accept files and GIFs. In game, these show as a short tag after the message text."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "5Stack Studio lets you produce a show for a tournament or match from one place, under a tournament's Manage › Studios or a match's Streams tab. It includes a producer desk with scenes, replays and graphics, a caster room with camera and talk-back, delayed feeds for co-streamers, and restreaming to Twitch, YouTube or any RTMP service."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "Admins can delete a public server season from its Edit Seasons dialog. Deleting any season that has already started now asks you to type its name."
+          },
+          {
+            "area": "Game servers",
+            "text": "The Cookies plugin is available to install, so Retakes can keep each player's loadout preferences."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Panels with NVIDIA GPU nodes can run 5Stack Studio's program output. The needed security profiles are installed on those nodes automatically."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matchmaking",
+            "text": "Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking."
+          },
+          {
+            "area": "Matches",
+            "text": "When a tactical timeout or resume is refused, the message says who the match's settings allow. Spectators can no longer use a team's tactical timeout, and coaches can call one for their own side."
+          },
+          {
+            "area": "Notifications",
+            "text": "The match found notification arrives in the language you use on the site instead of always in English."
+          },
+          {
+            "area": "Game servers",
+            "text": "The custom plugin install path explains where a plugin zipped as its own folder goes. If such a plugin fails to install, the error message now suggests the right layout."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matchmaking",
+            "text": "After a draft, players again have one minute to check in. After that, the host can swap in a backup or remove a no-show."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "Editing a quick-hosted draft room keeps its timeout settings, so players no longer lose tactical and technical timeouts when a change is saved."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "Matchmaking and draft room matches let captains and coaches call tactical timeouts by default."
+          },
+          {
+            "area": "Matches",
+            "text": "Wingman and Duel matches keep their full overtime money instead of being capped at 8000."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "A live stream follows the match to the next map of a series instead of staying on the previous map or the main menu."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "A highlight whose last kill ends the match keeps its full ending instead of cutting off right after the kill."
+          },
+          {
+            "area": "Game servers",
+            "text": "A player who isn't allowed onto a server is kicked with the reason, instead of their game retrying the connection forever."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "The Discord Activity no longer gets stuck on its loading screen on self-hosted panels."
+          },
+          {
+            "area": "General",
+            "text": "Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted."
+          },
+          {
+            "area": "General",
+            "text": "The privacy page now explains that GIF images load directly from GIPHY for everyone who sees them, not only for the person searching."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-11-28",
       "summary": "Today brings 10-man tables, a #play lobby and region channels to the Discord add-on, plus a fix for match maps ending a round short.",
       "sections": {
