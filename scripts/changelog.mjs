@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import { AREAS } from "./areas.mjs";
+import { dayRange, previousDay } from "./days.mjs";
 import { writeFeed, writeReadme } from "./feed.mjs";
 import { blocklist, finalize, sanitize } from "./redact.mjs";
 
@@ -67,12 +68,6 @@ ${AREAS.map(({ name, covers }) => `  - ${name}: ${covers}`).join("\n")}
 - Present tense, one or two plain sentences per entry, no hype, no emoji, no nested lists.
 - If nothing is worth telling users, reply with exactly ${NOTHING}.`;
 
-function previousDay() {
-  const date = new Date();
-  date.setUTCDate(date.getUTCDate() - 1);
-  return date.toISOString().slice(0, 10);
-}
-
 function parseArgs(argv) {
   const dateIndex = argv.indexOf("--date");
   const date = (dateIndex >= 0 ? argv[dateIndex + 1] : process.env.DATE) || previousDay();
@@ -114,7 +109,8 @@ async function mergedPullRequests(date) {
       }
     }
   }`;
-  const q = `org:${ORG} is:pr is:merged base:main merged:${date}T00:00:00Z..${date}T23:59:59Z`;
+  const { start, end } = dayRange(date);
+  const q = `org:${ORG} is:pr is:merged base:main merged:${start}..${end}`;
 
   const pulls = [];
   let after = null;
