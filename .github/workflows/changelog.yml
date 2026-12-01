@@ -2,11 +2,12 @@ name: Changelog
 
 on:
   schedule:
-    - cron: "15 0 * * *"
+    # 00:15 Eastern in winter and 01:15 in summer, so the day is always over.
+    - cron: "15 5 * * *"
   workflow_dispatch:
     inputs:
       date:
-        description: Day to summarize, YYYY-MM-DD in UTC. Defaults to yesterday.
+        description: Day to summarize, YYYY-MM-DD in US Eastern time. Defaults to yesterday.
         required: false
 
 permissions:
