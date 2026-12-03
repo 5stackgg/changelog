@@ -1,0 +1,69 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "summary": "Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.",
+      "sections": {
+        "new": [
+          {
+            "area": "Matchmaking",
+            "text": "Hosts and staff can close a Discord Activity room with Close room. It asks first when others are inside, and isn't available during a match or on permanent tables."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matchmaking",
+            "text": "Join from the #play channel opens the table or room right in the Activity and seats you as soon as you're in its voice channel. It shows \"You're in {name} · seat {n}\", and Back to lobby keeps your seat."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "Rooms you host or sit in now show Your room and Go to room instead of Join, and hosting takes one Open button with a single line of instructions."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "The Discord Activity uses the site's smooth transitions between states and stays usable in small windows, with the main action always reachable and no sideways scrolling."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Caster status lines, the \"Talking to you\" badge, the caster room banner and output labels in Studio keep the same size in every state and language. Rows no longer jump when a caster goes on or off air."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matchmaking",
+            "text": "Lobbies and voice parties are no longer left open when several members leave at once, and closing one of two open Activities no longer drops you."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "You can no longer join your own room or a table you already sit at. A host's unused empty room now closes when they move elsewhere."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Starting a Studio show no longer fails when a match broadcast is already using the node's hardware encoder, and a show never keeps a broadcast from starting. When hardware encoding isn't available, the show encodes on the CPU and the producer desk shows \"Encoding on CPU\"."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The Studio home and the producer desk's caster list no longer stay stuck loading. Slow sections now say they are still loading, and real errors show in red."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Matches without a name, such as LAN matches, are now named by their teams in the Studio match picker, producer desk and caster room."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The match page's Streams tab no longer plays a second copy of the stream. It now lists the streams and live player POVs, and dragging a stream to reorder it works again."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "The backups count shows how many are used out of your limit. An empty backup list no longer reads as full."
+          }
+        ]
+      }
+    }
+  ]
+}

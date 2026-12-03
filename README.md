@@ -2,6 +2,29 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Wednesday, December 2, 2026
+
+Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.
+
+### Matchmaking
+- **New:** Hosts and staff can close a Discord Activity room with Close room. It asks first when others are inside, and isn't available during a match or on permanent tables.
+- **Improved:** Join from the #play channel opens the table or room right in the Activity and seats you as soon as you're in its voice channel. It shows "You're in {name} · seat {n}", and Back to lobby keeps your seat.
+- **Improved:** Rooms you host or sit in now show Your room and Go to room instead of Join, and hosting takes one Open button with a single line of instructions.
+- **Improved:** The Discord Activity uses the site's smooth transitions between states and stays usable in small windows, with the main action always reachable and no sideways scrolling.
+- **Fixed:** Lobbies and voice parties are no longer left open when several members leave at once, and closing one of two open Activities no longer drops you.
+- **Fixed:** You can no longer join your own room or a table you already sit at. A host's unused empty room now closes when they move elsewhere.
+
+### Streams & Highlights
+- **Improved:** Caster status lines, the "Talking to you" badge, the caster room banner and output labels in Studio keep the same size in every state and language. Rows no longer jump when a caster goes on or off air.
+- **Fixed:** Starting a Studio show no longer fails when a match broadcast is already using the node's hardware encoder, and a show never keeps a broadcast from starting. When hardware encoding isn't available, the show encodes on the CPU and the producer desk shows "Encoding on CPU".
+- **Fixed:** The Studio home and the producer desk's caster list no longer stay stuck loading. Slow sections now say they are still loading, and real errors show in red.
+- **Fixed:** Matches without a name, such as LAN matches, are now named by their teams in the Studio match picker, producer desk and caster room.
+- **Fixed:** The match page's Streams tab no longer plays a second copy of the stream. It now lists the streams and live player POVs, and dragging a stream to reorder it works again.
+
+### Self-hosting
+- **Fixed:** After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them.
+- **Fixed:** The backups count shows how many are used out of your limit. An empty backup list no longer reads as full.
+
 ## Monday, November 30, 2026
 
 Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime, and files and GIFs in match chat.
@@ -495,37 +518,5 @@ Events get a full-screen media viewer and clearer tabs, highlights can be filter
 ### General
 - **Fixed:** A panel's own logo on the welcome page now shows in full instead of being cropped by rounded corners.
 - **Fixed:** Link share cards no longer show the default title for several minutes after the panel's settings briefly fail to load.
-
-## Sunday, November 15, 2026
-
-Titles are now earned through challenges, Rokkan's reports move to the coach hub, the moderation Done tab groups each close into one row, and several settings saves are more reliable.
-
-### Matches
-- **Fixed:** The match settings form no longer says "Match Updated" when nothing was saved, such as after you stop being an organizer. It now shows "You don't have permission to do this." and keeps your unsaved changes, and a refused save shows one error message instead of two.
-
-### Tournaments
-- **Fixed:** Adding a stage with its own match settings, or creating a league season, now saves in one step. An interrupted save no longer leaves a half-finished setup or creates a duplicate stage or season.
-- **Fixed:** Saving a stage's settings now tells you when nothing was saved and shows a single error when a save is refused. A scheduled stage match also keeps its settings when the stage is switched back to the tournament's settings at the same moment.
-
-### Utility
-- **Fixed:** A practice session that fails to start no longer leaves a stuck match behind.
-
-### Coach
-- **Improved:** Scouting reports and weekly progress reports now live in the coach hub instead of the notification bell. The Coach badge counts unopened scouting reports and updates live, and the New tab lists them.
-
-### Demos & Replays
-- **Fixed:** Demos now upload for matches that went quiet for a while and were then forfeited or given a winner by hand.
-
-### Career
-- **New:** Titles in the Locker are now earned through challenges in rated 5Stack Competitive matches with ten rated players, and each title shows the challenge that earns it where its price used to be. Stacks already spent on titles are refunded, titles you have already earned through past matches are granted, and level titles and Champion are unchanged.
-
-### Notifications
-- **Improved:** The "Match Stats Ready" notification is retired, and existing ones are removed from the bell.
-
-### Moderation
-- **New:** The Done tab lists each close as one row, so a spammer cleared in one click shows as a single entry. Each row shows the player, category, room, outcome, moderator and note, and Show Messages opens the close's lines with repeats folded together.
-
-### General
-- **Fixed:** At the end of a match, the fading scorebug in the header is no longer covered by the party pill as its Play button appears.
 
 Older days are in [entries](entries).

@@ -1,6 +1,11 @@
 {
   "months": [
     {
+      "month": "2026-12",
+      "days": 1,
+      "hash": "951d74ecea1c149c"
+    },
+    {
       "month": "2026-11",
       "days": 28,
       "hash": "e0fea9219d12a6f8"
