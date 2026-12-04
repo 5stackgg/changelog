@@ -2,6 +2,86 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-03",
+      "summary": "Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Discord, and an easier countdown control for producers.",
+      "sections": {
+        "new": [
+          {
+            "area": "Streams & Highlights",
+            "text": "Streams now use the built-in 5Stack HUD, with Cards and Photos layouts and 18 languages. A new HUD language setting applies to new streams and demos."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "A Make a HUD guide explains how to build your own HUD file, including its layout, styles, motion, translations and import errors."
+          },
+          {
+            "area": "General",
+            "text": "Discord play rooms and 10-Man tables get a pinned Open 5Stack button that launches the Activity. A table can also be given a region to become that region's 10-Man."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Streams & Highlights",
+            "text": "Settings › Broadcast HUDs labels each HUD by kind, previews the built-in HUDs, and lists the file, line and column of each problem when an import fails."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The broadcast deck highlights the HUD that is actually on air and shows whether it is loading, falling back or failing, and why."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Web HUDs stay in your library but can't be picked or set as the default yet. A stream set to one shows the 5Stack HUD and explains why."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The producer desk's countdown now has quick presets from 2 to 30 minutes plus Match start, and an hour-and-minute stepper. Times that have just passed are refused, and earlier times are set for tomorrow."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Running countdowns show on the Starting soon and Break cards, the Preview and Program monitors and the multiview, each with a button that clears the countdown without switching scenes."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Broadcasts now pick an idle GPU before a node where a Studio program is encoding on its CPU. Studio programs are also capped in how much CPU they use, so one can no longer take over a node."
+          },
+          {
+            "area": "General",
+            "text": "Settings › Discord appears right away, and each tile checks on its own with a Try Again option. It is now split into an overview plus Bot & server, Community and Play in Discord pages, and old links still work."
+          },
+          {
+            "area": "General",
+            "text": "Pressing Build Server Layout turns the preview into a live checklist of each step, ending with an Open in Discord link."
+          },
+          {
+            "area": "General",
+            "text": "The Discord bot keeps your renames, moves and permission changes to its categories and region channels. Old archive categories are combined into one \"5Stack Archive\"."
+          },
+          {
+            "area": "General",
+            "text": "Pings are removed from Discord registration, and the bot deletes its old ping roles."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Streams & Highlights",
+            "text": "Restarting a match's game streamer no longer reorders its stream links."
+          },
+          {
+            "area": "General",
+            "text": "Build Server Layout no longer gets stuck loading. It always finishes or says why it couldn't."
+          },
+          {
+            "area": "General",
+            "text": "The Discord bot no longer creates a duplicate matches category."
+          },
+          {
+            "area": "General",
+            "text": "Spanish labels for Linked Accounts and for linking and unlinking Discord now read correctly."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-02",
       "summary": "Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.",
       "sections": {

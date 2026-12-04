@@ -2,6 +2,33 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Thursday, December 3, 2026
+
+Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Discord, and an easier countdown control for producers.
+
+### Streams & Highlights
+- **New:** Streams now use the built-in 5Stack HUD, with Cards and Photos layouts and 18 languages. A new HUD language setting applies to new streams and demos.
+- **New:** A Make a HUD guide explains how to build your own HUD file, including its layout, styles, motion, translations and import errors.
+- **Improved:** Settings › Broadcast HUDs labels each HUD by kind, previews the built-in HUDs, and lists the file, line and column of each problem when an import fails.
+- **Improved:** The broadcast deck highlights the HUD that is actually on air and shows whether it is loading, falling back or failing, and why.
+- **Improved:** Web HUDs stay in your library but can't be picked or set as the default yet. A stream set to one shows the 5Stack HUD and explains why.
+- **Improved:** The producer desk's countdown now has quick presets from 2 to 30 minutes plus Match start, and an hour-and-minute stepper. Times that have just passed are refused, and earlier times are set for tomorrow.
+- **Improved:** Running countdowns show on the Starting soon and Break cards, the Preview and Program monitors and the multiview, each with a button that clears the countdown without switching scenes.
+- **Fixed:** Restarting a match's game streamer no longer reorders its stream links.
+
+### Self-hosting
+- **Improved:** Broadcasts now pick an idle GPU before a node where a Studio program is encoding on its CPU. Studio programs are also capped in how much CPU they use, so one can no longer take over a node.
+
+### General
+- **New:** Discord play rooms and 10-Man tables get a pinned Open 5Stack button that launches the Activity. A table can also be given a region to become that region's 10-Man.
+- **Improved:** Settings › Discord appears right away, and each tile checks on its own with a Try Again option. It is now split into an overview plus Bot & server, Community and Play in Discord pages, and old links still work.
+- **Improved:** Pressing Build Server Layout turns the preview into a live checklist of each step, ending with an Open in Discord link.
+- **Improved:** The Discord bot keeps your renames, moves and permission changes to its categories and region channels. Old archive categories are combined into one "5Stack Archive".
+- **Improved:** Pings are removed from Discord registration, and the bot deletes its old ping roles.
+- **Fixed:** Build Server Layout no longer gets stuck loading. It always finishes or says why it couldn't.
+- **Fixed:** The Discord bot no longer creates a duplicate matches category.
+- **Fixed:** Spanish labels for Linked Accounts and for linking and unlinking Discord now read correctly.
+
 ## Wednesday, December 2, 2026
 
 Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.
@@ -488,35 +515,5 @@ Today brings player recaps, a trophy case on player pages, a tabbed coach hub an
 - **Improved:** Signed-in sessions are better protected.
 - **Fixed:** Breadcrumbs and the page language now follow the language you've chosen.
 - **Fixed:** Tournament, match, team and player pages that don't exist now show a clear not-found message, and team and player pages can retry a failed load.
-
-## Monday, November 16, 2026
-
-Events get a full-screen media viewer and clearer tabs, highlights can be filtered to knife kills, and Rokkan now reads the weapon a player actually had out.
-
-### Leagues & Events
-- **New:** Event photos and videos open in a full-screen viewer with a strip of all the event's media, which you can step through with arrow keys, the edge buttons or a swipe on phones. A details drawer lets you rename media and tag players, and lets the uploader and organizers delete it.
-- **New:** The Matches, Highlights and Media tabs show how many items they hold, and the Players tab is now called Leaderboard. Old links still open it, and before an event has stats it lists the event's teams and signed-up players.
-- **New:** The event header shows team crests that open the team list, with each team linking to its page.
-- **Improved:** The event overview is laid out more clearly, with your line above the top three and results listed under Matches. Stats use the scoreboard's labels and lead with HLTV rating, and the leaderboard fits on phones without scrolling sideways.
-- **Improved:** Event galleries lay out photos and videos faster because each item's shape is already known instead of being measured in your browser.
-
-### Coach
-- **Improved:** Rokkan judges each death by the weapon the player actually had in hand, not the grenades they were carrying. When an admin runs Review with Rokkan on an older demo, the demo is read again to pick this up.
-- **Fixed:** Earlier findings based on grenades carried rather than held are removed from habits, team tendencies, scouting, progress reports and briefs. Review text players have already read is unchanged.
-
-### Streams & Highlights
-- **New:** Highlights can be filtered to clips with a knife kill from the Kills menu, alone or together with a kill count. The filter works on the highlights page and an event's Highlights tab, and it includes older clips.
-- **Improved:** Each side of the Match Clips / Singular Clips toggle shows its count, so you can see how many results a filter found even when they fit on one page.
-
-### Game servers
-- **Fixed:** Idle practice servers no longer fill the server console with warnings while no session is running.
-
-### Self-hosting
-- **Fixed:** cert-manager now runs on the panel node instead of possibly landing on a game node, so certificate renewals keep working when a game node goes down. Updating moves it on existing installs.
-- **Fixed:** Node updates and live system logs in the panel no longer stop arriving after a quiet period.
-
-### General
-- **Fixed:** A panel's own logo on the welcome page now shows in full instead of being cropped by rounded corners.
-- **Fixed:** Link share cards no longer show the default title for several minutes after the panel's settings briefly fail to load.
 
 Older days are in [entries](entries).
