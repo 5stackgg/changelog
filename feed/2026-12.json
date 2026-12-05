@@ -2,6 +2,38 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-04",
+      "summary": "Self-hosted panels can now mix NVIDIA and AMD GPU nodes, the stream HUD keeps the Round MVP up longer, and finished maps no longer pause when a player leaves.",
+      "sections": {
+        "new": [
+          {
+            "area": "Self-hosting",
+            "text": "A panel can now mix NVIDIA and AMD GPU nodes. The setup script offers a \"Both NVIDIA and AMD\" choice and asks which nodes have an AMD card. The GPU Nodes page can add an AMD node next to NVIDIA ones, and the other way round."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Live Twitch streams and Studio use the NVIDIA nodes. An older 5Stack service still allows only one brand per panel, and its message now tells you to update it. The GPU node guides are updated to cover mixing."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Streams & Highlights",
+            "text": "The Round MVP card on the stream HUD now stays up for the first five seconds of the next freezetime. The \"wins the round\" banner still leaves when the round ends. The Make a HUD guide now explains how custom HUDs can do the same."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "A player leaving as the last round ends no longer pauses the finished map, so organizers stop getting a Map Paused alert at the end of a match. Restoring a round at the last second still pauses and waits for the players."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Turning off a Studio destination now stops that stream right away on GPU nodes running Ubuntu 26.04. Before this fix, it kept streaming."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-03",
       "summary": "Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Discord, and an easier countdown control for producers.",
       "sections": {
