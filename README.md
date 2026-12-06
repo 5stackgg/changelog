@@ -2,6 +2,37 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Saturday, December 5, 2026
+
+Today adds per-platform stream quality settings, runs Studio on AMD GPUs, and lets matches on 5stack.gg start on rented servers when every server is busy.
+
+### Matchmaking
+- **Fixed:** Draft rooms show a region's name, as set on the Regions page, instead of its code. This applies to the room list, the quick join card, the room details, the header bar and the phone settings sheet.
+
+### Streams & Highlights
+- **New:** Admins can set the output size, frame rate and bitrate for match streams, Studio programs, and each Twitch, YouTube or RTMP destination. Nothing changes until a value is saved, and Twitch destinations without a set bitrate stay at 6000 kbps.
+- **New:** Admins can choose the NVIDIA encoder preset for live streams, and the bitrate and preset for highlight clips.
+- **Improved:** Studio destinations that need the same lower quality share one encode, so equal settings never use a second encoder. An encode that stops comes back on its own, and one whose GPU encoder fails twice moves to software encoding.
+- **Improved:** NVIDIA streams and clips encode at a higher-quality H.264 profile, and restreamed destinations have smoother bitrate peaks.
+- **Improved:** AMD live streams use constant bitrate, so they stay within the set limit when the picture starts moving.
+- **Improved:** In the horizontal HUD, the panel for the player on screen is the same height as the player cards, even with a camera on.
+- **Improved:** The top-left panel fits every language. The round MVP's reason gets its own line with a badge, and best-of-5 and longer series show each map as an icon with its score or status.
+- **Fixed:** A live Studio program goes dark while the panel restarts and comes back afterwards, instead of ending.
+
+### Game servers
+- **New:** On 5stack.gg, a match can start on a rented CS2 server when every server in its region is busy or the region has none. The server is removed when the match ends, and player-made matches use at most one rented server at a time per creator.
+
+### Self-hosting
+- **New:** Studio programs run on AMD GPU nodes too. The setup script installs Studio support on panels with NVIDIA or AMD GPUs.
+- **Fixed:** The GPU nodes page shows the Studio programs running on each node, instead of showing those nodes as Idle.
+- **Fixed:** The web app's Kubernetes liveness check uses its health route instead of loading the whole site.
+
+### General
+- **Improved:** Your panel's icons, colors and settings appear on the first load, so a reload no longer flashes the default look. Pages also load when the panel's settings are slow to answer.
+- **Improved:** Discord support messages, forum guides, the Play page and Steam presence use your panel's Branding name.
+- **Improved:** The welcome page's Watch picture shows a real 5Stack broadcast with the 5Stack HUD.
+- **Fixed:** A two-finger sideways swipe at the edge of a wide table, such as the match scoreboard, no longer makes the browser go back or forward.
+
 ## Friday, December 4, 2026
 
 Self-hosted panels can now mix NVIDIA and AMD GPU nodes, the stream HUD keeps the Round MVP up longer, and finished maps no longer pause when a player leaves.
@@ -378,90 +409,5 @@ Today adds a match MVP, new highlight settings, a Rifler role and many draft roo
 - **New:** Uploaded photos and videos, including avatars and chat attachments, no longer keep where they were taken or which camera took them.
 - **New:** The Terms on 5stack.gg now explain how to send a copyright notice.
 - **Fixed:** The draft room, lobby lists and veto board now use the same monospace font as the rest of the site.
-
-## Wednesday, November 18, 2026
-
-Today brings a single Performance tab on player profiles, more reliable drafts, map changes after the veto, and Cobblestone.
-
-### Matchmaking
-- **New:** A draft's backup can now leave after the draft has started, from a strip under the scorebug that shows their place. Leave is locked only for the moment the match is being made.
-- **New:** Opening a scrim notice about an expired, declined or cancelled request shows that request at the top of the team's Requests, with why it closed, Request again and Dismiss.
-- **Improved:** A page reload or short disconnect now keeps you in your lobby and queue for 3 minutes instead of 60 seconds.
-- **Fixed:** A draft now follows a match an organizer changed by hand, and a banned team member no longer cancels it. A draft can no longer create two matches, and a player can't be approved into a draft while another draft holds them.
-- **Fixed:** A draft that gets stuck making its match is retried. It is called off after three failed tries so its players are freed.
-- **Fixed:** A backup who leaves while the match is being made is no longer seated, and check-in no longer counts them. A no-show swap now happens completely or not at all, and a busy draft asks you to try again.
-
-### Matches
-- **New:** Admins and match organizers can change a map that hasn't started yet, from the map card's menu or from Fix a Problem. Maps already in the series aren't offered.
-- **New:** Cobblestone is available for Competitive (outside Active Duty), Wingman and Duel, with new artwork, including in a game server node's offline match form. Wingman and Duel pools pick it up on panels with automatic map pool updates on.
-- **New:** Matches you played now show your result. You get a coloured bar under your score in the match header, a result line in match lists and on Watch page cards, and a ring on your team's crest.
-- **Fixed:** Schedule Match buttons now show only to match organizers and above, the people who can use them.
-
-### Leagues & Events
-- **Fixed:** Captains now see the opposing captain's scheduling note in the season calendar's fixture dialog.
-
-### Coach
-- **New:** Settings › Recaps shows every recap waiting to be written, with an estimated cost. You can write them all, pick which ones to write, or have Rokkan write recaps automatically when a period, season or event ends, pausing after failures before trying again.
-- **Improved:** AI Spend on the admin overview groups spending into Coaching, Moderation and Recaps, with each feature listed under its group.
-
-### Demos & Replays
-- **Fixed:** Replay, radar and lineup map data builds again for maps compiled by the latest CS2 build, including some workshop maps that failed before.
-
-### Stats & Leaderboards
-- **New:** The Breakdown, ELO, Maps, Arsenal and Combat tabs are now one Performance tab of cards. Each card opens into a full view, and old links open Performance.
-- **New:** Comparing with another player or a season marks Performance cards and tables with the gap to them.
-- **New:** Chips in the ELO view switch the chart between 5Stack ELO, Premier, Competitive, Wingman and FACEIT histories.
-- **Improved:** The ELO change popup explains each change in plain words, from the odds to the final number. The ELO graph marks gains and losses with coloured arrows.
-- **Improved:** KAST and HS% now show as rank bars from Poor to Elite. The recent results radar fills its card and shows the W–L record.
-- **Improved:** Performance views use the space better, open as a sheet on phones, and have their graphs ready before you scroll to them. The role radar box lines up with the cards beside it.
-- **Improved:** The recap share card is one design for the link preview, downloads and the share dialog, and now shows your rating and flag.
-- **Improved:** Recap stats show your place, such as "1st of 15", instead of a percentage. The recap timeline shows full event names and has scroll arrows.
-- **Fixed:** The recent W–L now counts surrendered and forfeited matches and scores each match by who won it.
-- **Fixed:** Recaps keep every chapter that has something in it, and event recaps list awards won in the event's tournaments. Any event's recap can now be shared by link.
-- **Fixed:** Going back to a recap keeps your place, and picking a year on a phone no longer pushes the profile off the left edge.
-- **Fixed:** Closing an open stat card no longer leaves the row empty before the other cards pop back.
-
-### Players & Teams
-- **Improved:** The player profile header has a new layout, with a one-line name and rank and a compact ID strip on phones. The badge row now fits on one line on phones and the trophy tray on two rows on desktop, and the level badge no longer runs into the ID strip.
-- **Improved:** Staff below administrator can only give roles below their own, and the role picker offers only those. The roles guide is updated to match.
-- **Fixed:** Leaving or deleting a team now shows why it failed, and a double tap sends only one request.
-- **Fixed:** Award hovers and the Trophy Case show what each award is for.
-- **Fixed:** Team search results show the result count again.
-
-### Career
-- **New:** Installing the 5Stack Match Importer browser extension pays a one-time Stacks reward. Linked Accounts now has a Match Importer card, and new accounts get a setup step for it.
-- **Improved:** The match page's rewards card leads with your rating change and opens the full breakdown on hover. It also shows what the match added to your level bar and lists the Stacks it paid.
-- **Fixed:** The Win line on a won match's rewards card shows its XP again.
-- **Fixed:** XP is recounted right away when staff remove an abandon or a match is voided or restored.
-
-### Notifications
-- **Improved:** The bell stays still while it's open, and new notifications wait on a "New" pill until you open them.
-- **Improved:** Notifications take you to the page and part of the page they're about, and the bell closes when you open one.
-- **Improved:** Update notices are grouped by kind, and build, plugin and update failures are listed under Critical. Steam Bot Offline and Rokkan Reviews Failing are now warnings.
-- **Improved:** Awards from the same event stack together.
-- **Fixed:** Older award notices without a badge now stack, and season award reward notices open that season's awards board.
-
-### Moderation
-- **Fixed:** After Dismiss or Resolve, the message counts only the reports you actually closed, not ones another moderator closed first.
-
-### Game servers
-- **New:** The panel's link to a node's offline tool now signs administrators in, with no password to copy. A used or expired link falls back to the password sign-in.
-- **Improved:** The offline tool's sign-in page, the node's Offline section and the offline support guide explain how to get in when the event has no internet.
-- **Improved:** Game server nodes now accept only short-lived signed requests from the panel. A node whose clock is off says so.
-- **Improved:** The offline tool keeps its sign-in more secure when opened over HTTPS.
-
-### Self-hosting
-- **Improved:** Map asset and gamedata notices are now listed with the staff notifications on the Discord page and post to the staff alerts channel by default, instead of the public CS2 updates channel.
-- **Improved:** Tag Manager now runs only after the operator's name, address and contact email are filled in, and the Privacy page names who runs the site.
-
-### General
-- **New:** Administrators see the best matching docs section at the top of ⌘K search.
-- **Improved:** Map images now load at the size they're shown, so the coach list no longer goes blank on a fast scroll. The same applies to event match rows, the Play page map pool, tournament cards, draft settings, quick connect, server map rotations and the team veto simulator.
-- **Improved:** Charts across the site share one tooltip style, and line charts show a guide line at the hovered point.
-- **Improved:** Monospaced text looks the same on Windows and Android as on Mac.
-- **Fixed:** Several refused actions now say why instead of showing a generic error.
-- **Fixed:** Back and forward restore your scroll position more reliably.
-- **Fixed:** 1Password no longer offers a sign-in prompt while you scroll the Discord settings page.
-- **Fixed:** CS2 news posts in Discord no longer show raw formatting tags and lead with the post's first picture.
 
 Older days are in [entries](entries).
