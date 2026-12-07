@@ -2,6 +2,20 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-06",
+      "summary": "Player profiles now show where a player stands in the current season.",
+      "sections": {
+        "new": [
+          {
+            "area": "Stats & Leaderboards",
+            "text": "While a competitive season is running, the rank plate on player profiles shows both the current season rank and the all-time rank, each linking to its leaderboard. The season rank shows when a player is still placing, and outside a season the plate looks as it did before."
+          }
+        ],
+        "improved": [],
+        "fixed": []
+      }
+    },
+    {
       "date": "2026-12-05",
       "summary": "Today adds per-platform stream quality settings, runs Studio on AMD GPUs, and lets matches on 5stack.gg start on rented servers when every server is busy.",
       "sections": {
