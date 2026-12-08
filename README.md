@@ -2,6 +2,57 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Monday, December 7, 2026
+
+Studio gets instant replays, a new Studio page and a chat with casters, alongside stream quality settings and fixes for tournaments, game servers and self-hosted panels.
+
+### Matchmaking
+- **New:** Discord Tables are now Auto Matchmaking, which keeps one 10-Man voice channel with a free seat in every region. When a region's 10-Mans fill up, the bot opens another one, up to 4 per region, and deletes the extra once it is empty. The #play board is now called the Activity.
+- **Fixed:** Scrim Finder screens, including the scrim board, team sheets and "looking for scrims" cards, now show region names instead of codes. The scrim board's Region and Maps filters work again.
+
+### Tournaments
+- **Fixed:** Organizers can now create custom awards from a placement picker. The podium updates as soon as awards are switched on or off.
+- **Fixed:** On panels installed before competitive seasons, finishing a map in a tournament with ELO turned off works again, and so does turning on tournament awards. Updating fixes this.
+- **Fixed:** Accepting an invite to a tournament that is still in Setup no longer opens a broken page.
+
+### Coach
+- **New:** Settings › Application › AI collects the AI settings in one place. It has a switch for match reviews, AI chat moderation (moved here from Chat), Rokkan's daily and monthly question limits per player, and a monthly budget for Rokkan.
+
+### Demos & Replays
+- **Fixed:** Demo and highlight file sizes now count a GB as 1,000,000,000 bytes, matching the panel's storage totals.
+- **Fixed:** A branded panel no longer imports its own match demos again as outside matches.
+
+### Streams & Highlights
+- **New:** Studio has instant replays. The producer desk's Replay desk lets you pick any aired kill, watch it from any player or in slow motion off air, then send it to air. Auto replays show the round's best play in freeze time and recent big plays in tactical timeouts. A show with replays needs two GPU nodes.
+- **New:** The match page has one Open Studio button that goes straight to the producer desk. On the desk, the Live monitor walks you through going live, waiting for a GPU and starting the show. A status strip with stream links under the player replaces the Streams tab.
+- **New:** The Control Room is now part of Studio. The desk has a Game camera panel with player cameras, the auto-director and HUD controls. A new Studio page lists your studios and live and upcoming matches.
+- **New:** Notes to casters are now a chat. Everyone shares one room, each caster has a private room with the producers, and you can see who has read your latest message. Casters can reply from the caster booth.
+- **New:** Studio programs can now run on AMD GPU nodes as well as NVIDIA ones. Live streams sent straight to Twitch still need NVIDIA.
+- **New:** Settings › Application › Video Encoding has advanced stream quality options for match streams, the Studio program, Twitch, YouTube and other RTMP destinations: resolution, frame rate, video bitrate and audio bitrate. You can also set the bitrate of highlight and utility videos and the NVIDIA encoder preset for live streams and highlights.
+- **Improved:** Live streams encoded on NVIDIA GPUs stall less after a scene change on a limited upload.
+- **Fixed:** Live streams no longer show torn frames during camera pans.
+- **Fixed:** Player cameras on the stream HUD keep their shape and are no longer zoomed in when boxes of different shapes, such as the side panel and the round MVP card, are on screen together. Both cameras stay live, and the horizontal HUD's narrow panel now fits a long K/D/A line and a three-digit ADR.
+- **Fixed:** On the Studio producer desk, output rows, the countdown and the casters' status line up properly on narrow screens and phones.
+
+### Stats & Leaderboards
+- **Fixed:** In a season's Awards section, long award names and prize lists now wrap instead of overflowing. One click outside the award editor now closes both the editor and the season panel.
+
+### Players & Teams
+- **Fixed:** Daily team suggestions work again.
+
+### Game servers
+- **New:** The in-game server name, the "Log in at …" join line and the scoreboard's website button now use your panel's brand and website. Unbranded self-hosted panels no longer send players to 5stack.gg.
+- **Fixed:** A dedicated server's plugin config now includes your panel's website, and the docs explain what it is for.
+
+### Self-hosting
+- **Improved:** The GPU nodes page now lists running Studio programs, each with a Stop button, and nodes in use by them no longer show as idle.
+- **Fixed:** On Backblaze B2 and other versioned storage, pruned database backups and deleted files are now actually removed instead of hidden. Existing buckets shrink back to the newest 7 backups, and deleted backups can still be recovered for a week.
+- **Fixed:** Demo and highlight storage limits now count a GB as 1,000,000,000 bytes, so a 30 GB limit stays at 30 GB. A panel close to its limit trims its oldest demos or highlights once on the next cleanup.
+- **Fixed:** Panels on k3s 1.37.3 now repair the Gateway API chart that kept failing to install.
+
+### General
+- **Improved:** The site's dark theme is now a neutral black with grey topo lines, removing the faint purple tint seen on some screens.
+
 ## Sunday, December 6, 2026
 
 Player profiles now show where a player stands in the current season.
@@ -319,39 +370,5 @@ Today brings Twitch broadcasts to any of several connected channels, a cancel-de
 
 ### General
 - **Fixed:** Adding 5stack.gg to the home screen on iOS shows the 5Stack logo instead of a plain "5". If you already added it, remove it from your home screen and add it again.
-
-## Friday, November 20, 2026
-
-Today adds Twitch broadcasting, a smarter auto director, staff-only lineup changes once a match's server is up, and more control over which highlights are kept.
-
-### Matches
-- **New:** Staff can swap a seated player while a match waits for its server or is live. The new player keeps the seat and is checked the same way as any other seated player.
-- **Improved:** Once a match's server is up, only the match's organizers, tournament organizers and admins can seat, remove, move or swap players. Lineups lock when the match ends, so a finished scoreboard stays as played.
-- **Improved:** The scoreboard and every stat panel list the players who actually played. Empty slots and seat controls appear only for people who can seat a player.
-- **Fixed:** Moving a player to another lineup now follows the same roster, lineup size and ban rules as seating them.
-- **Fixed:** A live match whose map was already in warmup now shows its warmup countdown on the match page and ends on time when players don't show.
-
-### Tournaments
-- **New:** Tournaments have a Subs During A Match switch under Allow Substitutes. It is on by default and lets the tournament's organizers change lineups once a match's server is up. When it is off, only admins can.
-
-### Demos & Replays
-- **Fixed:** The automatic demo cleanup no longer deletes a demo while someone is watching it or a highlight is rendering from it. It pauses while all demos are being re-parsed and spreads a large backlog over several runs.
-
-### Streams & Highlights
-- **New:** Admins can connect a Twitch channel in Settings › Streaming and send live broadcasts to it from an NVIDIA streaming node. A Test button checks that the channel is ready.
-- **New:** Broadcasts sent to Twitch play in Twitch's player on the match page, the Watch page, the popout and the floating player. Each shows the channel, its viewer count and a delay notice.
-- **New:** Settings › Highlights has a "Keep highlights with" choice, set to 3K by default. Auto highlights below it expire once they pass retention, while higher-kill and hand-made highlights stay until storage runs out.
-- **New:** Settings › Encoding has a live stream latency field, so admins can add buffering when broadcasts stutter on a weak connection.
-- **Improved:** The auto director follows bomb plants, defuses and clutch players. It also moves on from a quiet player instead of staying on them.
-- **Improved:** Highlight retention defaults to 30 days.
-- **Fixed:** Switching a delayed TV broadcast to another match keeps its delay.
-
-### Career
-- **New:** Admins can turn on a recheck of earned titles after a full ELO rebuild. A title earned only by a voided, abandoned or deleted match is then removed, or moved to another match that still earns it.
-
-### General
-- **Improved:** Draft system alerts are hidden from everyone except administrators. Who created or last edited an alert, season, award, region or dedicated server is now shown only to staff.
-- **Improved:** The privacy policy names the AI provider behind Rokkan and says that uploads have their location and camera details removed.
-- **Improved:** The 5Stack wordmark is refreshed with evenly spaced lettering across the site, the docs and highlight outros.
 
 Older days are in [entries](entries).
