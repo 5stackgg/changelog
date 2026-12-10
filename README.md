@@ -2,6 +2,30 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Wednesday, December 9, 2026
+
+Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.
+
+### Matchmaking
+- **New:** Draft rooms can set a max ping, and players above it can't join unless the host invites them. Region pickers show your ping to each region, and the rooms list shows your ping for each room, with Regions and Max ping filters and a Best ping sort.
+- **New:** When someone misses a draft match's one-minute check-in, the match cancels and the room reopens with everyone still in it. Before starting again, the host chooses whether to keep or drop the players who missed check-in.
+- **Fixed:** New players now start with a 100 ms ping limit instead of the panel's maximum, so far-away regions no longer count as their matchmaking regions. Players with no working region that close keep the panel's maximum.
+
+### Matches
+- **Improved:** On phones, the match's connect card and header now show "Join from your PC" instead of Join Server and the connect command, and the Discord Activity does the same.
+- **Fixed:** The map veto now waits for the region veto to finish, including map bans made in Discord, so matches no longer go live without a region. Discord now shows "Banning regions" or "Banning cities" only when the site does.
+- **Fixed:** Resuming a match that was canceled during its map veto now keeps its region, whether the teams picked it or an organizer set it, so the veto no longer gets stuck.
+- **Fixed:** While the teams are banning cities, organizers can no longer change the match's region, and Select server is hidden.
+- **Fixed:** During a region or city veto, Fix a Problem's "Act for" and "Give more time" now name the team that is on the clock.
+- **Fixed:** The city veto no longer resets the header city or the match status when you sign in. It also stops waiting after 10 seconds if it gets no answer.
+
+### Streams & Highlights
+- **Fixed:** Instant replays on live streams play again. Replay demos now open and record correctly in CS2, and a replay that CS2 can't load fails right away instead of leaving the desk on "Getting it ready".
+
+### Self-hosting
+- **Improved:** The NVIDIA driver guide now works on Ubuntu 26.04 as well as 22.04 and 24.04. It also adds a check to run before rebooting that the driver will load on the next kernel.
+- **Fixed:** CS2 crashes on GPU nodes no longer fill the node's disk with crash dumps, which could stop the replay camera from running.
+
 ## Tuesday, December 8, 2026
 
 Today brings a reworked Studio producer desk, city choice for rented servers, a new game server port range, and many fixes across matches and streams.
@@ -413,37 +437,5 @@ Today adds region logos and room pings to the region veto, organizer voice, and 
 - **Improved:** Lobby invite buttons can be used from the keyboard, and pages have a skip-to-content link. The name form explains why a name was refused.
 - **Fixed:** Signing out when your session has already ended no longer shows an error and takes you to the home page.
 - **Fixed:** Sign-in errors now show a clear, translated reason.
-
-## Monday, November 23, 2026
-
-Today adds badges from panel plugins, shared databases for game server plugins, easier GPU node setup and several fixes for CS2 updates on nodes.
-
-### Streams & Highlights
-- **Fixed:** Streams and highlight clips now start on NVIDIA GPU nodes whose host keeps the graphics driver in a non-standard location.
-
-### Players & Teams
-- **New:** Panel plugins can put a badge on players. It shows in the role icon spot on every player display, with "+N" when there are more, and beside the VAC shield on profiles. Hovering lists every badge, and the plugin development guide has a new Player Badges page.
-
-### Game servers
-- **New:** Administrators can create databases for game server plugins under Settings › Databases and tick which dedicated servers may use each one. Plugins can then share data such as ranks and stats across servers, and the same page restarts the servers that need it and restores a database from a nightly or Cloud backup.
-- **New:** Game plugins can now say they need Metamod:Source, and only servers that load such a plugin start it. The Game Plugins guides explain how to mark and install these plugins.
-- **New:** A plugin's settings can include the ID of the match the server is playing, so a plugin can tag what it reports with that match. On servers that host no match it is left empty.
-- **New:** A node's CS2 menu has a Verify files action that checks every CS2 file against Steam and fixes any that differ.
-- **New:** A node's CS2 section warns when the disk CS2 is installed on has less than 20 GB free and shows a Free space meter. An update that runs out of room now says "Not enough disk space" and shows how much is free.
-- **Fixed:** CS2 updates from an older build no longer fail when Steam stops offering that build. The update now checks the files on disk and downloads only what differs.
-- **Fixed:** When Steam stops offering a node's pinned build, the pin is removed and administrators get a notice naming the build and the node. Before, the next update quietly installed the latest build while the pin still showed.
-- **Fixed:** Retry update after a failed Verify files now verifies the files again instead of running a plain update.
-- **Fixed:** A long restore of one plugin database no longer makes creating, deleting or repairing the others fail.
-
-### Self-hosting
-- **New:** Panel › GPU Nodes lists the NVIDIA and AMD graphics cards found on your nodes, each with a Use for Streaming and Clips button, and a GPU node's menu has Stop Using This GPU. Progress and failures show on the page with Try Again, and panels without the 5Stack service show the setup command to copy instead.
-- **New:** Each plugin database is backed up nightly as its own file. Database › Backups lists these with a filter per database, and Settings › Backup and the notification bell warn when a plugin database is missing a backup.
-- **Improved:** The panel's database now keeps some of its connections for the panel itself, so plugin databases can never crowd it out. The database restarts once when this update rolls out.
-- **Improved:** The self-hosting guides now write the 5Stack service's commands with the short script name, without ".sh". The old form still works.
-- **Fixed:** When the 5Stack service briefly stops reporting, the GPU Nodes page now says it lost touch and waits. It no longer offers the setup command meant for panels without the service or marks a change as Ready too early.
-- **Fixed:** Removing the last GPU node no longer refuses when its card brand is unknown. A failed GPU change now stays flagged until a later run sets the panel up again.
-
-### General
-- **Fixed:** API keys from Settings › API Keys work with the API again. A key can no longer create further API keys, and a deleted key stops working.
 
 Older days are in [entries](entries).

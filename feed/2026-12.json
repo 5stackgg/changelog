@@ -2,6 +2,66 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-09",
+      "summary": "Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.",
+      "sections": {
+        "new": [
+          {
+            "area": "Matchmaking",
+            "text": "Draft rooms can set a max ping, and players above it can't join unless the host invites them. Region pickers show your ping to each region, and the rooms list shows your ping for each room, with Regions and Max ping filters and a Best ping sort."
+          },
+          {
+            "area": "Matchmaking",
+            "text": "When someone misses a draft match's one-minute check-in, the match cancels and the room reopens with everyone still in it. Before starting again, the host chooses whether to keep or drop the players who missed check-in."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "On phones, the match's connect card and header now show \"Join from your PC\" instead of Join Server and the connect command, and the Discord Activity does the same."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "The NVIDIA driver guide now works on Ubuntu 26.04 as well as 22.04 and 24.04. It also adds a check to run before rebooting that the driver will load on the next kernel."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matchmaking",
+            "text": "New players now start with a 100 ms ping limit instead of the panel's maximum, so far-away regions no longer count as their matchmaking regions. Players with no working region that close keep the panel's maximum."
+          },
+          {
+            "area": "Matches",
+            "text": "The map veto now waits for the region veto to finish, including map bans made in Discord, so matches no longer go live without a region. Discord now shows \"Banning regions\" or \"Banning cities\" only when the site does."
+          },
+          {
+            "area": "Matches",
+            "text": "Resuming a match that was canceled during its map veto now keeps its region, whether the teams picked it or an organizer set it, so the veto no longer gets stuck."
+          },
+          {
+            "area": "Matches",
+            "text": "While the teams are banning cities, organizers can no longer change the match's region, and Select server is hidden."
+          },
+          {
+            "area": "Matches",
+            "text": "During a region or city veto, Fix a Problem's \"Act for\" and \"Give more time\" now name the team that is on the clock."
+          },
+          {
+            "area": "Matches",
+            "text": "The city veto no longer resets the header city or the match status when you sign in. It also stops waiting after 10 seconds if it gets no answer."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Instant replays on live streams play again. Replay demos now open and record correctly in CS2, and a replay that CS2 can't load fails right away instead of leaving the desk on \"Getting it ready\"."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "CS2 crashes on GPU nodes no longer fill the node's disk with crash dumps, which could stop the replay camera from running."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-08",
       "summary": "Today brings a reworked Studio producer desk, city choice for rented servers, a new game server port range, and many fixes across matches and streams.",
       "sections": {
