@@ -2,6 +2,82 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-10",
+      "summary": "Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.",
+      "sections": {
+        "new": [
+          {
+            "area": "Streams & Highlights",
+            "text": "The replay camera saves each round's top 3 plays as clips that can air straight away. Replay tiles show whether a play is Ready, Saving or still in progress, along with the clip's length and the killer's picture. Ready plays preview from the saved clip and can be lined up in an Up next row to air in order."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Saved plays join the Break reel, and the replay lower third shows the killer's picture and the clip's length."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Diagonal and Shutters transitions are available. Every wipe now holds the old picture until it covers the frame. The default wipe is now 1 second, and studios using a cut or a 600 ms wipe move to a 1-second wipe."
+          },
+          {
+            "area": "Players & Teams",
+            "text": "Play nights group your matches by session on your profile's Matches tab, the Recent Matches card and the hub. Each night shows its record, your stats compared with your usual, highlights, and the people you played with and against. Nights where a team mostly played itself are shown as in-house. The Matches tab now lists only matches inside nights, so canceled and practice matches no longer appear there."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "A finished match's page now shows its score, MVP, team flags and scoreboard stats together, so the page no longer freezes or jumps when you scroll right after opening it. Finished matches also load faster because they skip map veto history they never show."
+          },
+          {
+            "area": "Matches",
+            "text": "The draft room form now gives Region settings its own step after Game Settings, as match creation does, instead of hiding it in Advanced Settings."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Stage results and bracket times update faster when a tournament match finishes or a stage changes."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "A ready replay loops in Preview until you press Take. Take then airs it from the play's first frame."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Replays of recent plays now start almost instantly instead of taking about 8 seconds to load. Replays queued while the camera is idle also wait less often."
+          },
+          {
+            "area": "Game servers",
+            "text": "The game server node connector has been rebuilt to use less memory and CPU, leaving more room for game servers."
+          },
+          {
+            "area": "General",
+            "text": "Many pages now appear in one piece instead of shifting as late sections load, including match pages, player pages, the leaderboard, scrims, team pages, news, the Play page and the draft room. Page entrance animations are also quicker."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "The Discord match overview now shows Join Match and the connect string once the match's server is up."
+          },
+          {
+            "area": "Tournaments",
+            "text": "In the award drawer, pressing Save with no name now opens the Award tab and highlights the name field. Before, the button did nothing."
+          },
+          {
+            "area": "Game servers",
+            "text": "Commands that time out on a node are now stopped completely, so stuck processes no longer pile up."
+          },
+          {
+            "area": "General",
+            "text": "The loading placeholder now fades out beneath the incoming page instead of briefly covering it with a grey veil."
+          },
+          {
+            "area": "General",
+            "text": "Several translations are corrected:"
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-09",
       "summary": "Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.",
       "sections": {

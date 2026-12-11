@@ -2,6 +2,38 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Thursday, December 10, 2026
+
+Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.
+
+### Matches
+- **Improved:** A finished match's page now shows its score, MVP, team flags and scoreboard stats together, so the page no longer freezes or jumps when you scroll right after opening it. Finished matches also load faster because they skip map veto history they never show.
+- **Improved:** The draft room form now gives Region settings its own step after Game Settings, as match creation does, instead of hiding it in Advanced Settings.
+- **Fixed:** The Discord match overview now shows Join Match and the connect string once the match's server is up.
+
+### Tournaments
+- **Improved:** Stage results and bracket times update faster when a tournament match finishes or a stage changes.
+- **Fixed:** In the award drawer, pressing Save with no name now opens the Award tab and highlights the name field. Before, the button did nothing.
+
+### Streams & Highlights
+- **New:** The replay camera saves each round's top 3 plays as clips that can air straight away. Replay tiles show whether a play is Ready, Saving or still in progress, along with the clip's length and the killer's picture. Ready plays preview from the saved clip and can be lined up in an Up next row to air in order.
+- **New:** Saved plays join the Break reel, and the replay lower third shows the killer's picture and the clip's length.
+- **New:** Diagonal and Shutters transitions are available. Every wipe now holds the old picture until it covers the frame. The default wipe is now 1 second, and studios using a cut or a 600 ms wipe move to a 1-second wipe.
+- **Improved:** A ready replay loops in Preview until you press Take. Take then airs it from the play's first frame.
+- **Improved:** Replays of recent plays now start almost instantly instead of taking about 8 seconds to load. Replays queued while the camera is idle also wait less often.
+
+### Players & Teams
+- **New:** Play nights group your matches by session on your profile's Matches tab, the Recent Matches card and the hub. Each night shows its record, your stats compared with your usual, highlights, and the people you played with and against. Nights where a team mostly played itself are shown as in-house. The Matches tab now lists only matches inside nights, so canceled and practice matches no longer appear there.
+
+### Game servers
+- **Improved:** The game server node connector has been rebuilt to use less memory and CPU, leaving more room for game servers.
+- **Fixed:** Commands that time out on a node are now stopped completely, so stuck processes no longer pile up.
+
+### General
+- **Improved:** Many pages now appear in one piece instead of shifting as late sections load, including match pages, player pages, the leaderboard, scrims, team pages, news, the Play page and the draft room. Page entrance animations are also quicker.
+- **Fixed:** The loading placeholder now fades out beneath the incoming page instead of briefly covering it with a grey veil.
+- **Fixed:** Several translations are corrected:
+
 ## Wednesday, December 9, 2026
 
 Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.
@@ -364,78 +396,5 @@ Support tickets now support images, and nightly backups cope better with brief s
 
 ### General
 - **New:** Support tickets show images inline, including screenshots from staff in the ticket's Discord thread, and open them in a full-screen viewer with zoom, arrow-key browsing and download. You can attach up to 4 images per message, at up to 10 MB each, by clicking the paperclip, pasting or dragging them in.
-
-## Tuesday, November 24, 2026
-
-Today adds region logos and room pings to the region veto, organizer voice, and Metamod switches for servers, plus many fixes across drafts, matchmaking, leagues and self-hosted panels.
-
-### Matchmaking
-- **Improved:** Every queue refusal now shows a translated reason, including party size, cooldown and ping details. A ban or cooldown is shown only to the player it applies to, and the rest of the party sees a general notice.
-- **Improved:** The max ping slider now defaults to your panel's own limit. The ready check shows the match type and region, and a missed ready check now tells the party what happened.
-- **Improved:** Draft room settings lock once the room leaves Open. The invite code changes when a room becomes invite only, and party joins skip players the host has blocked.
-- **Improved:** A draft host must wait three minutes after check-in opens before dropping a no-show, and the draft room explains why when it is too early.
-- **Fixed:** Your ping is now measured when you join a party and again before the captain queues, so party ping limits use up-to-date readings.
-- **Fixed:** An inviter can only take back an invite that is still pending. Removing a member who had already accepted no longer pulls the lobby out of the queue.
-- **Fixed:** A host who joins their own draft room's backups keeps running the room and can still start it when it is full.
-- **Fixed:** A captains draft no longer makes a host without a seat into a captain, so picks can always be made. Captains are always seated players.
-- **Fixed:** A draft whose match has already started stops retrying after three failed attempts, so its players are free to join other lobbies.
-- **Fixed:** Signed-out visitors no longer see who is sitting in an open lobby.
-
-### Matches
-- **New:** The region veto shows each region's logo and the room's average ping, coloured by quality. Before the veto, players' pings to each region are measured in the background. Administrators can upload or remove a region's logo from the region's page.
-- **New:** Match organizers who are not playing can join either team's voice from the match header or the draft room's team panels. In the call they are tagged as Organizer.
-- **New:** Matches that do not count toward ratings now carry an Unrated badge. It appears on the match page, in match lists and in player match history.
-- **Fixed:** Once a map has been played, only staff and tournament organizers can cancel a match, move it to another server or region, or reboot its server. A playing host can no longer do this.
-- **Fixed:** Sides can no longer be switched in team, tournament or draft matches. Organizers who play in a match can no longer rewind the veto or extend its clock.
-- **Fixed:** The header's check-in clock in a draft match follows the draft's one-minute window, and clocks over an hour now show hours.
-
-### Leagues & Events
-- **New:** Players, captains included, can leave a league team roster from their own row on the season page, even after the roster lock.
-- **Improved:** Captains can only add their own team members to a league roster, and other players join the team by invite first. The season page explains when a removal would leave a team below the tournament's minimum lineup.
-- **Fixed:** Rosters of a finished or canceled league season can no longer be changed except by league admins.
-
-### Utility
-- **New:** Administrators can choose who can start utility practice and browse lineups, separately from who can create matches. By default it follows the match creation setting.
-- **Improved:** On-the-spot rows in a match's Utility tab now have Save, and Open Lineup once saved. A throw that matches a lineup you can see links straight to it. Grenade rows also get larger touch buttons and a labelled Save.
-- **Fixed:** Practice servers, including temporary ones started when none is free, now load their plugins' settings, so plugins such as skin plugins work there.
-
-### Streams & Highlights
-- **Fixed:** Viewer counts now show for every live stream, not just the first hundred.
-- **Fixed:** A stream's error details are shown only to signed-in viewers.
-
-### Stats & Leaderboards
-- **Fixed:** Editing a running season no longer allows setting its end date to today or earlier. Ending a season right away stays on End Season, with its confirmation.
-
-### Players & Teams
-- **Improved:** Player search's Steam lookups are now limited per player and per visitor, with a shared cap for signed-out visitors.
-
-### Notifications
-- **Fixed:** Signing out now stops push notifications reaching that device.
-
-### Moderation
-- **Fixed:** A banned player who tries to rejoin a server is now turned away at connect instead of taking a slot. If the ban is lifted, they can join again.
-
-### Game servers
-- **New:** Administrators can turn on Load Metamod for any dedicated server on a node, except CS:GO servers. This lets a Metamod plugin placed in the server's own files run. The guides cover both switches.
-- **New:** When adding a game plugin, a Needs Metamod switch marks plugins that need Metamod. Marked plugins show a Metamod chip.
-- **Improved:** Saving a server's map rotation, plugins and plugin configs together checks everything first. If only part of the save goes through, the server restarts on what was saved and tells you.
-- **Improved:** The public servers list has a proper Join link, shows Full on a full server, offers Try again when it fails to load, and translates server types.
-- **Improved:** A plugin database's password is changed once no server uses it anymore, without cutting off servers mid match. The Databases page now points to each row's restore button.
-- **Improved:** Signed-out visitors see open, unranked servers even while they are offline. Players can see their own stats from restricted and password servers.
-- **Fixed:** A restricted server's minimum role now requires players to be signed in.
-- **Fixed:** Node disk alerts can be switched off by setting the threshold to 0, and a full game files disk now triggers an alert too.
-- **Fixed:** The file manager refuses to open files over 5 MB instead of loading them whole.
-
-### Self-hosting
-- **Improved:** You can now add a GPU node from the GPU Nodes page with Use for Streaming and Clips. The guides and setup script hints cover this, along with new terminal commands.
-- **Fixed:** A panel on the 5Stack service is never offered a git checkout's update commands, even while the service is briefly not reporting. It shows a "hasn't reported for a few minutes" notice instead. The plugin page shows the right command for panels on the service.
-- **Fixed:** The panel's database no longer restarts itself when a backup or restore is cut off partway. The update that brings this fix restarts the database once.
-
-### General
-- **New:** Unknown addresses now show a translated not-found page.
-- **Improved:** Croatian is corrected and fully translated, Polish and German wording is fixed, and match status badges are translated.
-- **Improved:** Lobby invite buttons can be used from the keyboard, and pages have a skip-to-content link. The name form explains why a name was refused.
-- **Fixed:** Signing out when your session has already ended no longer shows an error and takes you to the home page.
-- **Fixed:** Sign-in errors now show a clear, translated reason.
 
 Older days are in [entries](entries).
