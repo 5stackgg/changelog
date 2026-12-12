@@ -2,6 +2,54 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-11",
+      "summary": "The broadcast Studio can now follow a tournament on its own, gets CS2 watch channels and a new scoreboard, and staff can now moderate others with the same role.",
+      "sections": {
+        "new": [
+          {
+            "area": "Coach",
+            "text": "Admin › Overview has a Rokkan Quality section that shows whether each new Rokkan version scored better or worse than the one before. Click a card to see each version's scores and how they changed."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Studios can auto-follow a tournament. They show the best match no other studio is showing, with matches in play or about to start first, then the next scheduled one. The desk shows what's up next and explains why if auto-follow stops, and each studio in the studio manager has its own auto-follow switch."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Each Studio gets a lettered Playcast channel that players can watch in CS2 by copying its command. The tournament page lists the channels on its matches, and the match page's TV bar shows the match's channel, which organizers can assign or remove."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The Studio's Scoreboard and Casters scenes now look like the in-game HUD, with team tables, round history and the series' maps. The scoreboard can sit in the centre or along the bottom, with one of the Studio's cameras showing behind it."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Streams & Highlights",
+            "text": "The Studio scoreboard counts rounds and halves correctly for Wingman and overtime. Its ADR now matches the match stats."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The stream HUD shows the tournament's logo next to its name and stage."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Ending or switching a live stream is quicker."
+          },
+          {
+            "area": "Moderation",
+            "text": "Staff can now moderate players at or below their own role, but never themselves, so admins can act on other admins. Reports about players with your own role now appear in your moderation queue, except reports about you, and the moderation guides explain the new rule."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "Opening a match that had a region veto no longer plays the \"pick made\" sound, even on finished matches."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-10",
       "summary": "Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.",
       "sections": {

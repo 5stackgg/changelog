@@ -2,6 +2,27 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Friday, December 11, 2026
+
+The broadcast Studio can now follow a tournament on its own, gets CS2 watch channels and a new scoreboard, and staff can now moderate others with the same role.
+
+### Matches
+- **Fixed:** Opening a match that had a region veto no longer plays the "pick made" sound, even on finished matches.
+
+### Coach
+- **New:** Admin › Overview has a Rokkan Quality section that shows whether each new Rokkan version scored better or worse than the one before. Click a card to see each version's scores and how they changed.
+
+### Streams & Highlights
+- **New:** Studios can auto-follow a tournament. They show the best match no other studio is showing, with matches in play or about to start first, then the next scheduled one. The desk shows what's up next and explains why if auto-follow stops, and each studio in the studio manager has its own auto-follow switch.
+- **New:** Each Studio gets a lettered Playcast channel that players can watch in CS2 by copying its command. The tournament page lists the channels on its matches, and the match page's TV bar shows the match's channel, which organizers can assign or remove.
+- **New:** The Studio's Scoreboard and Casters scenes now look like the in-game HUD, with team tables, round history and the series' maps. The scoreboard can sit in the centre or along the bottom, with one of the Studio's cameras showing behind it.
+- **Improved:** The Studio scoreboard counts rounds and halves correctly for Wingman and overtime. Its ADR now matches the match stats.
+- **Improved:** The stream HUD shows the tournament's logo next to its name and stage.
+- **Improved:** Ending or switching a live stream is quicker.
+
+### Moderation
+- **Improved:** Staff can now moderate players at or below their own role, but never themselves, so admins can act on other admins. Reports about players with your own role now appear in your moderation queue, except reports about you, and the moderation guides explain the new rule.
+
 ## Thursday, December 10, 2026
 
 Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.
@@ -386,15 +407,5 @@ Today's update changes which matches count toward ELO.
 ### Stats & Leaderboards
 - **New:** Whether a match affects ELO is now decided by rules for each kind of match, set separately for online and LAN play. By default, matches where one party fills the whole match, draft lobbies, scrims, player-created matches and tournaments no longer change ratings, and admins can edit these rules.
 - **New:** Match organizers can switch a match between rated and unrated until its map veto begins. Tournament organizers can do the same for a whole tournament or stage until any of its matches reaches the veto.
-
-## Wednesday, November 25, 2026
-
-Support tickets now support images, and nightly backups cope better with brief storage outages.
-
-### Self-hosting
-- **Improved:** Nightly backups keep retrying through brief storage outages, spread over about 15 minutes, instead of giving up within a couple of minutes. Retries skip anything already backed up that day.
-
-### General
-- **New:** Support tickets show images inline, including screenshots from staff in the ticket's Discord thread, and open them in a full-screen viewer with zoom, arrow-key browsing and download. You can attach up to 4 images per message, at up to 10 MB each, by clicking the paperclip, pasting or dragging them in.
 
 Older days are in [entries](entries).
