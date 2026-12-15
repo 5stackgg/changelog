@@ -413,6 +413,16 @@ Studio broadcasts and the Discord Activity get a round of fixes and polish, and 
 - **Fixed:** After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them.
 - **Fixed:** The backups count shows how many are used out of your limit. An empty backup list no longer reads as full.
 
+## Tuesday, December 1, 2026
+
+Today's changes make match pauses, round restores and draft check-ins more reliable.
+
+### Matches
+- **Improved:** Only players on a team, or a coach the match allows, can start a restore vote, and a players' vote ends after 30 seconds. Staff can end a vote and resume the match, and a refused resume now says why without using up a team's resume.
+- **Fixed:** When the game server plugin reloads during a pause, the pause comes back as the same kind, such as a technical pause, a staff hold or a pause for a missing player.
+- **Fixed:** A match that ends right after a round restore, through a surrender, forfeit, tie or admin result, no longer counts the rounds the restore undid.
+- **Fixed:** The draft room's check-in minute now counts from when check-in opened, so a host can swap in for a no-show as soon as the timer runs out.
+
 ## Monday, November 30, 2026
 
 Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime, and files and GIFs in match chat.
@@ -469,22 +479,5 @@ Today brings 10-man tables, a #play lobby and region channels to the Discord add
 ### General
 - **New:** The Discord add-on can build a server layout with a home for each region. Each home has a category with its own channels, a forum tagged LFT, LFP and Scrim, and a 10-man table, and members see only their own regions. Build Server Layout on Settings › Discord shows a preview of new and adopted channels first, along with warnings about missing permissions, Discord limits and unfinished regions.
 - **New:** After the layout is built, region homes stay in sync as you add, rename, turn off or delete regions, and deleted regions are archived as read-only. Region forums list Scrim Finder teams, tournament free agents and tournament teams looking for players, and update when they change.
-
-## Friday, November 27, 2026
-
-Today's update lets admins decide which kinds of match count toward ELO, and shows why a match is unrated.
-
-### Matchmaking
-- **Fixed:** Large parties no longer push the seat row past the edge of the mode tiles on the Play page. Beyond two extra seats, the tile now shows a count.
-
-### Matches
-- **New:** Match organizers can turn ELO on or off for a custom or scrim match from the match page's Settings tab. It locks once the map veto starts, and everyone can see in the match options whether the match is rated.
-
-### Tournaments
-- **Improved:** ELO is now one of the tournament's options, and organizers can turn it off in the creation wizard. It locks once a tournament match reaches the map veto, and a tournament created by a player starts unrated until a tournament organizer turns ELO on.
-
-### Stats & Leaderboards
-- **New:** Admins choose which kinds of match are rated from Settings › Application › ELO. The choice is made separately for online and LAN play and covers matchmaking, full parties, drafts, scrims, custom matches and tournaments.
-- **New:** Unrated matches show an amber icon that explains why. It appears on match lists, profile match history, the match header, draft lobbies and the full-party matchmaking line.
 
 Older days are in [entries](entries).
