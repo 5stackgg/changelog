@@ -89,7 +89,7 @@
             "text": "An imported match gets one short Steam message with its link, sent after Rokkan's review where there is one. The link no longer shows a large map preview."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Your profile updates as soon as your gag or mute ends."
           },
           {
@@ -187,11 +187,11 @@
             "text": "Player profiles have a Teams tab showing the teams a player joined and left over time. Team pages show a roster history, and join and leave rows now appear in the team's activity feed."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Players can report someone they played with in the last 30 days from their profile or the scoreboard. Moderators handle each reported player as one case in a new Player Reports tab, and the reporter hears the outcome in the notification bell."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Players can report chat messages, and moderators handle them from a new moderation queue. Admins can set blocked words, which are masked in chat, and can turn on Rokkan chat moderation, which shows removed lines as \"Message removed by Rokkan\"."
           },
           {

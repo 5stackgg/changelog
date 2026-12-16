@@ -27,7 +27,7 @@ Today adds recorded team calls with captions in the 2D replay, smoother stream r
 - **Fixed:** Separate callouts are no longer merged into one caption line or shown at the wrong moment.
 - **Fixed:** Voice plays each burst of talk to its end instead of cutting off words, and the Captions / On the map switch appears as soon as words are on the way.
 
-### Streams & Highlights
+### Studio
 - **Improved:** The Studio program now runs at 60 fps by default. When its FPS is left on Default, it follows the match stream's frame rate, and the setting's label shows that rate.
 - **Improved:** Auto replays are prepared as soon as a round ends and air the moment the replay window opens, instead of waiting for freeze time.
 - **Fixed:** Camera replays no longer open or close on a moment of black, and replays in the Break scene no longer drop frames.
@@ -39,7 +39,7 @@ Today adds recorded team calls with captions in the 2D replay, smoother stream r
 - **New:** The leaderboard table shows each player's match count on every board that tracks matches.
 - **Improved:** Players who only play LAN matches now get the full ELO card, built from their LAN rating, with season comparisons and their place on last season's LAN board.
 
-### Moderation
+### Moderation & Support
 - **New:** Rokkan can check team voice for abuse by the same standard as chat and file a report for staff to review, with the words and a short clip. It is off by default, needs Turn voice into text to be on, and never punishes anyone automatically.
 
 ### Self-hosting
@@ -55,8 +55,8 @@ Today adds recorded team calls with captions in the 2D replay, smoother stream r
 
 Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament screens for Studio, and many fixes to tournaments and match settings.
 
-### Matchmaking
-- **Improved:** On Community Edition panels, the Discord bot and Activity now offer rooms and 10-Mans instead of a queue. The Activity lists open rooms from any voice channel, the #play board shows open rooms, and scrim posts are taken down.
+### Draft Rooms
+- **Fixed:** A draft room's veto is no longer canceled a minute after check-in opens.
 
 ### Matches
 - **New:** Matches, tournaments and league seasons can choose who starts the veto: Random, Higher seed, Higher ELO, Team 1 or Team 2. The same team opens the region and map veto, and the choice also shows in the region settings when only the region veto is on.
@@ -67,7 +67,6 @@ Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament scr
 - **Improved:** Picking a match winner on the site while a map is being played now ends the game on the server with its end screen. Servers on an older plugin keep playing as before.
 - **Fixed:** The region veto now runs when maps are picked by hand or Map Veto is off, so these matches no longer go live without a region. A resumed match picks up its city bans where they stopped.
 - **Fixed:** A map cut short by a forfeit or a tie now finishes on dedicated and rented servers too. Its demo is kept on dedicated servers that run on a node.
-- **Fixed:** A draft room's veto is no longer canceled a minute after check-in opens.
 - **Fixed:** Match, draft room, bracket, stage and tournament settings keep the saved region and maps, and Discard restores everything. Settings that load late no longer show the Save bar, and the team picker keeps showing the picked team.
 - **Fixed:** Matches and draft rooms on an older map pool show that pool's maps, and re-hosted draft rooms keep their custom maps.
 
@@ -97,13 +96,15 @@ Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament scr
 - **Fixed:** A call that is being recorded no longer says it isn't.
 
 ### Streams & Highlights
+- **Improved:** The player chip on highlight clips now draws in about 2 seconds instead of 27. Emoji in names now show in a single color.
+- **Fixed:** HUD digits roll straight to the new value. Teams without a tag no longer all show as TEA.
+
+### Studio
 - **New:** Studio can put a running tournament on screen with Bracket, Standings, Results, Teams and Rotation scenes. Each scene is only offered when it has something to show.
 - **New:** End show now also deletes the studio, and off-air studios can be deleted from the Studios list and the desk.
 - **Improved:** Studios whose show ended more than a day ago and whose match or tournament is over are cleared with this update, and can't be restored.
 - **Improved:** Studio and the GPU node panel show the current boot step and offer Skip shaders while a stream starts.
-- **Improved:** The player chip on highlight clips now draws in about 2 seconds instead of 27. Emoji in names now show in a single color.
 - **Improved:** The lines behind Studio's full-screen scenes no longer move, so text is easier to read.
-- **Fixed:** HUD digits roll straight to the new value. Teams without a tag no longer all show as TEA.
 - **Fixed:** Auto replay no longer occasionally skips a round's play.
 
 ### Stats & Leaderboards
@@ -117,6 +118,9 @@ Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament scr
 - **New:** Teammates from even one match in a session now get their own group under your team's name.
 - **Fixed:** A session only lists people from matches that were played to an end.
 - **Fixed:** Picking an opponent in the team page's veto simulator now loads their veto history.
+
+### Discord
+- **Improved:** On Community Edition panels, the Discord bot and Activity now offer rooms and 10-Mans instead of a queue. The Activity lists open rooms from any voice channel, the #play board shows open rooms, and scrim posts are taken down.
 
 ### Notifications
 - **Fixed:** Links in Rokkan's and the Steam bot's messages no longer show a site banner under the message.
@@ -148,30 +152,33 @@ The broadcast Studio can now follow a tournament on its own, gets CS2 watch chan
 - **New:** Admin › Overview has a Rokkan Quality section that shows whether each new Rokkan version scored better or worse than the one before. Click a card to see each version's scores and how they changed.
 
 ### Streams & Highlights
+- **Improved:** The stream HUD shows the tournament's logo next to its name and stage.
+- **Improved:** Ending or switching a live stream is quicker.
+
+### Studio
 - **New:** Studios can auto-follow a tournament. They show the best match no other studio is showing, with matches in play or about to start first, then the next scheduled one. The desk shows what's up next and explains why if auto-follow stops, and each studio in the studio manager has its own auto-follow switch.
 - **New:** Each Studio gets a lettered Playcast channel that players can watch in CS2 by copying its command. The tournament page lists the channels on its matches, and the match page's TV bar shows the match's channel, which organizers can assign or remove.
 - **New:** The Studio's Scoreboard and Casters scenes now look like the in-game HUD, with team tables, round history and the series' maps. The scoreboard can sit in the centre or along the bottom, with one of the Studio's cameras showing behind it.
 - **Improved:** The Studio scoreboard counts rounds and halves correctly for Wingman and overtime. Its ADR now matches the match stats.
-- **Improved:** The stream HUD shows the tournament's logo next to its name and stage.
-- **Improved:** Ending or switching a live stream is quicker.
 
-### Moderation
+### Moderation & Support
 - **Improved:** Staff can now moderate players at or below their own role, but never themselves, so admins can act on other admins. Reports about players with your own role now appear in your moderation queue, except reports about you, and the moderation guides explain the new rule.
 
 ## Thursday, December 10, 2026
 
 Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.
 
+### Draft Rooms
+- **Improved:** The draft room form now gives Region settings its own step after Game Settings, as match creation does, instead of hiding it in Advanced Settings.
+
 ### Matches
 - **Improved:** A finished match's page now shows its score, MVP, team flags and scoreboard stats together, so the page no longer freezes or jumps when you scroll right after opening it. Finished matches also load faster because they skip map veto history they never show.
-- **Improved:** The draft room form now gives Region settings its own step after Game Settings, as match creation does, instead of hiding it in Advanced Settings.
-- **Fixed:** The Discord match overview now shows Join Match and the connect string once the match's server is up.
 
 ### Tournaments
 - **Improved:** Stage results and bracket times update faster when a tournament match finishes or a stage changes.
 - **Fixed:** In the award drawer, pressing Save with no name now opens the Award tab and highlights the name field. Before, the button did nothing.
 
-### Streams & Highlights
+### Studio
 - **New:** The replay camera saves each round's top 3 plays as clips that can air straight away. Replay tiles show whether a play is Ready, Saving or still in progress, along with the clip's length and the killer's picture. Ready plays preview from the saved clip and can be lined up in an Up next row to air in order.
 - **New:** Saved plays join the Break reel, and the replay lower third shows the killer's picture and the clip's length.
 - **New:** Diagonal and Shutters transitions are available. Every wipe now holds the old picture until it covers the frame. The default wipe is now 1 second, and studios using a cut or a 600 ms wipe move to a 1-second wipe.
@@ -180,6 +187,9 @@ Today brings saved instant replay clips for stream studios, play nights on playe
 
 ### Players & Teams
 - **New:** Play nights group your matches by session on your profile's Matches tab, the Recent Matches card and the hub. Each night shows its record, your stats compared with your usual, highlights, and the people you played with and against. Nights where a team mostly played itself are shown as in-house. The Matches tab now lists only matches inside nights, so canceled and practice matches no longer appear there.
+
+### Discord
+- **Fixed:** The Discord match overview now shows Join Match and the connect string once the match's server is up.
 
 ### Game servers
 - **Improved:** The game server node connector has been rebuilt to use less memory and CPU, leaving more room for game servers.
@@ -195,9 +205,11 @@ Today brings saved instant replay clips for stream studios, play nights on playe
 Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.
 
 ### Matchmaking
+- **Fixed:** New players now start with a 100 ms ping limit instead of the panel's maximum, so far-away regions no longer count as their matchmaking regions. Players with no working region that close keep the panel's maximum.
+
+### Draft Rooms
 - **New:** Draft rooms can set a max ping, and players above it can't join unless the host invites them. Region pickers show your ping to each region, and the rooms list shows your ping for each room, with Regions and Max ping filters and a Best ping sort.
 - **New:** When someone misses a draft match's one-minute check-in, the match cancels and the room reopens with everyone still in it. Before starting again, the host chooses whether to keep or drop the players who missed check-in.
-- **Fixed:** New players now start with a 100 ms ping limit instead of the panel's maximum, so far-away regions no longer count as their matchmaking regions. Players with no working region that close keep the panel's maximum.
 
 ### Matches
 - **Improved:** On phones, the match's connect card and header now show "Join from your PC" instead of Join Server and the connect command, and the Discord Activity does the same.
@@ -207,7 +219,7 @@ Draft rooms gain ping limits and a check-in that reopens the room, and today als
 - **Fixed:** During a region or city veto, Fix a Problem's "Act for" and "Give more time" now name the team that is on the clock.
 - **Fixed:** The city veto no longer resets the header city or the match status when you sign in. It also stops waiting after 10 seconds if it gets no answer.
 
-### Streams & Highlights
+### Studio
 - **Fixed:** Instant replays on live streams play again. Replay demos now open and record correctly in CS2, and a replay that CS2 can't load fails right away instead of leaving the desk on "Getting it ready".
 
 ### Self-hosting
@@ -221,7 +233,6 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 ### Matchmaking
 - **Improved:** Scrim Finder teams now have to pick at least one region, and a team without one is not shown, matched or alerted. The scrim alert option now explains who gets notified and how often it repeats.
 - **Improved:** Pings to rented server cities now wait for the connection and are reused for up to 50 minutes, so far-away cities no longer show as unreachable and page loads ping less often.
-- **Improved:** Looking-for-team posts in Discord that no longer apply are now deleted instead of left as closed posts.
 - **Fixed:** The Play page now says when matchmaking is closed.
 
 ### Matches
@@ -248,6 +259,13 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 - **Fixed:** When a map has several demo files, its stats now come from the most complete one.
 
 ### Streams & Highlights
+- **New:** Admins can set a daily window for highlight rendering in App Settings.
+- **Improved:** The round MVP now stays up for 10 seconds into freezetime, and the stream HUD's radar effects run at 60 fps.
+- **Improved:** Streams, replays and highlight renders start about 2.5 minutes faster when CS2 is already up to date.
+- **Fixed:** A Playcast stream now follows a series to the next map instead of staying on the final scoreboard.
+- **Fixed:** A highlight clip that hits a frozen game is now retried instead of uploading a still picture.
+
+### Studio
 - **New:** The Studio producer desk opens on a Setup page for casters, outputs, instant replays and co-stream links. The show runs from a Live desk where scenes and replays line up in Preview before you take them with a Cut, Fade or Wipe.
 - **New:** Studio shows have Starting soon, Break and Ending cards with countdowns, plus a highlight reel on Break and team logos and player photos on screen. Caster cameras show by default only on the Casters scene.
 - **New:** The Studio lobby lists your shows next to live and upcoming matches. Organizers can start a show before it has a match and pick the match later.
@@ -259,7 +277,6 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 - **New:** The instant replay band fills the desk and labels each clip with its map. Clips sort by kills and can be filtered by kills, player, map and round.
 - **New:** Instant replays now work on matches without Playcast. A replay camera that starts mid-map now catches up on the plays from earlier in the map.
 - **New:** When the Break countdown runs out, the desk takes the game if it is ready, and otherwise offers to go back to the game or to the casters.
-- **New:** Admins can set a daily window for highlight rendering in App Settings.
 - **Improved:** One Go live button starts the game feed and the show together, and the desk explains TV delay problems in a single plain line. The Studio accepts the match's own TV delay, and a pre-live match with no delay gets 115 seconds when a show picks it.
 - **Improved:** Start show now sits in the desk's top bar, and the game camera controls live in their own window. The desk runs full width, Preview shows the real game, and the Program monitor has a mute button.
 - **Improved:** Starting soon steps aside once it has been used, and taking Starting soon or Ending at the wrong moment asks you to confirm. The Casters scene is disabled until a caster joins.
@@ -267,15 +284,11 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 - **Improved:** Replay camera problems now show in plain words instead of an endless "Getting it ready".
 - **Improved:** The Game scene no longer repeats the HUD's scoreboard graphics, and the On screen settings keep only Economy. HUD pickers offer only HUDs that work, and a stream falls back to the built-in HUD when the saved default can't be drawn.
 - **Improved:** The Break highlight reel now plays with sound and runs smoothly, and its caption only shows for 4 seconds.
-- **Improved:** The round MVP now stays up for 10 seconds into freezetime, and the stream HUD's radar effects run at 60 fps.
-- **Improved:** Streams, replays and highlight renders start about 2.5 minutes faster when CS2 is already up to date.
 - **Fixed:** The Studio program now shows the game picture instead of "Be right back". The camera pop-out also shows the game during a show and keeps its controls on screen at any window size.
 - **Fixed:** Instant replays on newer CS2 builds no longer get stuck on "Getting it ready".
 - **Fixed:** Studio's Twitch output now sends to a linked Twitch channel. Twitch broadcasts no longer show as a black box on the Watch page and match page, and a rejected Twitch app secret now says exactly what to fix.
 - **Fixed:** Taking the game clears the Break countdown, and Preview stays blank while its scene is already on air. The desk also suggests a break between maps of a series, and the scene settings button keeps its size.
-- **Fixed:** A Playcast stream now follows a series to the next map instead of staying on the final scoreboard.
 - **Fixed:** Studio camera tiles now show a player's roster photo, matching the stream HUD.
-- **Fixed:** A highlight clip that hits a frozen game is now retried instead of uploading a still picture.
 
 ### Players & Teams
 - **New:** The players list has a Career Level column and can be sorted by level.
@@ -283,11 +296,14 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 - **Improved:** Team settings now pick the owner with player search limited to the roster. Long names no longer overflow the player search, and full-width pickers across the site now fill their width.
 - **Fixed:** Layout issues in Your Teams, the bans list and the level badge are fixed.
 
+### Discord
+- **Improved:** Looking-for-team posts in Discord that no longer apply are now deleted instead of left as closed posts.
+
 ### Notifications
 - **Improved:** Push notifications skip your phone while you have 5Stack open on a desktop, and skip a desktop while the site is in front of you. Ready checks and admin calls still ring every device.
 - **Improved:** Read notifications older than 14 days are now cleared from the bell.
 
-### Moderation
+### Moderation & Support
 - **New:** A staff ban on a player in a running match or tournament now waits until it ends, for at most 24 hours, unless staff start it right away. The ban list shows when a ban is waiting and when it starts, and the queue and tournament registration explain a waiting ban.
 - **Improved:** Tournament ban eligibility is now judged at the tournament's start.
 
@@ -312,7 +328,6 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 Studio gets instant replays, a new Studio page and a chat with casters, alongside stream quality settings and fixes for tournaments, game servers and self-hosted panels.
 
 ### Matchmaking
-- **New:** Discord Tables are now Auto Matchmaking, which keeps one 10-Man voice channel with a free seat in every region. When a region's 10-Mans fill up, the bot opens another one, up to 4 per region, and deletes the extra once it is empty. The #play board is now called the Activity.
 - **Fixed:** Scrim Finder screens, including the scrim board, team sheets and "looking for scrims" cards, now show region names instead of codes. The scrim board's Region and Maps filters work again.
 
 ### Tournaments
@@ -328,15 +343,17 @@ Studio gets instant replays, a new Studio page and a chat with casters, alongsid
 - **Fixed:** A branded panel no longer imports its own match demos again as outside matches.
 
 ### Streams & Highlights
+- **New:** Settings › Application › Video Encoding has advanced stream quality options for match streams, the Studio program, Twitch, YouTube and other RTMP destinations: resolution, frame rate, video bitrate and audio bitrate. You can also set the bitrate of highlight and utility videos and the NVIDIA encoder preset for live streams and highlights.
+- **Improved:** Live streams encoded on NVIDIA GPUs stall less after a scene change on a limited upload.
+- **Fixed:** Live streams no longer show torn frames during camera pans.
+- **Fixed:** Player cameras on the stream HUD keep their shape and are no longer zoomed in when boxes of different shapes, such as the side panel and the round MVP card, are on screen together. Both cameras stay live, and the horizontal HUD's narrow panel now fits a long K/D/A line and a three-digit ADR.
+
+### Studio
 - **New:** Studio has instant replays. The producer desk's Replay desk lets you pick any aired kill, watch it from any player or in slow motion off air, then send it to air. Auto replays show the round's best play in freeze time and recent big plays in tactical timeouts. A show with replays needs two GPU nodes.
 - **New:** The match page has one Open Studio button that goes straight to the producer desk. On the desk, the Live monitor walks you through going live, waiting for a GPU and starting the show. A status strip with stream links under the player replaces the Streams tab.
 - **New:** The Control Room is now part of Studio. The desk has a Game camera panel with player cameras, the auto-director and HUD controls. A new Studio page lists your studios and live and upcoming matches.
 - **New:** Notes to casters are now a chat. Everyone shares one room, each caster has a private room with the producers, and you can see who has read your latest message. Casters can reply from the caster booth.
 - **New:** Studio programs can now run on AMD GPU nodes as well as NVIDIA ones. Live streams sent straight to Twitch still need NVIDIA.
-- **New:** Settings › Application › Video Encoding has advanced stream quality options for match streams, the Studio program, Twitch, YouTube and other RTMP destinations: resolution, frame rate, video bitrate and audio bitrate. You can also set the bitrate of highlight and utility videos and the NVIDIA encoder preset for live streams and highlights.
-- **Improved:** Live streams encoded on NVIDIA GPUs stall less after a scene change on a limited upload.
-- **Fixed:** Live streams no longer show torn frames during camera pans.
-- **Fixed:** Player cameras on the stream HUD keep their shape and are no longer zoomed in when boxes of different shapes, such as the side panel and the round MVP card, are on screen together. Both cameras stay live, and the horizontal HUD's narrow panel now fits a long K/D/A line and a three-digit ADR.
 - **Fixed:** On the Studio producer desk, output rows, the countdown and the casters' status line up properly on narrow screens and phones.
 
 ### Stats & Leaderboards
@@ -344,6 +361,9 @@ Studio gets instant replays, a new Studio page and a chat with casters, alongsid
 
 ### Players & Teams
 - **Fixed:** Daily team suggestions work again.
+
+### Discord
+- **New:** Discord Tables are now Auto Matchmaking, which keeps one 10-Man voice channel with a free seat in every region. When a region's 10-Mans fill up, the bot opens another one, up to 4 per region, and deletes the extra once it is empty. The #play board is now called the Activity.
 
 ### Game servers
 - **New:** The in-game server name, the "Log in at …" join line and the scoreboard's website button now use your panel's brand and website. Unbranded self-hosted panels no longer send players to 5stack.gg.
@@ -369,17 +389,19 @@ Player profiles now show where a player stands in the current season.
 
 Today adds per-platform stream quality settings, runs Studio on AMD GPUs, and lets matches on 5stack.gg start on rented servers when every server is busy.
 
-### Matchmaking
+### Draft Rooms
 - **Fixed:** Draft rooms show a region's name, as set on the Regions page, instead of its code. This applies to the room list, the quick join card, the room details, the header bar and the phone settings sheet.
 
 ### Streams & Highlights
 - **New:** Admins can set the output size, frame rate and bitrate for match streams, Studio programs, and each Twitch, YouTube or RTMP destination. Nothing changes until a value is saved, and Twitch destinations without a set bitrate stay at 6000 kbps.
 - **New:** Admins can choose the NVIDIA encoder preset for live streams, and the bitrate and preset for highlight clips.
-- **Improved:** Studio destinations that need the same lower quality share one encode, so equal settings never use a second encoder. An encode that stops comes back on its own, and one whose GPU encoder fails twice moves to software encoding.
 - **Improved:** NVIDIA streams and clips encode at a higher-quality H.264 profile, and restreamed destinations have smoother bitrate peaks.
 - **Improved:** AMD live streams use constant bitrate, so they stay within the set limit when the picture starts moving.
 - **Improved:** In the horizontal HUD, the panel for the player on screen is the same height as the player cards, even with a camera on.
 - **Improved:** The top-left panel fits every language. The round MVP's reason gets its own line with a badge, and best-of-5 and longer series show each map as an icon with its score or status.
+
+### Studio
+- **Improved:** Studio destinations that need the same lower quality share one encode, so equal settings never use a second encoder. An encode that stops comes back on its own, and one whose GPU encoder fails twice moves to software encoding.
 - **Fixed:** A live Studio program goes dark while the panel restarts and comes back afterwards, instead of ending.
 
 ### Game servers
@@ -405,6 +427,8 @@ Self-hosted panels can now mix NVIDIA and AMD GPU nodes, the stream HUD keeps th
 
 ### Streams & Highlights
 - **Improved:** The Round MVP card on the stream HUD now stays up for the first five seconds of the next freezetime. The "wins the round" banner still leaves when the round ends. The Make a HUD guide now explains how custom HUDs can do the same.
+
+### Studio
 - **Fixed:** Turning off a Studio destination now stops that stream right away on GPU nodes running Ubuntu 26.04. Before this fix, it kept streaming.
 
 ### Self-hosting
@@ -421,14 +445,13 @@ Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Di
 - **Improved:** Settings › Broadcast HUDs labels each HUD by kind, previews the built-in HUDs, and lists the file, line and column of each problem when an import fails.
 - **Improved:** The broadcast deck highlights the HUD that is actually on air and shows whether it is loading, falling back or failing, and why.
 - **Improved:** Web HUDs stay in your library but can't be picked or set as the default yet. A stream set to one shows the 5Stack HUD and explains why.
-- **Improved:** The producer desk's countdown now has quick presets from 2 to 30 minutes plus Match start, and an hour-and-minute stepper. Times that have just passed are refused, and earlier times are set for tomorrow.
-- **Improved:** Running countdowns show on the Starting soon and Break cards, the Preview and Program monitors and the multiview, each with a button that clears the countdown without switching scenes.
 - **Fixed:** Restarting a match's game streamer no longer reorders its stream links.
 
-### Self-hosting
-- **Improved:** Broadcasts now pick an idle GPU before a node where a Studio program is encoding on its CPU. Studio programs are also capped in how much CPU they use, so one can no longer take over a node.
+### Studio
+- **Improved:** The producer desk's countdown now has quick presets from 2 to 30 minutes plus Match start, and an hour-and-minute stepper. Times that have just passed are refused, and earlier times are set for tomorrow.
+- **Improved:** Running countdowns show on the Starting soon and Break cards, the Preview and Program monitors and the multiview, each with a button that clears the countdown without switching scenes.
 
-### General
+### Discord
 - **New:** Discord play rooms and 10-Man tables get a pinned Open 5Stack button that launches the Activity. A table can also be given a region to become that region's 10-Man.
 - **Improved:** Settings › Discord appears right away, and each tile checks on its own with a Try Again option. It is now split into an overview plus Bot & server, Community and Play in Discord pages, and old links still work.
 - **Improved:** Pressing Build Server Layout turns the preview into a live checklist of each step, ending with an Open in Discord link.
@@ -436,26 +459,33 @@ Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Di
 - **Improved:** Pings are removed from Discord registration, and the bot deletes its old ping roles.
 - **Fixed:** Build Server Layout no longer gets stuck loading. It always finishes or says why it couldn't.
 - **Fixed:** The Discord bot no longer creates a duplicate matches category.
+
+### Self-hosting
+- **Improved:** Broadcasts now pick an idle GPU before a node where a Studio program is encoding on its CPU. Studio programs are also capped in how much CPU they use, so one can no longer take over a node.
+
+### General
 - **Fixed:** Spanish labels for Linked Accounts and for linking and unlinking Discord now read correctly.
 
 ## Wednesday, December 2, 2026
 
 Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.
 
-### Matchmaking
+### Streams & Highlights
+- **Fixed:** The match page's Streams tab no longer plays a second copy of the stream. It now lists the streams and live player POVs, and dragging a stream to reorder it works again.
+
+### Studio
+- **Improved:** Caster status lines, the "Talking to you" badge, the caster room banner and output labels in Studio keep the same size in every state and language. Rows no longer jump when a caster goes on or off air.
+- **Fixed:** Starting a Studio show no longer fails when a match broadcast is already using the node's hardware encoder, and a show never keeps a broadcast from starting. When hardware encoding isn't available, the show encodes on the CPU and the producer desk shows "Encoding on CPU".
+- **Fixed:** The Studio home and the producer desk's caster list no longer stay stuck loading. Slow sections now say they are still loading, and real errors show in red.
+- **Fixed:** Matches without a name, such as LAN matches, are now named by their teams in the Studio match picker, producer desk and caster room.
+
+### Discord
 - **New:** Hosts and staff can close a Discord Activity room with Close room. It asks first when others are inside, and isn't available during a match or on permanent tables.
 - **Improved:** Join from the #play channel opens the table or room right in the Activity and seats you as soon as you're in its voice channel. It shows "You're in {name} · seat {n}", and Back to lobby keeps your seat.
 - **Improved:** Rooms you host or sit in now show Your room and Go to room instead of Join, and hosting takes one Open button with a single line of instructions.
 - **Improved:** The Discord Activity uses the site's smooth transitions between states and stays usable in small windows, with the main action always reachable and no sideways scrolling.
 - **Fixed:** Lobbies and voice parties are no longer left open when several members leave at once, and closing one of two open Activities no longer drops you.
 - **Fixed:** You can no longer join your own room or a table you already sit at. A host's unused empty room now closes when they move elsewhere.
-
-### Streams & Highlights
-- **Improved:** Caster status lines, the "Talking to you" badge, the caster room banner and output labels in Studio keep the same size in every state and language. Rows no longer jump when a caster goes on or off air.
-- **Fixed:** Starting a Studio show no longer fails when a match broadcast is already using the node's hardware encoder, and a show never keeps a broadcast from starting. When hardware encoding isn't available, the show encodes on the CPU and the producer desk shows "Encoding on CPU".
-- **Fixed:** The Studio home and the producer desk's caster list no longer stay stuck loading. Slow sections now say they are still loading, and real errors show in red.
-- **Fixed:** Matches without a name, such as LAN matches, are now named by their teams in the Studio match picker, producer desk and caster room.
-- **Fixed:** The match page's Streams tab no longer plays a second copy of the stream. It now lists the streams and live player POVs, and dragging a stream to reorder it works again.
 
 ### Self-hosting
 - **Fixed:** After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them.
@@ -465,21 +495,24 @@ Studio broadcasts and the Discord Activity get a round of fixes and polish, and 
 
 Today's changes make match pauses, round restores and draft check-ins more reliable.
 
+### Draft Rooms
+- **Fixed:** The draft room's check-in minute now counts from when check-in opened, so a host can swap in for a no-show as soon as the timer runs out.
+
 ### Matches
 - **Improved:** Only players on a team, or a coach the match allows, can start a restore vote, and a players' vote ends after 30 seconds. Staff can end a vote and resume the match, and a refused resume now says why without using up a team's resume.
 - **Fixed:** When the game server plugin reloads during a pause, the pause comes back as the same kind, such as a technical pause, a staff hold or a pause for a missing player.
 - **Fixed:** A match that ends right after a round restore, through a surrender, forfeit, tie or admin result, no longer counts the rounds the restore undid.
-- **Fixed:** The draft room's check-in minute now counts from when check-in opened, so a host can swap in for a no-show as soon as the timer runs out.
 
 ## Monday, November 30, 2026
 
 Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime, and files and GIFs in match chat.
 
 ### Matchmaking
-- **Improved:** Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking.
+- **Fixed:** Matchmaking and draft room matches let captains and coaches call tactical timeouts by default.
+
+### Draft Rooms
 - **Fixed:** After a draft, players again have one minute to check in. After that, the host can swap in a backup or remove a no-show.
 - **Fixed:** Editing a quick-hosted draft room keeps its timeout settings, so players no longer lose tactical and technical timeouts when a change is saved.
-- **Fixed:** Matchmaking and draft room matches let captains and coaches call tactical timeouts by default.
 
 ### Matches
 - **New:** With Pause at Halftime on, the match pauses at halftime and before each overtime until both teams type .r. Admins can end the break early, and organizers no longer get a Map Paused alert for these breaks.
@@ -488,12 +521,19 @@ Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime
 - **Fixed:** Wingman and Duel matches keep their full overtime money instead of being capped at 8000.
 
 ### Streams & Highlights
-- **New:** 5Stack Studio lets you produce a show for a tournament or match from one place, under a tournament's Manage › Studios or a match's Streams tab. It includes a producer desk with scenes, replays and graphics, a caster room with camera and talk-back, delayed feeds for co-streamers, and restreaming to Twitch, YouTube or any RTMP service.
 - **Fixed:** A live stream follows the match to the next map of a series instead of staying on the previous map or the main menu.
 - **Fixed:** A highlight whose last kill ends the match keeps its full ending instead of cutting off right after the kill.
 
+### Studio
+- **New:** 5Stack Studio lets you produce a show for a tournament or match from one place, under a tournament's Manage › Studios or a match's Streams tab. It includes a producer desk with scenes, replays and graphics, a caster room with camera and talk-back, delayed feeds for co-streamers, and restreaming to Twitch, YouTube or any RTMP service.
+
 ### Stats & Leaderboards
 - **New:** Admins can delete a public server season from its Edit Seasons dialog. Deleting any season that has already started now asks you to type its name.
+
+### Discord
+- **Improved:** Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking.
+- **Fixed:** Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted.
+- **Fixed:** The Discord Activity no longer gets stuck on its loading screen on self-hosted panels.
 
 ### Notifications
 - **Improved:** The match found notification arrives in the language you use on the site instead of always in English.
@@ -505,10 +545,8 @@ Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime
 
 ### Self-hosting
 - **New:** Panels with NVIDIA GPU nodes can run 5Stack Studio's program output. The needed security profiles are installed on those nodes automatically.
-- **Fixed:** The Discord Activity no longer gets stuck on its loading screen on self-hosted panels.
 
 ### General
-- **Fixed:** Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted.
 - **Fixed:** The privacy page now explains that GIF images load directly from GIPHY for everyone who sees them, not only for the person searching.
 
 Older days are in [entries](entries).

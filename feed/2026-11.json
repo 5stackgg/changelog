@@ -15,7 +15,7 @@
             "text": "Match chat and team match chat accept files and GIFs. In game, these show as a short tag after the message text."
           },
           {
-            "area": "Streams & Highlights",
+            "area": "Studio",
             "text": "5Stack Studio lets you produce a show for a tournament or match from one place, under a tournament's Manage › Studios or a match's Streams tab. It includes a producer desk with scenes, replays and graphics, a caster room with camera and talk-back, delayed feeds for co-streamers, and restreaming to Twitch, YouTube or any RTMP service."
           },
           {
@@ -33,12 +33,12 @@
         ],
         "improved": [
           {
-            "area": "Matchmaking",
-            "text": "Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking."
-          },
-          {
             "area": "Matches",
             "text": "When a tactical timeout or resume is refused, the message says who the match's settings allow. Spectators can no longer use a team's tactical timeout, and coaches can call one for their own side."
+          },
+          {
+            "area": "Discord",
+            "text": "Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking."
           },
           {
             "area": "Notifications",
@@ -52,15 +52,15 @@
         "fixed": [
           {
             "area": "Matchmaking",
+            "text": "Matchmaking and draft room matches let captains and coaches call tactical timeouts by default."
+          },
+          {
+            "area": "Draft Rooms",
             "text": "After a draft, players again have one minute to check in. After that, the host can swap in a backup or remove a no-show."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Editing a quick-hosted draft room keeps its timeout settings, so players no longer lose tactical and technical timeouts when a change is saved."
-          },
-          {
-            "area": "Matchmaking",
-            "text": "Matchmaking and draft room matches let captains and coaches call tactical timeouts by default."
           },
           {
             "area": "Matches",
@@ -75,16 +75,16 @@
             "text": "A highlight whose last kill ends the match keeps its full ending instead of cutting off right after the kill."
           },
           {
-            "area": "Game servers",
-            "text": "A player who isn't allowed onto a server is kicked with the reason, instead of their game retrying the connection forever."
+            "area": "Discord",
+            "text": "Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted."
           },
           {
-            "area": "Self-hosting",
+            "area": "Discord",
             "text": "The Discord Activity no longer gets stuck on its loading screen on self-hosted panels."
           },
           {
-            "area": "General",
-            "text": "Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted."
+            "area": "Game servers",
+            "text": "A player who isn't allowed onto a server is kicked with the reason, instead of their game retrying the connection forever."
           },
           {
             "area": "General",
@@ -99,29 +99,29 @@
       "sections": {
         "new": [
           {
-            "area": "Matchmaking",
+            "area": "Discord",
             "text": "The Discord Activity now has 10-man tables in marked voice channels, with ten seats and two backup spots. Once all ten are seated, anyone can start a draft where the two highest-ELO players captain with a 30-second pick clock, then the match's own veto runs in the table and players move to team voice channels when it goes live."
           },
           {
-            "area": "Matchmaking",
+            "area": "Discord",
             "text": "A #play channel in Discord shows a live board of queue counts and open rooms, and opening it in the Activity lets you quick queue, join or watch rooms, or host your own. Hosted rooms can be set to Open or Friends with a choice of draft mode, game mode and backups, and are removed 10 minutes after they empty."
           },
           {
-            "area": "Matchmaking",
+            "area": "Discord",
             "text": "Settings › Discord adds #play board and Tables tiles that check your setup and offer one-click fixes, such as creating a 10-Man channel or marking an existing voice channel as a table."
           },
           {
-            "area": "General",
+            "area": "Discord",
             "text": "The Discord add-on can build a server layout with a home for each region. Each home has a category with its own channels, a forum tagged LFT, LFP and Scrim, and a 10-man table, and members see only their own regions. Build Server Layout on Settings › Discord shows a preview of new and adopted channels first, along with warnings about missing permissions, Discord limits and unfinished regions."
           },
           {
-            "area": "General",
+            "area": "Discord",
             "text": "After the layout is built, region homes stay in sync as you add, rename, turn off or delete regions, and deleted regions are archived as read-only. Region forums list Scrim Finder teams, tournament free agents and tournament teams looking for players, and update when they change."
           }
         ],
         "improved": [
           {
-            "area": "Matchmaking",
+            "area": "Discord",
             "text": "Tables follow the same entry rules as matchmaking, and when someone can't sit or a draft can't start, the message names the player or region that is blocking it."
           }
         ],
@@ -189,7 +189,7 @@
       "sections": {
         "new": [
           {
-            "area": "General",
+            "area": "Moderation & Support",
             "text": "Support tickets show images inline, including screenshots from staff in the ticket's Discord thread, and open them in a full-screen viewer with zoom, arrow-key browsing and download. You can attach up to 4 images per message, at up to 10 MB each, by clicking the paperclip, pasting or dragging them in."
           }
         ],
@@ -250,11 +250,11 @@
             "text": "The max ping slider now defaults to your panel's own limit. The ready check shows the match type and region, and a missed ready check now tells the party what happened."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Draft room settings lock once the room leaves Open. The invite code changes when a room becomes invite only, and party joins skip players the host has blocked."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft host must wait three minutes after check-in opens before dropping a no-show, and the draft room explains why when it is too early."
           },
           {
@@ -309,19 +309,23 @@
           },
           {
             "area": "Matchmaking",
+            "text": "Signed-out visitors no longer see who is sitting in an open lobby."
+          },
+          {
+            "area": "Draft Rooms",
             "text": "A host who joins their own draft room's backups keeps running the room and can still start it when it is full."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A captains draft no longer makes a host without a seat into a captain, so picks can always be made. Captains are always seated players."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft whose match has already started stops retrying after three failed attempts, so its players are free to join other lobbies."
           },
           {
-            "area": "Matchmaking",
-            "text": "Signed-out visitors no longer see who is sitting in an open lobby."
+            "area": "Draft Rooms",
+            "text": "The header's check-in clock in a draft match follows the draft's one-minute window, and clocks over an hour now show hours."
           },
           {
             "area": "Matches",
@@ -330,10 +334,6 @@
           {
             "area": "Matches",
             "text": "Sides can no longer be switched in team, tournament or draft matches. Organizers who play in a match can no longer rewind the veto or extend its clock."
-          },
-          {
-            "area": "Matches",
-            "text": "The header's check-in clock in a draft match follows the draft's one-minute window, and clocks over an hour now show hours."
           },
           {
             "area": "Leagues & Events",
@@ -360,7 +360,7 @@
             "text": "Signing out now stops push notifications reaching that device."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "A banned player who tries to rejoin a server is now turned away at connect instead of taking a slot. If the ban is lifted, they can join again."
           },
           {
@@ -638,11 +638,11 @@
         ],
         "improved": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A pending invite on the draft board now shows as a faded, dashed \"Invited\" card. Cancel Invite on the board cancels it at once, without the Kick dialog."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Players brought into a Teams draft from a team's roster now get an invite to accept instead of being seated directly, and the usual ban, cooldown and ELO checks apply."
           },
           {
@@ -676,19 +676,19 @@
         ],
         "fixed": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A Teams draft can't start until every seated starter has accepted, and the header shows how many invites are still open. A pending request on a side now gets its own message."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A player can no longer be seated on a full Teams side. New invites and direct adds to a full side go to its bench, and a benched invite shows with that side's backups."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Draft rooms no longer get stuck on the last pick when backups or pending invites are in the room. Rooms left stuck for 30 minutes are cleaned up."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The Play page and the friends list now count a draft's seats correctly, so pending requests and benched invites don't make a room look full."
           },
           {
@@ -757,11 +757,11 @@
         "new": [
           {
             "area": "Matchmaking",
-            "text": "A draft's backup can now leave after the draft has started, from a strip under the scorebug that shows their place. Leave is locked only for the moment the match is being made."
+            "text": "Opening a scrim notice about an expired, declined or cancelled request shows that request at the top of the team's Requests, with why it closed, Request again and Dismiss."
           },
           {
-            "area": "Matchmaking",
-            "text": "Opening a scrim notice about an expired, declined or cancelled request shows that request at the top of the team's Requests, with why it closed, Request again and Dismiss."
+            "area": "Draft Rooms",
+            "text": "A draft's backup can now leave after the draft has started, from a strip under the scorebug that shows their place. Leave is locked only for the moment the match is being made."
           },
           {
             "area": "Matches",
@@ -846,6 +846,10 @@
             "text": "The match page's rewards card leads with your rating change and opens the full breakdown on hover. It also shows what the match added to your level bar and lists the Stacks it paid."
           },
           {
+            "area": "Discord",
+            "text": "Map asset and gamedata notices are now listed with the staff notifications on the Discord page and post to the staff alerts channel by default, instead of the public CS2 updates channel."
+          },
+          {
             "area": "Notifications",
             "text": "The bell stays still while it's open, and new notifications wait on a \"New\" pill until you open them."
           },
@@ -875,10 +879,6 @@
           },
           {
             "area": "Self-hosting",
-            "text": "Map asset and gamedata notices are now listed with the staff notifications on the Discord page and post to the staff alerts channel by default, instead of the public CS2 updates channel."
-          },
-          {
-            "area": "Self-hosting",
             "text": "Tag Manager now runs only after the operator's name, address and contact email are filled in, and the Privacy page names who runs the site."
           },
           {
@@ -896,15 +896,15 @@
         ],
         "fixed": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft now follows a match an organizer changed by hand, and a banned team member no longer cancels it. A draft can no longer create two matches, and a player can't be approved into a draft while another draft holds them."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft that gets stuck making its match is retried. It is called off after three failed tries so its players are freed."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A backup who leaves while the match is being made is no longer seated, and check-in no longer counts them. A no-show swap now happens completely or not at all, and a busy draft asks you to try again."
           },
           {
@@ -956,11 +956,15 @@
             "text": "XP is recounted right away when staff remove an abandon or a match is voided or restored."
           },
           {
+            "area": "Discord",
+            "text": "CS2 news posts in Discord no longer show raw formatting tags and lead with the post's first picture."
+          },
+          {
             "area": "Notifications",
             "text": "Older award notices without a badge now stack, and season award reward notices open that season's awards board."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "After Dismiss or Resolve, the message counts only the reports you actually closed, not ones another moderator closed first."
           },
           {
@@ -974,10 +978,6 @@
           {
             "area": "General",
             "text": "1Password no longer offers a sign-in prompt while you scroll the Discord settings page."
-          },
-          {
-            "area": "General",
-            "text": "CS2 news posts in Discord no longer show raw formatting tags and lead with the post's first picture."
           }
         ]
       }
@@ -1062,7 +1062,7 @@
             "text": "On another player's profile, organizers can change only the name, country, role and verification, and only for players at or below their own rank."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Only moderators can see who issued a sanction."
           },
           {
@@ -1116,6 +1116,10 @@
             "text": "The verified badge keeps updating instead of stopping after it first loads."
           },
           {
+            "area": "Discord",
+            "text": "Recovery notices now reach Discord channels set to Warning or Critical whenever the alert they end was posted there."
+          },
+          {
             "area": "Notifications",
             "text": "Players in a match's lineup are now notified when check-in opens and when the match goes live."
           },
@@ -1126,10 +1130,6 @@
           {
             "area": "Game servers",
             "text": "The plugin list now shows a retry option when it can't load, instead of loading forever."
-          },
-          {
-            "area": "Self-hosting",
-            "text": "Recovery notices now reach Discord channels set to Warning or Critical whenever the alert they end was posted there."
           },
           {
             "area": "General",
@@ -1220,7 +1220,7 @@
             "text": "Titles in the Locker are now earned through challenges in rated 5Stack Competitive matches with ten rated players, and each title shows the challenge that earns it where its price used to be. Stacks already spent on titles are refunded, titles you have already earned through past matches are granted, and level titles and Champion are unchanged."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "The Done tab lists each close as one row, so a spammer cleared in one click shows as a single entry. Each row shows the player, category, room, outcome, moderator and note, and Show Messages opens the close's lines with repeats folded together."
           }
         ],
@@ -1268,35 +1268,35 @@
       "sections": {
         "new": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The Draft Rooms page puts a gold Join button on every room and adds a Quick Join card for the open room closest to starting. A welcome dialog explains how joining works and can be reopened from How It Works beside Filters."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft room's host can hand the room to another seated player from the Hosted by chip. The new host is told in the bell, by push and with a toast on whatever page they are on."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The host, organizers and both captains can pause a draft room's clock while players are picked and during the map veto. Resuming counts down 3, 2, 1, and a pause nobody resumes ends after 5 minutes."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Match organizers can draw two new captains, or swap one, while a captains draft is picking, which restarts the draft at pick 1. Hosts can no longer change captains once picking has begun."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Who Can Join now has a Team option with a team picker, so a draft room can be opened only to a team's roster. Match organizers can pick any team."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Any draft room host can now pick the room's game mode. If the mode stops being available before the draft ends, the match plays standard and unranked."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Match organizers get an In progress tab on the Draft Rooms page that lists every started room, so a stuck room can be found and opened."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft room on a custom map pool shows its maps in the lobby header."
           },
           {
@@ -1328,33 +1328,33 @@
             "text": "Spend is a new profile stat in the Locker that shows the in-game money you spent and earned. Hover or tap it for a breakdown. It counts only matches played on 5Stack, and older matches fill in when their demos are reparsed."
           },
           {
-            "area": "Moderation",
-            "text": "The Messages queue groups a player's flagged chat into bursts by category, showing Rokkan's read, who reported it and the transcript. Dismiss, Resolve and Sanction close every report in a burst at once."
+            "area": "Discord",
+            "text": "Administrators can pick a Discord voice channel that players are moved to when a match ends, instead of dropping out of voice."
           },
           {
-            "area": "General",
-            "text": "Administrators can pick a Discord voice channel that players are moved to when a match ends, instead of dropping out of voice."
+            "area": "Moderation & Support",
+            "text": "The Messages queue groups a player's flagged chat into bursts by category, showing Rokkan's read, who reported it and the transcript. Dismiss, Resolve and Sanction close every report in a burst at once."
           }
         ],
         "improved": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The full Host a Room form opens on the draft settings you last used on this device, and new rooms pick two random captains by default. The Draft Lobbies guide is updated to match."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "During the veto, a turn bar names the captain on the clock and shows the time left. Both teams are listed beside the chat, and the room builds each step in smoothly instead of folding shut."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft room's settings show as labelled cells, with the game mode in its own cell. On phones, Leave becomes an icon so Start Draft is no longer cut off."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A room's opened details end with a View Room link, so you can look into a room without joining. Player faces on the rooms list are larger."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Every player now sees Open Slot tiles for free seats in Available Players, and the tiles fill their rows evenly."
           },
           {
@@ -1432,19 +1432,19 @@
         ],
         "fixed": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The Draft Rooms page no longer flashes the \"no rooms\" banner before the rooms load."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Teammates now see who is in a draft room limited to their team, instead of 0 players."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Changing or deleting a draft room's custom maps no longer changes or removes the maps of another room, match or tournament on the same pool. Everyone in the room now sees the host's map changes right away."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A draft room whose players all come from one team shows that team's A and B sides from the start. A team drafting against itself is placed on both lineups, and players show their roster photos once the match is made."
           },
           {
@@ -1512,6 +1512,10 @@
             "text": "On phones, the pinned profile stat and title share one line on the player card."
           },
           {
+            "area": "Moderation & Support",
+            "text": "Opening Support tickets from the Admin list keeps the left nav on Admin."
+          },
+          {
             "area": "Game servers",
             "text": "CS:GO dedicated servers no longer crash a few seconds after a map loads, and they no longer receive CS2 plugins."
           },
@@ -1534,10 +1538,6 @@
           {
             "area": "General",
             "text": "Focus rings on text fields are no longer cut off."
-          },
-          {
-            "area": "General",
-            "text": "Opening Support tickets from the Admin list keeps the left nav on Admin."
           }
         ]
       }
@@ -1548,11 +1548,11 @@
       "sections": {
         "new": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Draft Rooms in the left menu shows how many rooms are open. The count includes public rooms and the friends, team and invite rooms you can see."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "When every player in a draft is on the same LAN and it has a free server, the draft's match is played there. A venue's match LAN is preferred over a nearby practice-only one."
           },
           {
@@ -1592,6 +1592,10 @@
             "text": "Administrators can revoke a calculated season medal by giving a reason, and the revoke holds through recalculation. A Revoked list on the award page lets them restore it."
           },
           {
+            "area": "Discord",
+            "text": "Administrators can send match voice channels to another Discord server from Settings › Application › Discord, and send it back at any time."
+          },
+          {
             "area": "Notifications",
             "text": "The bell has a Setup section for getting started steps and an Updates section that folds update notices into one line."
           },
@@ -1602,10 +1606,6 @@
           {
             "area": "General",
             "text": "A Share button on match, tournament, team, event, league season and player profile pages opens your phone's share sheet or copies the link."
-          },
-          {
-            "area": "General",
-            "text": "Administrators can send match voice channels to another Discord server from Settings › Application › Discord, and send it back at any time."
           }
         ],
         "improved": [
@@ -1646,11 +1646,15 @@
             "text": "Imported matches of every type now name the team the full lineup plays for, in match headers and team records."
           },
           {
+            "area": "Discord",
+            "text": "The Discord settings page lets the bot give itself access to a channel it can't post in, or shows the steps to fix it in Discord."
+          },
+          {
             "area": "Notifications",
             "text": "The bell and the app icon badge count all notices about one match once, instead of once per notice."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "The Admin tab counts open reports, and Reports opens on the first tab with something waiting. Tabs with waiting reports show a count."
           },
           {
@@ -1675,10 +1679,6 @@
           },
           {
             "area": "General",
-            "text": "The Discord settings page lets the bot give itself access to a channel it can't post in, or shows the steps to fix it in Discord."
-          },
-          {
-            "area": "General",
             "text": "Badge counts across the site stop at 99+."
           },
           {
@@ -1688,23 +1688,23 @@
         ],
         "fixed": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Opening a draft room whose match has already started now goes straight to the match page instead of holding you in the room."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "A team-only draft room now reads \"Team only\" on its card, row, settings and edit form instead of showing placeholder text."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Once a draft's match is made, a side that plays as one team shows that team's name and logo in the room and on its veto board."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "On a full room's side card, Join now sits above the roster, so a short window can't hide it. The roster is listed in two columns."
           },
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The \"Checking in\" label in the draft header is no longer cut off at medium window widths."
           },
           {
@@ -1872,16 +1872,16 @@
             "text": "Players can choose whether the site shows their avatar or their roster image, in Settings › My Account and in Edit Player. Players who already uploaded a roster image keep seeing it."
           },
           {
+            "area": "Moderation & Support",
+            "text": "A Support app in the right hub lets anyone open a ticket and talk with staff, and staff answer tickets from a queue. Each player can open up to three tickets per 24 hours."
+          },
+          {
             "area": "Self-hosting",
             "text": "A system alert can now turn on Maintenance mode. While it is on, everyone except administrators sees a maintenance page with the alert's title and message. The panel opens again by itself when the alert ends or the switch is turned off."
           },
           {
             "area": "Self-hosting",
             "text": "The branding page adds a page title, meta description and share image, used for the browser tab and link previews."
-          },
-          {
-            "area": "General",
-            "text": "A Support app in the right hub lets anyone open a ticket and talk with staff, and staff answer tickets from a queue. Each player can open up to three tickets per 24 hours."
           }
         ],
         "improved": [
@@ -1942,16 +1942,16 @@
             "text": "Roster History uses the same player display as the starting lineup, grouped into Starters, Substitutes, Bench, Coaches and Former. The roster now lists members alphabetically."
           },
           {
+            "area": "Discord",
+            "text": "Linking Discord now checks your Steam connection on Discord and marks your account verified when they match. The Discord card in Settings shows your link and Steam check status."
+          },
+          {
             "area": "Game servers",
             "text": "Connect and RCON passwords for node-hosted servers may only use letters, digits and a few safe symbols, so the server always gets exactly the password you set. Existing passwords keep working until they are changed."
           },
           {
             "area": "Self-hosting",
             "text": "Player-facing text now uses your panel's brand name, and leaderboard empty states say \"registered account\"."
-          },
-          {
-            "area": "General",
-            "text": "Linking Discord now checks your Steam connection on Discord and marks your account verified when they match. The Discord card in Settings shows your link and Steam check status."
           },
           {
             "area": "General",
@@ -2068,16 +2068,16 @@
             "text": "On phones, the Edit Player sheet no longer scrolls sideways, and long country names are shortened instead of widening the form."
           },
           {
+            "area": "Discord",
+            "text": "News posts that fail to reach Discord are now retried."
+          },
+          {
             "area": "Game servers",
             "text": "The node inspector's Region, CS2 version and Plugin pickers are now visible and usable on phones."
           },
           {
             "area": "Game servers",
             "text": "Settings › Plugins no longer flips back to the previous tab after you pick another one."
-          },
-          {
-            "area": "General",
-            "text": "News posts that fail to reach Discord are now retried."
           }
         ]
       }
@@ -2216,7 +2216,7 @@
       "sections": {
         "new": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "Draft rooms have their own page in the left nav, between Queue and Watch, and the Play page is now called Queue. On a wide screen, a side pane shows Host a room until you pick a room, then that room's players and settings."
           },
           {
@@ -2352,7 +2352,7 @@
         ],
         "fixed": [
           {
-            "area": "Matchmaking",
+            "area": "Draft Rooms",
             "text": "The empty Draft Rooms page no longer shows a tall intro beside a much shorter Host a room panel."
           },
           {
@@ -2739,7 +2739,7 @@
             "text": "Players and admins can see a player's Stacks balance and history in a side panel, and admins can give or take Stacks. Career settings now chart XP and Stacks over time, and the 5stack.gg tag payout can be configured."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Report Player asks which map a report is about when more than one map was played, and only offers rounds that were played on that map. Moderators see the map and round on the case."
           },
           {
@@ -2971,6 +2971,10 @@
             "text": "Players' looks appear on one shared player card on Play seats, the leaderboard top 3 and events. Frames and nameplates also show in the friends list, party seats, voice tiles and notifications."
           },
           {
+            "area": "Discord",
+            "text": "News articles post to their own Discord channel when first published. Admins set the webhook and optional role mentions in Settings → News."
+          },
+          {
             "area": "Notifications",
             "text": "Admins get a bell alert when the Steam presence bot goes offline or needs a Steam Guard code, and can enter the code right from the notification. Players see a notice on their card while the bot is offline."
           },
@@ -2989,10 +2993,6 @@
           {
             "area": "General",
             "text": "5Stack has a new look. The welcome page leads with \"Find your five.\", and the site, icons, in-game messages and Discord posts use the new mark and wordmark. Sites with a custom logo or name keep theirs."
-          },
-          {
-            "area": "General",
-            "text": "News articles post to their own Discord channel when first published. Admins set the webhook and optional role mentions in Settings → News."
           },
           {
             "area": "General",
@@ -3123,7 +3123,7 @@
             "text": "Each mode tile on the Play page has an info icon that shows the mode's current map pool when you hover or tap it, without selecting the mode. Premier and FACEIT show the Competitive pool."
           },
           {
-            "area": "Matches",
+            "area": "Draft Rooms",
             "text": "Organizers and staff can reset a captains' draft back to its first pick from the draft room's admin dock, after a confirm. Captains and players are kept, and the pick clock restarts."
           },
           {
@@ -3301,11 +3301,11 @@
             "text": "Looking at any 5Stack tab clears the flashing title and badge in all your other 5Stack tabs."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "Staff can see removed sanctions and abandons, dimmed, with who removed them and when. Match organizers can see each abandon's ladder step and cooldown, and a removed abandon no longer counts against the player."
           },
           {
-            "area": "Moderation",
+            "area": "Moderation & Support",
             "text": "A banned player's notice says how long the ban lasts, or that it is permanent."
           },
           {

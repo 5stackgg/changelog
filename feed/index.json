@@ -3,21 +3,22 @@
     {
       "month": "2026-12",
       "days": 13,
-      "hash": "e3e0ccb2d07e07de"
+      "hash": "b545af2c1ff600b2"
     },
     {
       "month": "2026-11",
       "days": 28,
-      "hash": "e0fea9219d12a6f8"
+      "hash": "79036043cb7b6eb9"
     },
     {
       "month": "2026-10",
       "days": 3,
-      "hash": "f4644b8b3d025e38"
+      "hash": "1cf587c6a8a9c182"
     }
   ],
   "areas": [
     "Matchmaking",
+    "Draft Rooms",
     "Matches",
     "Tournaments",
     "Leagues & Events",
@@ -25,11 +26,13 @@
     "Coach",
     "Demos & Replays",
     "Streams & Highlights",
+    "Studio",
     "Stats & Leaderboards",
     "Players & Teams",
     "Career",
+    "Discord",
     "Notifications",
-    "Moderation",
+    "Moderation & Support",
     "Game servers",
     "Self-hosting",
     "General"
