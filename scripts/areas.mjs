@@ -6,7 +6,7 @@ export const AREAS = [
   { name: "Matchmaking", covers: "the Queue page, queues, parties and lobbies, ready checks and Scrim Finder" },
   {
     name: "Draft Rooms",
-    covers: "hosting and joining draft rooms, captains and team drafts, picks, backups and a draft's check-in",
+    covers: "hosting and joining draft rooms, captains and team drafts, picks, backup players and a draft's check-in",
   },
   {
     name: "Matches",
