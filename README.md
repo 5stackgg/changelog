@@ -2,6 +2,55 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Tuesday, December 15, 2026
+
+Today adds recorded team calls with captions in the 2D replay, smoother stream replays, and a set of tournament and map pool fixes.
+
+### Matches
+- **New:** Matches can record team calls with the new Record Team Calls option, which is off by default and has a default in Settings. Everyone sees when a call is recorded, players can leave the recording without leaving the call or opt out of every match, and each map card's Team Voice section lets you delete your calls or add your own team recording. The Voice Chat guide explains how it works.
+- **Improved:** An older map pool is now headed "Previous Active Duty Map Pool" in every language.
+- **Fixed:** A pool's maps now keep the order they were picked in. A match without a map veto plays them in that order, and changing other match options no longer resets the maps.
+- **Fixed:** Turning custom maps or Map Veto off and on, or changing the match type and back, restores the earlier picks and pool instead of jumping to the newest pool. Older pools stay selected on matches, quick-hosted rooms and tournaments, and saving no longer creates a duplicate custom pool.
+
+### Tournaments
+- **New:** With no stages yet, the Stages section offers one-press formats: Groups + Playoffs, Swiss + Playoffs, Round Robin + Playoffs, and Single or Double Elimination. The add-stage form also gets a Cancel button.
+- **Improved:** Swiss stages that eliminate teams now take 8, 16, 24 or 32 teams, or one fewer, so no team sits out a round. The stage form and the guide offer only those sizes, a tournament set up with another size can't start, and Swiss stages already running play on unchanged.
+- **Fixed:** The Swiss bracket lists every team that advanced or was eliminated and counts a bye as a win. It keeps empty slots only for matches still to play, and league stages that eliminate nobody no longer show Advanced and Eliminated boxes.
+- **Fixed:** A tournament can no longer end up with two stages of the same number, even after a quick double click on Add Stage.
+- **Fixed:** The Match Rules form now shows a permission error when a save doesn't go through, instead of reporting success.
+
+### Demos & Replays
+- **New:** The 2D replay can play a team's voice from recorded calls, in-game voice and imported FACEIT demos. A voice bar offers captions or words on the map, mute, volume and markers showing when people talk, and staff can switch teams or pick Both teams.
+- **New:** In the 2D replay, a dead player who talks lights up in the player panel with their words beside it. Lines are translated into your language where your browser supports it, and you can hover a line to see the original.
+- **Improved:** When Turn voice into text is on, captions are written as soon as a demo is processed, so you no longer wait for them the first time you open the replay.
+- **Improved:** Voice captions now recognize short callouts like Mid, Con, A main and B site, and common slang like "dinked", refrag and util.
+- **Fixed:** Separate callouts are no longer merged into one caption line or shown at the wrong moment.
+- **Fixed:** Voice plays each burst of talk to its end instead of cutting off words, and the Captions / On the map switch appears as soon as words are on the way.
+
+### Streams & Highlights
+- **Improved:** The Studio program now runs at 60 fps by default. When its FPS is left on Default, it follows the match stream's frame rate, and the setting's label shows that rate.
+- **Improved:** Auto replays are prepared as soon as a round ends and air the moment the replay window opens, instead of waiting for freeze time.
+- **Fixed:** Camera replays no longer open or close on a moment of black, and replays in the Break scene no longer drop frames.
+- **Fixed:** After a match ends, the program shows "Be right back" instead of the game's main menu until the next match goes live.
+- **Fixed:** A replay whose play gains a late kill is cued again and saved again with the whole play.
+- **Fixed:** A play's "Saving" row on the desk now stays until its clip is uploaded, and clears on time for the undelayed camera.
+
+### Stats & Leaderboards
+- **New:** The leaderboard table shows each player's match count on every board that tracks matches.
+- **Improved:** Players who only play LAN matches now get the full ELO card, built from their LAN rating, with season comparisons and their place on last season's LAN board.
+
+### Moderation
+- **New:** Rokkan can check team voice for abuse by the same standard as chat and file a report for staff to review, with the words and a short clip. It is off by default, needs Turn voice into text to be on, and never punishes anyone automatically.
+
+### Self-hosting
+- **New:** Panels can turn recorded team voice into text on their own speech server, under Settings › Application › Cameras & microphones › Turn voice into text. It is off by default, lets you choose Large v3 Turbo or Small with the memory each needs, and gives way to game servers.
+- **New:** On panels with NVIDIA GPUs, the speech server runs on a free GPU node and hands the node back as soon as a match or other GPU work needs it.
+- **Improved:** Setting up the stream edge relay now checks your Cloudflare key first and gives a sign-in link when the key can't deploy the relay, and it tells you when a domain's nameserver switch is still pending. Long setup runs keep working after the sign-in key renews, and the guide explains when you get a sign-in link.
+- **Fixed:** The speech server now starts reliably after a panel update, even when the first attempt fails.
+
+### General
+- **Fixed:** Player names in any script now draw correctly on share and recap link pictures instead of as boxes, including Hindi, Arabic, Urdu, Hebrew, Korean, Chinese, Japanese, Thai and accented letters. Long names no longer run into the flag.
+
 ## Monday, December 14, 2026
 
 Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament screens for Studio, and many fixes to tournaments and match settings.
@@ -461,22 +510,5 @@ Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime
 ### General
 - **Fixed:** Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted.
 - **Fixed:** The privacy page now explains that GIF images load directly from GIPHY for everyone who sees them, not only for the person searching.
-
-## Saturday, November 28, 2026
-
-Today brings 10-man tables, a #play lobby and region channels to the Discord add-on, plus a fix for match maps ending a round short.
-
-### Matchmaking
-- **New:** The Discord Activity now has 10-man tables in marked voice channels, with ten seats and two backup spots. Once all ten are seated, anyone can start a draft where the two highest-ELO players captain with a 30-second pick clock, then the match's own veto runs in the table and players move to team voice channels when it goes live.
-- **New:** A #play channel in Discord shows a live board of queue counts and open rooms, and opening it in the Activity lets you quick queue, join or watch rooms, or host your own. Hosted rooms can be set to Open or Friends with a choice of draft mode, game mode and backups, and are removed 10 minutes after they empty.
-- **New:** Settings › Discord adds #play board and Tables tiles that check your setup and offer one-click fixes, such as creating a 10-Man channel or marking an existing voice channel as a table.
-- **Improved:** Tables follow the same entry rules as matchmaking, and when someone can't sit or a draft can't start, the message names the player or region that is blocking it.
-
-### Game servers
-- **Fixed:** On game nodes, a match map no longer restarts before CS2's win panel. The final round is now recorded and the map finishes, instead of staying live one round short.
-
-### General
-- **New:** The Discord add-on can build a server layout with a home for each region. Each home has a category with its own channels, a forum tagged LFT, LFP and Scrim, and a 10-man table, and members see only their own regions. Build Server Layout on Settings › Discord shows a preview of new and adopted channels first, along with warnings about missing permissions, Discord limits and unfinished regions.
-- **New:** After the layout is built, region homes stay in sync as you add, rename, turn off or delete regions, and deleted regions are archived as read-only. Region forums list Scrim Finder teams, tournament free agents and tournament teams looking for players, and update when they change.
 
 Older days are in [entries](entries).
