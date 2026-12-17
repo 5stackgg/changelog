@@ -2,6 +2,74 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-16",
+      "summary": "Today adds a larger speech model for match voice, evens out voice volume in demos, and fixes several issues in live streams, Studio and notifications.",
+      "sections": {
+        "new": [
+          {
+            "area": "Demos & Replays",
+            "text": "Turning voice into text can now use the Whisper Large v3 speech model. The model picker checks each model against the machine it would actually run on, including a GPU."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Administrators can re-read a match's voice from its demos and rewrite the text, including for matches that were never read. Voice that players deleted does not come back."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Demos & Replays",
+            "text": "Every player's voice in a demo now plays at the same loudness, so a quiet microphone is no longer drowned out by a loud one."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "The \"Turn voice into text\" setting now says each model needs RAM. When a model would run on a GPU, it also shows the graphics memory needed and how much the card has free."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "When captions aren't available, the replay's voice bar says why. They may still be in progress, they may have failed, or nothing said could be made out. Captions switch on by themselves when they arrive."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Turning voice into text recognizes more Nuke callouts, such as Marshmallow, Main, Red, Crane, Catwalk, top Hut, top Mini and under Heaven."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The Live stream latency help text now explains that streams on a TV delay never go below 1000 ms."
+          },
+          {
+            "area": "Studio",
+            "text": "Studio shows can now use an AMD GPU on nodes without AppArmor, such as a Debian container on Proxmox. The AMD GPU guide has been updated to match."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Streams & Highlights",
+            "text": "The live game camera on a TV delay now holds up much better on lossy connections, with far fewer broken frames."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Live streams and highlight clips no longer briefly fall about 50 to 100 ms behind the sound and then jump forward."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Teams without a logo now show their initials on the stream HUD, such as T1 and T2 instead of T for both. Custom HUDs and the HUD guide's example follow the same rule."
+          },
+          {
+            "area": "Studio",
+            "text": "Starting a show next to a game already streaming from an AMD GPU node now shares that GPU. Before, the show ran on the CPU or failed to start."
+          },
+          {
+            "area": "Studio",
+            "text": "When a Studio show can't start on an AMD GPU node, it now ends properly and releases the game and GPU it was holding."
+          },
+          {
+            "area": "Notifications",
+            "text": "A new article now appears and counts only once in the notification bell and in the phone app's icon badge."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-15",
       "summary": "Today adds recorded team calls with captions in the 2D replay, smoother stream replays, and a set of tournament and map pool fixes.",
       "sections": {

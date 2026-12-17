@@ -2,6 +2,32 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Wednesday, December 16, 2026
+
+Today adds a larger speech model for match voice, evens out voice volume in demos, and fixes several issues in live streams, Studio and notifications.
+
+### Demos & Replays
+- **New:** Turning voice into text can now use the Whisper Large v3 speech model. The model picker checks each model against the machine it would actually run on, including a GPU.
+- **New:** Administrators can re-read a match's voice from its demos and rewrite the text, including for matches that were never read. Voice that players deleted does not come back.
+- **Improved:** Every player's voice in a demo now plays at the same loudness, so a quiet microphone is no longer drowned out by a loud one.
+- **Improved:** The "Turn voice into text" setting now says each model needs RAM. When a model would run on a GPU, it also shows the graphics memory needed and how much the card has free.
+- **Improved:** When captions aren't available, the replay's voice bar says why. They may still be in progress, they may have failed, or nothing said could be made out. Captions switch on by themselves when they arrive.
+- **Improved:** Turning voice into text recognizes more Nuke callouts, such as Marshmallow, Main, Red, Crane, Catwalk, top Hut, top Mini and under Heaven.
+
+### Streams & Highlights
+- **Improved:** The Live stream latency help text now explains that streams on a TV delay never go below 1000 ms.
+- **Fixed:** The live game camera on a TV delay now holds up much better on lossy connections, with far fewer broken frames.
+- **Fixed:** Live streams and highlight clips no longer briefly fall about 50 to 100 ms behind the sound and then jump forward.
+- **Fixed:** Teams without a logo now show their initials on the stream HUD, such as T1 and T2 instead of T for both. Custom HUDs and the HUD guide's example follow the same rule.
+
+### Studio
+- **Improved:** Studio shows can now use an AMD GPU on nodes without AppArmor, such as a Debian container on Proxmox. The AMD GPU guide has been updated to match.
+- **Fixed:** Starting a show next to a game already streaming from an AMD GPU node now shares that GPU. Before, the show ran on the CPU or failed to start.
+- **Fixed:** When a Studio show can't start on an AMD GPU node, it now ends properly and releases the game and GPU it was holding.
+
+### Notifications
+- **Fixed:** A new article now appears and counts only once in the notification bell and in the phone app's icon badge.
+
 ## Tuesday, December 15, 2026
 
 Today adds recorded team calls with captions in the 2D replay, smoother stream replays, and a set of tournament and map pool fixes.
@@ -502,51 +528,5 @@ Today's changes make match pauses, round restores and draft check-ins more relia
 - **Improved:** Only players on a team, or a coach the match allows, can start a restore vote, and a players' vote ends after 30 seconds. Staff can end a vote and resume the match, and a refused resume now says why without using up a team's resume.
 - **Fixed:** When the game server plugin reloads during a pause, the pause comes back as the same kind, such as a technical pause, a staff hold or a pause for a missing player.
 - **Fixed:** A match that ends right after a round restore, through a surrender, forfeit, tie or admin result, no longer counts the rounds the restore undid.
-
-## Monday, November 30, 2026
-
-Today brings 5Stack Studio for producing broadcasts, ready-up breaks at halftime, and files and GIFs in match chat.
-
-### Matchmaking
-- **Fixed:** Matchmaking and draft room matches let captains and coaches call tactical timeouts by default.
-
-### Draft Rooms
-- **Fixed:** After a draft, players again have one minute to check in. After that, the host can swap in a backup or remove a no-show.
-- **Fixed:** Editing a quick-hosted draft room keeps its timeout settings, so players no longer lose tactical and technical timeouts when a change is saved.
-
-### Matches
-- **New:** With Pause at Halftime on, the match pauses at halftime and before each overtime until both teams type .r. Admins can end the break early, and organizers no longer get a Map Paused alert for these breaks.
-- **New:** Match chat and team match chat accept files and GIFs. In game, these show as a short tag after the message text.
-- **Improved:** When a tactical timeout or resume is refused, the message says who the match's settings allow. Spectators can no longer use a team's tactical timeout, and coaches can call one for their own side.
-- **Fixed:** Wingman and Duel matches keep their full overtime money instead of being capped at 8000.
-
-### Streams & Highlights
-- **Fixed:** A live stream follows the match to the next map of a series instead of staying on the previous map or the main menu.
-- **Fixed:** A highlight whose last kill ends the match keeps its full ending instead of cutting off right after the kill.
-
-### Studio
-- **New:** 5Stack Studio lets you produce a show for a tournament or match from one place, under a tournament's Manage › Studios or a match's Streams tab. It includes a producer desk with scenes, replays and graphics, a caster room with camera and talk-back, delayed feeds for co-streamers, and restreaming to Twitch, YouTube or any RTMP service.
-
-### Stats & Leaderboards
-- **New:** Admins can delete a public server season from its Edit Seasons dialog. Deleting any season that has already started now asks you to type its name.
-
-### Discord
-- **Improved:** Opening the Discord Activity in a voice channel now asks whether to join that party or stay in your website party, instead of moving you without asking.
-- **Fixed:** Turning on Discord join questions no longer fails when the server's onboarding names a channel or role that has since been deleted.
-- **Fixed:** The Discord Activity no longer gets stuck on its loading screen on self-hosted panels.
-
-### Notifications
-- **Improved:** The match found notification arrives in the language you use on the site instead of always in English.
-
-### Game servers
-- **New:** The Cookies plugin is available to install, so Retakes can keep each player's loadout preferences.
-- **Improved:** The custom plugin install path explains where a plugin zipped as its own folder goes. If such a plugin fails to install, the error message now suggests the right layout.
-- **Fixed:** A player who isn't allowed onto a server is kicked with the reason, instead of their game retrying the connection forever.
-
-### Self-hosting
-- **New:** Panels with NVIDIA GPU nodes can run 5Stack Studio's program output. The needed security profiles are installed on those nodes automatically.
-
-### General
-- **Fixed:** The privacy page now explains that GIF images load directly from GIPHY for everyone who sees them, not only for the person searching.
 
 Older days are in [entries](entries).
