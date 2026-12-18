@@ -2,6 +2,57 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Thursday, December 17, 2026
+
+Today's update brings matches on servers without the 5Stack plugin, themes and sponsors on stream overlays, Kick as a Studio destination, and full-core CPU pinning for game servers.
+
+### Matches
+- **New:** Each team's average ELO now shows beside its name on the scoreboard.
+- **Fixed:** A server start-up error no longer stays on a match once its server connects and the match is running normally.
+
+### Tournaments
+- **New:** Organizers can take a finished tournament match back to the start of its last round. This undoes the result, ELO and bracket move but keeps the veto, finished maps, earlier rounds and the same players, and the reset preview shows which round and score it returns to.
+
+### Demos & Replays
+- **New:** Cobblestone now has a radar in the 2D replay and the stream HUD, with both bomb sites marked.
+
+### Streams & Highlights
+- **New:** Stream overlays can now use your own theme, logo and sponsors. Settings › Broadcast HUDs offers six built-in themes or your own, sponsors in three layouts, and a live preview, and tournament organizers can give a tournament its own look under Manage tournament › Broadcast look. The look applies to the stream HUD and to Studio scenes, and the Broadcast HUDs guide explains how to set it up.
+- **New:** Live streams sent straight to a Twitch channel can now run on AMD GPU nodes, not just NVIDIA ones, and the streaming settings and guides say so.
+- **Improved:** On the stream HUD, a defuse kit now shows as a blue tab like the bomb's. The series box now puts the stage first and shows the picking team's logo under each map and the tournament's logo when it has one.
+- **Improved:** Live streams on NVIDIA nodes now use far less CPU.
+- **Fixed:** A live stream that can't recover after five minutes now ends with the reason shown, freeing its GPU node instead of appearing live with nothing behind it.
+
+### Studio
+- **New:** Kick is now its own destination for a Studio show, next to Twitch and YouTube, and only needs your stream key. Kick's server address also works under "Other app" exactly as Kick shows it, including on outputs you saved earlier.
+
+### Stats & Leaderboards
+- **New:** Administrators can void a finished match's ELO from the match's Fix a Problem menu, and restore it later. The match's result and stats stay, and later matches keep the points they earned.
+- **Improved:** On a phone, tapping an ELO change opens its breakdown, which stays open while you scroll it.
+
+### Notifications
+- **Improved:** Push notifications turn back on by themselves when the browser drops them on a device where you enabled them. Signing out or turning push off still ends them, and the next person on that device doesn't get yours.
+
+### Moderation & Support
+- **Improved:** Ban notices to administrators now name the player, including in phone notifications.
+
+### Game servers
+- **New:** You can now run matches on a stock CS2 or CS:GO server with RCON on and no 5Stack plugin. Choose "Plain server, no plugin" when creating a server: the panel shows what such servers can't offer, such as demos, cameras and the radar feed, and a new guide covers setup and troubleshooting.
+- **Improved:** CPU pinning now gives each game server a full CPU core and 3 GB of memory, raised while the server runs up to 6 GB. Each node shows how many servers fit with pinning on and off, a new guide explains the measured capacity on common CPUs, and the reserved CPU cores warning has been reworded to match.
+- **Fixed:** The list of players on a CS2 server no longer leaves anyone off when a slot in the middle is empty.
+- **Fixed:** Kick now works on CS2 servers and always removes the right player, and a ban now kicks the player right away on CS2.
+- **Fixed:** A server's on/off switch now shows only to administrators, the only people who can change it, and the guide now says the same.
+
+### Self-hosting
+- **New:** A new Community Edition guide explains what the version you run yourself includes, how to set up LAN matchmaking, and what to use instead of the features it leaves out.
+- **Fixed:** Community Edition panels can now change Auto cancel duration, Live match timeout and Veto pick timer in a new Match timing section of the settings page. Saving that page no longer overwrites hidden matchmaking settings.
+
+### General
+- **New:** 5stack.gg's welcome page now has a world map showing the regions and cities where matchmaking runs.
+- **Improved:** The FAQ and Terms now fit Community Edition panels. The Getting Around guide now matches the current navigation.
+- **Fixed:** Flipping a switch on the Matchmaking, Events, News, Streaming or Highlights settings no longer throws away edits you haven't saved, and Discard returns to the current saved values.
+- **Fixed:** Staff with fewer than three admin pages no longer see a pin star that did nothing.
+
 ## Wednesday, December 16, 2026
 
 Today adds a larger speech model for match voice, evens out voice volume in demos, and fixes several issues in live streams, Studio and notifications.
@@ -516,17 +567,5 @@ Studio broadcasts and the Discord Activity get a round of fixes and polish, and 
 ### Self-hosting
 - **Fixed:** After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them.
 - **Fixed:** The backups count shows how many are used out of your limit. An empty backup list no longer reads as full.
-
-## Tuesday, December 1, 2026
-
-Today's changes make match pauses, round restores and draft check-ins more reliable.
-
-### Draft Rooms
-- **Fixed:** The draft room's check-in minute now counts from when check-in opened, so a host can swap in for a no-show as soon as the timer runs out.
-
-### Matches
-- **Improved:** Only players on a team, or a coach the match allows, can start a restore vote, and a players' vote ends after 30 seconds. Staff can end a vote and resume the match, and a refused resume now says why without using up a team's resume.
-- **Fixed:** When the game server plugin reloads during a pause, the pause comes back as the same kind, such as a technical pause, a staff hold or a pause for a missing player.
-- **Fixed:** A match that ends right after a round restore, through a surrender, forfeit, tie or admin result, no longer counts the rounds the restore undid.
 
 Older days are in [entries](entries).
