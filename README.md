@@ -2,6 +2,58 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Friday, December 18, 2026
+
+Today brings CS:GO 5v5 matchmaking, TeamSpeak for LAN regions, server managers and a way to move a match to a fresh server, along with many game server fixes.
+
+### Matchmaking
+- **New:** CS:GO 5v5 matchmaking can be turned on in Settings › Matchmaking. It adds a CS:GO 5v5 row under More ways to play for parties of up to 5 or exactly 10, with its own map pool, ELO ladder and leaderboard, and CS:GO results never move CS2 ratings. Draft rooms can be hosted on CS:GO with that pool, and the settings page warns when nothing in your regions can host CS:GO.
+
+### Matches
+- **New:** In LAN regions with a TeamSpeak server, the match page and draft room show a TeamSpeak card with a seat for each player, one Join button and the TeamSpeak 3 download, and each team gets its own private channel. Coaches are muted during play except in tactical timeouts unless the new Coaches Can Always Talk option is on, and whoever runs the match can let a team's coach talk.
+- **New:** Fix a Problem › "The server has a problem" now moves the match to a new server in its region, including from a dedicated server, and picks up at the last saved round. Staff and tournament organizers can pick the node, and practice servers keep Reboot.
+- **New:** On servers without the 5Stack plugin, players get chat replies when they ready, unready, can't ready, or join a team in warmup, including who is still needed.
+- **Improved:** Matches on servers without the 5Stack plugin now handle knife picks, players on the wrong side and pauses the same way the plugin does, and a refused pick, resume or timeout says why.
+- **Fixed:** Reboot now shows only to people who can use it. The match page also updates its options when the first map starts, without a reload.
+
+### Tournaments
+- **New:** Fix a Problem on a finished tournament match offers "The last round has to be played again", which shows the map, round and score it goes back to before you confirm. The server then loads that round on its own, without asking the teams to vote.
+
+### Demos & Replays
+- **Fixed:** A map's demo is no longer sometimes lost when another file from the same match is uploaded just as the recording starts.
+- **Fixed:** An uploaded CS:GO demo, or one that breaks before any game data, now gets a clear error instead of an empty result.
+
+### Streams & Highlights
+- **New:** When a live stream isn't showing its match, its LIVE tag turns amber and says why, such as "Hang tight, reconnecting to Twitch", on the match page and the Watch page.
+- **Improved:** Twitch broadcasts from NVIDIA nodes now use about a quarter less CPU and memory at the same 1080p60 quality. The panel's CPU encoder setting now applies to them too.
+- **Fixed:** A live stream that can't get into its match server keeps trying to rejoin instead of giving up after three tries.
+
+### Career
+- **Fixed:** A player's Stacks balance now uses 2,500 Stacks per level when the setting is missing, matching the settings page. The Career guide now lists the current defaults of 160 XP a match, 80 for a win and 2,500 Stacks a level.
+
+### Notifications
+- **Fixed:** Self-hosted panels no longer list a Panel alerts setting under Staff alerts. Only 5stack.gg receives that alert.
+
+### Game servers
+- **New:** Administrators can name players who manage a single dedicated server without a staff role. Managers get a My Servers list and the server's page with its players, console, logs, settings and files, and files can now be downloaded.
+- **New:** When a CS2 update breaks the 5Stack plugin, administrators can switch a node, or the whole panel, to run Ranked CS2 servers without the plugin, and demos still record. Practice servers, renders and game modes keep the plugin.
+- **New:** Administrators can run one TeamSpeak 3 server in each LAN region from the Regions page. It supports 32 people on the free license, or more with a license you add, and can record voice like a 5Stack call. A new guide covers running TeamSpeak on a LAN, and panel updates now move TeamSpeak to newer releases because the built-in free license ends in July 2027.
+- **New:** You can set the memory each match server starts with, and administrators can set it for each public server. With CPU pinning on, a server near its limit is given more memory while it runs, up to double its starting amount. Administrators get bell alerts when memory is raised, can't be raised (Kubernetes older than 1.34 can't raise it), or runs out, and the CPU pinning guide covers it.
+- **New:** CS:GO matches can run on Ranked CS:GO dedicated servers, on nodes with CS:GO installed, and on rented servers. Each server the panel starts gets its own Steam game server token, made with your Steam Web API key, and each region shows whether it can host CS:GO.
+- **New:** Administrators can start a test player that joins a server as a real CS2 or CS:GO client from a free GPU node, so a match can be tested without anyone at a PC.
+- **Improved:** The server form now starts with a Game section for choosing CS2 or CS:GO, then the server's name. External servers choose to run with SwiftlyS2, CounterStrikeSharp or RCON only, and RCON only replaces the separate plain server choice and is for Ranked servers only.
+- **Improved:** A plain server's page no longer shows the plugin config. The guide explains how to move one onto the plugin by creating a new external server.
+- **Improved:** Crash reports from game servers never include server passwords or the Steam token.
+- **Fixed:** A dedicated server on a node can't be turned on while a match or practice session is still using its ports.
+- **Fixed:** A server's Players tab now lists everyone during a match on a plain CS2 server, and only connected players on CounterStrikeSharp servers, so Kick works.
+- **Fixed:** Ranked CS:GO servers now keep GOTV on, so their demos record.
+- **Fixed:** One broken file in a server's folder no longer stops plugin syncing or demo uploads for the whole node. A damaged CS2 version file no longer takes a node offline.
+
+### Self-hosting
+- **New:** A new guide lists what your panel sends to 5Stack, when, and how long it's kept. Data about a removed server is deleted 30 days after it's uninstalled, and the Diagnostics page now describes what turning crash reports off stops.
+- **Improved:** The panel now reserves only the CPU it uses, so it fits on a 2-core server, and the Requirements page says when you need more. On the node running the panel's database, game servers leave 2.5 CPUs for the panel.
+- **Improved:** The guides now explain how to send a debug bundle yourself from the browser console.
+
 ## Thursday, December 17, 2026
 
 Today's update brings matches on servers without the 5Stack plugin, themes and sponsors on stream overlays, Kick as a Studio destination, and full-core CPU pinning for game servers.
@@ -542,30 +594,5 @@ Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Di
 
 ### General
 - **Fixed:** Spanish labels for Linked Accounts and for linking and unlinking Discord now read correctly.
-
-## Wednesday, December 2, 2026
-
-Studio broadcasts and the Discord Activity get a round of fixes and polish, and self-hosted panels get two update and backup fixes.
-
-### Streams & Highlights
-- **Fixed:** The match page's Streams tab no longer plays a second copy of the stream. It now lists the streams and live player POVs, and dragging a stream to reorder it works again.
-
-### Studio
-- **Improved:** Caster status lines, the "Talking to you" badge, the caster room banner and output labels in Studio keep the same size in every state and language. Rows no longer jump when a caster goes on or off air.
-- **Fixed:** Starting a Studio show no longer fails when a match broadcast is already using the node's hardware encoder, and a show never keeps a broadcast from starting. When hardware encoding isn't available, the show encodes on the CPU and the producer desk shows "Encoding on CPU".
-- **Fixed:** The Studio home and the producer desk's caster list no longer stay stuck loading. Slow sections now say they are still loading, and real errors show in red.
-- **Fixed:** Matches without a name, such as LAN matches, are now named by their teams in the Studio match picker, producer desk and caster room.
-
-### Discord
-- **New:** Hosts and staff can close a Discord Activity room with Close room. It asks first when others are inside, and isn't available during a match or on permanent tables.
-- **Improved:** Join from the #play channel opens the table or room right in the Activity and seats you as soon as you're in its voice channel. It shows "You're in {name} · seat {n}", and Back to lobby keeps your seat.
-- **Improved:** Rooms you host or sit in now show Your room and Go to room instead of Join, and hosting takes one Open button with a single line of instructions.
-- **Improved:** The Discord Activity uses the site's smooth transitions between states and stays usable in small windows, with the main action always reachable and no sideways scrolling.
-- **Fixed:** Lobbies and voice parties are no longer left open when several members leave at once, and closing one of two open Activities no longer drops you.
-- **Fixed:** You can no longer join your own room or a table you already sit at. A host's unused empty room now closes when they move elsewhere.
-
-### Self-hosting
-- **Fixed:** After installing an update, your panel now restarts the node connectors on your nodes as it should, instead of failing before it gets to them.
-- **Fixed:** The backups count shows how many are used out of your limit. An empty backup list no longer reads as full.
 
 Older days are in [entries](entries).
