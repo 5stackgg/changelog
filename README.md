@@ -2,6 +2,19 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Saturday, December 19, 2026
+
+Settings forms are clearer about default values, and a few panel settings issues are fixed.
+
+### Demos & Replays
+- **Fixed:** The demo settings page no longer shows "Unsaved changes" right after it loads when nothing has been touched.
+
+### Game servers
+- **Improved:** New game servers now default to 32 max players, matching the default used when editing a server.
+
+### General
+- **Improved:** Text and number boxes with a default now start empty and show the default as greyed-out hint text. Leaving a settings box empty uses the default, and typing in a box then clearing it no longer counts as an unsaved change.
+
 ## Friday, December 18, 2026
 
 Today brings CS:GO 5v5 matchmaking, TeamSpeak for LAN regions, server managers and a way to move a match to a fresh server, along with many game server fixes.
@@ -563,36 +576,5 @@ Self-hosted panels can now mix NVIDIA and AMD GPU nodes, the stream HUD keeps th
 ### Self-hosting
 - **New:** A panel can now mix NVIDIA and AMD GPU nodes. The setup script offers a "Both NVIDIA and AMD" choice and asks which nodes have an AMD card. The GPU Nodes page can add an AMD node next to NVIDIA ones, and the other way round.
 - **New:** Live Twitch streams and Studio use the NVIDIA nodes. An older 5Stack service still allows only one brand per panel, and its message now tells you to update it. The GPU node guides are updated to cover mixing.
-
-## Thursday, December 3, 2026
-
-Today brings the new built-in 5Stack HUD for streams, a reworked Settings › Discord, and an easier countdown control for producers.
-
-### Streams & Highlights
-- **New:** Streams now use the built-in 5Stack HUD, with Cards and Photos layouts and 18 languages. A new HUD language setting applies to new streams and demos.
-- **New:** A Make a HUD guide explains how to build your own HUD file, including its layout, styles, motion, translations and import errors.
-- **Improved:** Settings › Broadcast HUDs labels each HUD by kind, previews the built-in HUDs, and lists the file, line and column of each problem when an import fails.
-- **Improved:** The broadcast deck highlights the HUD that is actually on air and shows whether it is loading, falling back or failing, and why.
-- **Improved:** Web HUDs stay in your library but can't be picked or set as the default yet. A stream set to one shows the 5Stack HUD and explains why.
-- **Fixed:** Restarting a match's game streamer no longer reorders its stream links.
-
-### Studio
-- **Improved:** The producer desk's countdown now has quick presets from 2 to 30 minutes plus Match start, and an hour-and-minute stepper. Times that have just passed are refused, and earlier times are set for tomorrow.
-- **Improved:** Running countdowns show on the Starting soon and Break cards, the Preview and Program monitors and the multiview, each with a button that clears the countdown without switching scenes.
-
-### Discord
-- **New:** Discord play rooms and 10-Man tables get a pinned Open 5Stack button that launches the Activity. A table can also be given a region to become that region's 10-Man.
-- **Improved:** Settings › Discord appears right away, and each tile checks on its own with a Try Again option. It is now split into an overview plus Bot & server, Community and Play in Discord pages, and old links still work.
-- **Improved:** Pressing Build Server Layout turns the preview into a live checklist of each step, ending with an Open in Discord link.
-- **Improved:** The Discord bot keeps your renames, moves and permission changes to its categories and region channels. Old archive categories are combined into one "5Stack Archive".
-- **Improved:** Pings are removed from Discord registration, and the bot deletes its old ping roles.
-- **Fixed:** Build Server Layout no longer gets stuck loading. It always finishes or says why it couldn't.
-- **Fixed:** The Discord bot no longer creates a duplicate matches category.
-
-### Self-hosting
-- **Improved:** Broadcasts now pick an idle GPU before a node where a Studio program is encoding on its CPU. Studio programs are also capped in how much CPU they use, so one can no longer take over a node.
-
-### General
-- **Fixed:** Spanish labels for Linked Accounts and for linking and unlinking Discord now read correctly.
 
 Older days are in [entries](entries).

@@ -2,6 +2,29 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-19",
+      "summary": "Settings forms are clearer about default values, and a few panel settings issues are fixed.",
+      "sections": {
+        "new": [],
+        "improved": [
+          {
+            "area": "Game servers",
+            "text": "New game servers now default to 32 max players, matching the default used when editing a server."
+          },
+          {
+            "area": "General",
+            "text": "Text and number boxes with a default now start empty and show the default as greyed-out hint text. Leaving a settings box empty uses the default, and typing in a box then clearing it no longer counts as an unsaved change."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Demos & Replays",
+            "text": "The demo settings page no longer shows \"Unsaved changes\" right after it loads when nothing has been touched."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-18",
       "summary": "Today brings CS:GO 5v5 matchmaking, TeamSpeak for LAN regions, server managers and a way to move a match to a fresh server, along with many game server fixes.",
       "sections": {
