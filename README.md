@@ -2,6 +2,71 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Monday, December 21, 2026
+
+Today adds RCON only mode for game server nodes, many Studio producer desk changes, TeamSpeak 6 support and a set of fixes for phones.
+
+### Draft Rooms
+- **Fixed:** A draft room can no longer be created as CS:GO or switched to CS:GO while CS:GO is turned off. Rooms already on CS:GO keep it.
+
+### Matches
+- **New:** Join TeamSpeak can open TeamSpeak 6 or TeamSpeak 3, chosen with an "Opens in" switch under the button that your browser remembers. With TeamSpeak 6, Join now puts you in your team's channel instead of Default Channel, and the TeamSpeak guide covers both apps.
+- **Improved:** On phones the match scoreboard fits the screen, with each player shown as a small face and a name, smaller numbers and the stats guide and More buttons beside the tabs. Tables that scroll sideways now fade at the edge.
+- **Fixed:** On phones a long status line no longer pushes the match header past its card or clips the score and buttons.
+
+### Tournaments
+- **Improved:** Closing registration and drawing a bracket do less work. Updating a stage's standings after a match finishes is about twice as fast.
+
+### Utility
+- **New:** Moderators can review lineups in batches. Open a lineup, choose Decline or Make public, move on to the next, and send all answers at once with Send Answers. Answers survive map changes, filters and reloads, and an answer is dropped if the author edits that lineup.
+
+### Demos & Replays
+- **Improved:** The 2D replay draws maps more cleanly. It shows only the playable area, opens roofs only over rooms, colours props by what they are and draws water as water. Site paint stays on the ground, site letters show over crates and bridges, and the lower floors of Vertigo and Nuke show only that floor.
+- **Fixed:** Demo uploads from game servers, game voice uploads and the storage check in Demo Settings work again with the panel's built-in storage.
+
+### Streams & Highlights
+- **New:** While a bomb is planted, health bars on the stream HUD stay at each player's real health and stripe the part the blast would take, turning red at 20 or less. Custom HUD files can use the same striped fill, and the HUD guide explains how.
+- **Improved:** Streams and highlight renders start CS2 sooner, and a highlight render starts CS2 while its demo is still downloading.
+- **Improved:** Streams, highlight renders and watched demos now get a CPU of their own on a busy node when one is spare.
+- **Fixed:** Seeking back from halftime in a Watch demo, and highlight clips of a half's last round, no longer leave CS2's scoreboard over the picture.
+- **Fixed:** A clip's link now shows the clip's preview in Discord from whatever page the clip is open on.
+- **Fixed:** A stream that crashes without reporting is cleared within 10 minutes instead of staying listed as live. Its place goes to the next waiting stream.
+- **Fixed:** Switching a live broadcast to another match no longer stops the broadcast when the stream can't be reached. It stays on its current match.
+
+### Studio
+- **New:** A producer can start the show before any match is picked, for example opening on Starting soon. The game joins once a match is picked.
+- **New:** The Rotation tile lets producers pick which tournament pages it cycles through. It also sets whether Auto-follow puts Break or Rotation on air between matches.
+- **New:** A caster's mic turns off during breaks, and a minute before the break ends a heads-up offers to turn it back on. If the show returns with the mic still off, the caster is asked to turn it on, but a mic the caster turned off themselves is left alone.
+- **Improved:** The producer desk's bottom row is gone. Economy, the board's position and its camera are now in the Scoreboard pop-up, and Game camera is on the Program label. The tournament rail counts down to the next match, and the instant replay filters sit in the top row.
+- **Fixed:** Auto-follow cuts back to Game only after the next match's TV delay has passed, so the program no longer shows CS2 loading.
+- **Fixed:** Changing Scoreboard settings before the show no longer makes Scoreboard the opening scene. A new "Open the show on this" button in its pop-up does that.
+
+### Career
+- **Improved:** The Career guide now describes flat XP, where every player earns the same per match, instead of the old rating bands.
+
+### Moderation & Support
+- **Fixed:** The Abandoned Matches tab on a player's Sanctions sheet pages correctly past 20 matches. If the list gets shorter, it returns to the last page that still exists.
+
+### Game servers
+- **New:** RCON only mode lets a panel, a node or a single node server run Ranked matches without the plugin, for example when a CS2 update breaks it. Turn it on in Settings › Servers, in the node page's plugin pin or in the server form, and read the new Running Without the Plugin guide for what works.
+- **New:** Region pages show CS2 and CS:GO separately for DatHost, each with the hourly price of a 5v5 and the number of cities. The Spend table groups DatHost rentals by game, and CS:GO matches only go to DatHost cities that host CS:GO.
+- **Improved:** A new CS:GO guide covers:
+- **Fixed:** On servers without the plugin, players who join are now counted as connected. Lineup players who switch sides after the match goes live are sent back, and anyone placed on a team who isn't in a lineup is moved off it.
+- **Fixed:** On servers without the plugin, a player who was sent back to their side is no longer sent off again when they rejoin.
+- **Fixed:** A server without the plugin is looked after again within about 30 seconds after the panel restarts, instead of two minutes.
+- **Fixed:** CS:GO matches are no longer placed on your own nodes in regions that use Steam relay, because players can't join them there.
+- **Fixed:** Out-of-memory alerts for game servers are no longer missed or repeated when a node's clock is wrong.
+
+### Self-hosting
+- **New:** Admins can choose who gets each unfinished feature in Settings › Health › Beta features: off, staff only or everyone. The page is hidden when there are no beta features.
+- **Fixed:** The update script now repairs the gateway setup that k3s 1.37.4 can leave failed after moving a panel from 1.36. A failed reinstall can no longer lead to Traefik being removed, and when an install step never ran the script says why.
+
+### General
+- **Improved:** Pages fit phones better. The page switcher fits the screen, and large headlines, profile numbers, stat tiles and page titles are a step smaller.
+- **Fixed:** The in-app browsers of Steam and Pinterest now open the full site instead of a plain preview page. Links copied from Steam's browser show the right preview in Discord.
+- **Fixed:** Settings › Teams saves a size typed again right after a save, and no longer goes on showing an older value.
+- **Fixed:** Settings › Branding keeps unsaved text and colour edits when a switch or logo upload saves.
+
 ## Saturday, December 19, 2026
 
 Settings forms are clearer about default values, and a few panel settings issues are fixed.
@@ -559,22 +624,5 @@ Today adds per-platform stream quality settings, runs Studio on AMD GPUs, and le
 - **Improved:** Discord support messages, forum guides, the Play page and Steam presence use your panel's Branding name.
 - **Improved:** The welcome page's Watch picture shows a real 5Stack broadcast with the 5Stack HUD.
 - **Fixed:** A two-finger sideways swipe at the edge of a wide table, such as the match scoreboard, no longer makes the browser go back or forward.
-
-## Friday, December 4, 2026
-
-Self-hosted panels can now mix NVIDIA and AMD GPU nodes, the stream HUD keeps the Round MVP up longer, and finished maps no longer pause when a player leaves.
-
-### Matches
-- **Fixed:** A player leaving as the last round ends no longer pauses the finished map, so organizers stop getting a Map Paused alert at the end of a match. Restoring a round at the last second still pauses and waits for the players.
-
-### Streams & Highlights
-- **Improved:** The Round MVP card on the stream HUD now stays up for the first five seconds of the next freezetime. The "wins the round" banner still leaves when the round ends. The Make a HUD guide now explains how custom HUDs can do the same.
-
-### Studio
-- **Fixed:** Turning off a Studio destination now stops that stream right away on GPU nodes running Ubuntu 26.04. Before this fix, it kept streaming.
-
-### Self-hosting
-- **New:** A panel can now mix NVIDIA and AMD GPU nodes. The setup script offers a "Both NVIDIA and AMD" choice and asks which nodes have an AMD card. The GPU Nodes page can add an AMD node next to NVIDIA ones, and the other way round.
-- **New:** Live Twitch streams and Studio use the NVIDIA nodes. An older 5Stack service still allows only one brand per panel, and its message now tells you to update it. The GPU node guides are updated to cover mixing.
 
 Older days are in [entries](entries).
