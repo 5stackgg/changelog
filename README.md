@@ -2,6 +2,58 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Tuesday, December 22, 2026
+
+Today's update rebuilds 3D replay maps, fixes stats after a match is restored to an earlier round, and changes how rented DatHost servers are limited.
+
+### Matches
+- **Fixed:** When everyone leaves a plain server mid-map and comes back, the match picks up from the round it was at, paused until both teams are ready, instead of restarting at 0-0 in warmup. A map with no rounds played yet goes back to warmup and ready-up.
+
+### Tournaments
+- **Fixed:** Stage standings no longer count kills and rounds that a match restore undid.
+
+### Leagues & Events
+- **Improved:** Who holds an award from a non-public event is shown only to people who can see that event, and to the holder.
+
+### Utility
+- **New:** Each lineup has a shareable page that works signed out. It shows where to stand, the throw's path, the six public lineups that land closest, the pictures and how to throw, with Save Lineup and Practice This. On 5stack.gg, a lineup's share menu also has Download Short once its vertical Short is ready.
+- **New:** Flash lineup previews place bots where players of the other side usually stand, and end on the ones the flash blinds, with each blind time shown.
+- **New:** Administrators can download the public lineup library from Settings › Utility and import that file on another panel. Large files are imported in parts.
+- **Improved:** Lineup Shorts play the game's own sound, and the text on flash Shorts no longer covers the blind times.
+- **Improved:** The utility maps fill the full width on desktop, four across.
+- **Improved:** Place names on the utility map start hidden. The labels button still turns them on, and that choice is remembered.
+- **Fixed:** Lineup preview films no longer show a "Slow server frame" warning in the corner.
+- **Fixed:** The upvote arrow and number in the lineup panel line up with the button beside them.
+
+### Demos & Replays
+- **Improved:** In 3D, the replay map keeps every roof, wall and tower and fades a soft circle only where one hides a player or a planted bomb. The circle opens just before a player walks under cover. Office and Vertigo stay cut open as before.
+- **Improved:** 3D maps have whole buildings and walls, finer small details like railings and benches, and colours taken from the game's own materials. Map files are smaller.
+- **Improved:** Several maps look closer to the game. Cobble has closed towers and snow on roofs. Train's trains have their real colours, Anubis's obelisk stands whole, and Nuke's dome no longer hides Ramp.
+- **Fixed:** Chimney smoke on Italy is no longer drawn as large brown sheets.
+
+### Streams & Highlights
+- **Improved:** Highlight clips get ready several seconds faster per kill on maps a node has already rendered.
+- **Fixed:** The first AWP kill recorded after the game starts no longer freezes briefly at the shot.
+
+### Studio
+- **Fixed:** Scoreboard graphics no longer count kills, deaths and assists from rounds that a match restore undid.
+
+### Stats & Leaderboards
+- **Fixed:** Season awards, the K/D and headshot leaderboards, head to head, multi-kills, nemesis, weapon stats, damage and player roles no longer count rounds that a match restore undid. Restoring forward again brings the numbers back.
+- **Fixed:** Kills, damage, grenades and bomb events in the seconds after a round ends now count toward that round, not the next one.
+- **Fixed:** A kill made after a round was already decided no longer creates a clutch. Restoring a match no longer creates false clutches.
+- **Fixed:** When a round's first two kills happen at the same moment, the opening duel goes to the same player on every page.
+
+### Players & Teams
+- **Improved:** Roles on a player's Performance tab load much faster.
+- **Fixed:** The "How we work out these stats" link shows only on the Performance and Matches tabs.
+
+### Game servers
+- **New:** CS:GO matches run on your own nodes in Steam Relay regions again. Players join at the server's own address, while CS2 stays on the relay. The region page and the self-hosting guide explain this.
+- **Improved:** Rented DatHost servers are limited by the money in the DatHost account instead of a monthly cap. The Spend overview shows about how many more matches the balance covers. Administrators get alerts when it runs low, when renting stops, or when the balance can't be read.
+- **Improved:** DatHost rentals are sized and priced by the match's own player slots, and substitutes no longer add slots.
+- **Improved:** The live region list loads faster on panels that rent from DatHost.
+
 ## Monday, December 21, 2026
 
 Today adds RCON only mode for game server nodes, many Studio producer desk changes, TeamSpeak 6 support and a set of fixes for phones.
@@ -591,38 +643,5 @@ Player profiles now show where a player stands in the current season.
 
 ### Stats & Leaderboards
 - **New:** While a competitive season is running, the rank plate on player profiles shows both the current season rank and the all-time rank, each linking to its leaderboard. The season rank shows when a player is still placing, and outside a season the plate looks as it did before.
-
-## Saturday, December 5, 2026
-
-Today adds per-platform stream quality settings, runs Studio on AMD GPUs, and lets matches on 5stack.gg start on rented servers when every server is busy.
-
-### Draft Rooms
-- **Fixed:** Draft rooms show a region's name, as set on the Regions page, instead of its code. This applies to the room list, the quick join card, the room details, the header bar and the phone settings sheet.
-
-### Streams & Highlights
-- **New:** Admins can set the output size, frame rate and bitrate for match streams, Studio programs, and each Twitch, YouTube or RTMP destination. Nothing changes until a value is saved, and Twitch destinations without a set bitrate stay at 6000 kbps.
-- **New:** Admins can choose the NVIDIA encoder preset for live streams, and the bitrate and preset for highlight clips.
-- **Improved:** NVIDIA streams and clips encode at a higher-quality H.264 profile, and restreamed destinations have smoother bitrate peaks.
-- **Improved:** AMD live streams use constant bitrate, so they stay within the set limit when the picture starts moving.
-- **Improved:** In the horizontal HUD, the panel for the player on screen is the same height as the player cards, even with a camera on.
-- **Improved:** The top-left panel fits every language. The round MVP's reason gets its own line with a badge, and best-of-5 and longer series show each map as an icon with its score or status.
-
-### Studio
-- **Improved:** Studio destinations that need the same lower quality share one encode, so equal settings never use a second encoder. An encode that stops comes back on its own, and one whose GPU encoder fails twice moves to software encoding.
-- **Fixed:** A live Studio program goes dark while the panel restarts and comes back afterwards, instead of ending.
-
-### Game servers
-- **New:** On 5stack.gg, a match can start on a rented CS2 server when every server in its region is busy or the region has none. The server is removed when the match ends, and player-made matches use at most one rented server at a time per creator.
-
-### Self-hosting
-- **New:** Studio programs run on AMD GPU nodes too. The setup script installs Studio support on panels with NVIDIA or AMD GPUs.
-- **Fixed:** The GPU nodes page shows the Studio programs running on each node, instead of showing those nodes as Idle.
-- **Fixed:** The web app's Kubernetes liveness check uses its health route instead of loading the whole site.
-
-### General
-- **Improved:** Your panel's icons, colors and settings appear on the first load, so a reload no longer flashes the default look. Pages also load when the panel's settings are slow to answer.
-- **Improved:** Discord support messages, forum guides, the Play page and Steam presence use your panel's Branding name.
-- **Improved:** The welcome page's Watch picture shows a real 5Stack broadcast with the 5Stack HUD.
-- **Fixed:** A two-finger sideways swipe at the edge of a wide table, such as the match scoreboard, no longer makes the browser go back or forward.
 
 Older days are in [entries](entries).

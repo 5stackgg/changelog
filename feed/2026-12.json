@@ -2,6 +2,130 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-22",
+      "summary": "Today's update rebuilds 3D replay maps, fixes stats after a match is restored to an earlier round, and changes how rented DatHost servers are limited.",
+      "sections": {
+        "new": [
+          {
+            "area": "Utility",
+            "text": "Each lineup has a shareable page that works signed out. It shows where to stand, the throw's path, the six public lineups that land closest, the pictures and how to throw, with Save Lineup and Practice This. On 5stack.gg, a lineup's share menu also has Download Short once its vertical Short is ready."
+          },
+          {
+            "area": "Utility",
+            "text": "Flash lineup previews place bots where players of the other side usually stand, and end on the ones the flash blinds, with each blind time shown."
+          },
+          {
+            "area": "Utility",
+            "text": "Administrators can download the public lineup library from Settings › Utility and import that file on another panel. Large files are imported in parts."
+          },
+          {
+            "area": "Game servers",
+            "text": "CS:GO matches run on your own nodes in Steam Relay regions again. Players join at the server's own address, while CS2 stays on the relay. The region page and the self-hosting guide explain this."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Leagues & Events",
+            "text": "Who holds an award from a non-public event is shown only to people who can see that event, and to the holder."
+          },
+          {
+            "area": "Utility",
+            "text": "Lineup Shorts play the game's own sound, and the text on flash Shorts no longer covers the blind times."
+          },
+          {
+            "area": "Utility",
+            "text": "The utility maps fill the full width on desktop, four across."
+          },
+          {
+            "area": "Utility",
+            "text": "Place names on the utility map start hidden. The labels button still turns them on, and that choice is remembered."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "In 3D, the replay map keeps every roof, wall and tower and fades a soft circle only where one hides a player or a planted bomb. The circle opens just before a player walks under cover. Office and Vertigo stay cut open as before."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "3D maps have whole buildings and walls, finer small details like railings and benches, and colours taken from the game's own materials. Map files are smaller."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Several maps look closer to the game. Cobble has closed towers and snow on roofs. Train's trains have their real colours, Anubis's obelisk stands whole, and Nuke's dome no longer hides Ramp."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Highlight clips get ready several seconds faster per kill on maps a node has already rendered."
+          },
+          {
+            "area": "Players & Teams",
+            "text": "Roles on a player's Performance tab load much faster."
+          },
+          {
+            "area": "Game servers",
+            "text": "Rented DatHost servers are limited by the money in the DatHost account instead of a monthly cap. The Spend overview shows about how many more matches the balance covers. Administrators get alerts when it runs low, when renting stops, or when the balance can't be read."
+          },
+          {
+            "area": "Game servers",
+            "text": "DatHost rentals are sized and priced by the match's own player slots, and substitutes no longer add slots."
+          },
+          {
+            "area": "Game servers",
+            "text": "The live region list loads faster on panels that rent from DatHost."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "When everyone leaves a plain server mid-map and comes back, the match picks up from the round it was at, paused until both teams are ready, instead of restarting at 0-0 in warmup. A map with no rounds played yet goes back to warmup and ready-up."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Stage standings no longer count kills and rounds that a match restore undid."
+          },
+          {
+            "area": "Utility",
+            "text": "Lineup preview films no longer show a \"Slow server frame\" warning in the corner."
+          },
+          {
+            "area": "Utility",
+            "text": "The upvote arrow and number in the lineup panel line up with the button beside them."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Chimney smoke on Italy is no longer drawn as large brown sheets."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The first AWP kill recorded after the game starts no longer freezes briefly at the shot."
+          },
+          {
+            "area": "Studio",
+            "text": "Scoreboard graphics no longer count kills, deaths and assists from rounds that a match restore undid."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "Season awards, the K/D and headshot leaderboards, head to head, multi-kills, nemesis, weapon stats, damage and player roles no longer count rounds that a match restore undid. Restoring forward again brings the numbers back."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "Kills, damage, grenades and bomb events in the seconds after a round ends now count toward that round, not the next one."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "A kill made after a round was already decided no longer creates a clutch. Restoring a match no longer creates false clutches."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "When a round's first two kills happen at the same moment, the opening duel goes to the same player on every page."
+          },
+          {
+            "area": "Players & Teams",
+            "text": "The \"How we work out these stats\" link shows only on the Performance and Matches tabs."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-21",
       "summary": "Today adds RCON only mode for game server nodes, many Studio producer desk changes, TeamSpeak 6 support and a set of fixes for phones.",
       "sections": {
