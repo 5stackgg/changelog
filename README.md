@@ -2,6 +2,43 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Wednesday, December 23, 2026
+
+Today's update brings automatic YouTube Shorts for grenade lineups, sharper and smoother replays, and fixes for leagues and tournaments.
+
+### Tournaments
+- **Improved:** Players banned from the platform can no longer register a team, join a tournament roster or enter as a free agent. A ban given after sign-up takes the player out until the tournament starts, and the notice to the captain and organizer now says when this leaves the team short of players.
+- **Fixed:** A tournament page no longer stays blank until a reload. The loading outline now stays until the page is ready.
+
+### Leagues & Events
+- **Fixed:** League matches can now be created on panels with servers in several regions. When a season names no region, the two teams choose it.
+- **Fixed:** A banned player on a roster no longer stops a league season from starting, and one season that can't start no longer holds up the others. Administrators are told when a season is more than a day past its start so they can start it from its page.
+- **Fixed:** When a suggested league match time is refused, the other team's original offer now stays in place.
+
+### Utility
+- **New:** Administrators can connect a YouTube channel under Settings > YouTube and Kick to post public lineups as Shorts automatically, each into its map's playlist. Lineups that are already public go up one after another, and new ones post at most 3 a day. The Google client ID and secret can now be entered right on that page.
+
+### Demos & Replays
+- **New:** Smokes and fires hidden by a roof, wall or tree now show through it in the 3D replay, as players already do.
+- **Improved:** Replays run smoother on slower devices by lowering sharpness while playing and restoring it when paused. A paused replay also uses far less power.
+- **Fixed:** Several replay map problems are fixed. Buildings at the map's edge are no longer sliced off, and planter soil no longer looks like roofs. Mirage keeps its sandstone walls, and Vertigo no longer has floating crane cables.
+
+### Streams & Highlights
+- **Fixed:** Deleted highlights no longer show as "Missing" or count as failures in the render queue. "Retry all clips" now renders only the clips it counts, and old failures are hidden.
+
+### Career
+- **New:** A player's first 5Stack match now earns 1,000 Stacks, once per account. Imported matches no longer earn Stacks.
+
+### Notifications
+- **Improved:** Notices in the bell now show their full message instead of cutting off after one line.
+
+### Self-hosting
+- **Improved:** Replay map rebuilds are faster and wait for enough free memory, so they no longer starve game servers on the same node. Finished maps are kept if a rebuild runs out of time.
+- **Improved:** The GPU node page shows when a shader bake is downloading its image and why the download failed. A bake whose image keeps failing now ends with the real error.
+
+### General
+- **New:** Streamers get a Streaming section in the left menu, with Creator Night and Studio. Who can see them is unchanged.
+
 ## Tuesday, December 22, 2026
 
 Today's update rebuilds 3D replay maps, fixes stats after a match is restored to an earlier round, and changes how rented DatHost servers are limited.
@@ -636,12 +673,5 @@ Studio gets instant replays, a new Studio page and a chat with casters, alongsid
 
 ### General
 - **Improved:** The site's dark theme is now a neutral black with grey topo lines, removing the faint purple tint seen on some screens.
-
-## Sunday, December 6, 2026
-
-Player profiles now show where a player stands in the current season.
-
-### Stats & Leaderboards
-- **New:** While a competitive season is running, the rank plate on player profiles shows both the current season rank and the all-time rank, each linking to its leaderboard. The season rank shows when a player is still placing, and outside a season the plate looks as it did before.
 
 Older days are in [entries](entries).
