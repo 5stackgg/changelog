@@ -2,6 +2,53 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Thursday, December 24, 2026
+
+Today brings a full-screen match screen for casters, faster Studio replays, live changes to freeze time and round restart delay, and a smoother 3D replay.
+
+### Matches
+- **New:** Match settings have a Freeze Time field next to Round Restart Delay. Both can be changed while a match is live, including tournament matches whose other rules stay locked, and the change reaches the game server right away. The match and tournament guides explain how.
+
+### Utility
+- **Improved:** Lineup aim close-ups are shown as filmed, with a ring on the exact point to aim at. "Jump" now reads "Jump throw" wherever a lineup says how it is thrown.
+- **Improved:** Pressing play in a lineup clears the picture at once, and the controls come back when you move the mouse. Highlights and the media viewer do the same.
+- **Improved:** Collecting a match's grenade lineups no longer slows down the rest of the site.
+
+### Demos & Replays
+- **Improved:** The 3D replay keeps one steady see-through opening around everyone alive. Nearby players share one opening with a soft edge, sealed buildings like Nuke's silo fade as a whole, and nothing pops open or shut as players move.
+- **Improved:** Maps in the 3D replay open without freezing the page and draw faster.
+- **Fixed:** The 2D replay no longer shows a dark circle on Nuke, or shadows from anything else it hides.
+
+### Streams & Highlights
+- **New:** A Studio show that starts before its match now plays on the Watch page, and its viewers stay with it when the match takes over. A live match's own players and coaches don't see its show.
+- **Improved:** The Watch page knows what is live almost immediately and no longer jumps while a show loads. A show displays its name and status until its video starts.
+
+### Studio
+- **New:** Casters get a Match screen button that opens a full-screen window with lineups, the map veto and each team's earlier matches in the tournament. Tabs, arrow keys or a presentation clicker change the topic, it follows the show's match, and long names and large map pools fit on screen.
+- **New:** Setup has a Round timers section for changing Round Restart Delay and Freeze Time of the show's match without leaving the Studio.
+- **New:** Auto replays can air seconds after a round, using the stream's own picture when it showed every kill of the round's best play. Otherwise the replay camera's view airs as before.
+- **Improved:** Replays from the replay camera are ready sooner, so more of them air before the next round. A replay that would be late now starts later in the play instead of being dropped. The live streaming guide notes that replays for a live audience need a TV delay of at least 1 second.
+- **Fixed:** Replays load again on the current CS2 build.
+- **Fixed:** Casters keep the K/D and starting five of the show's match after it ends, and when many matches are live.
+
+### Career
+- **New:** Moving backgrounds, banners and frames hold still while you are on a match server and start again when you leave. A small notice explains this once, and phones are not affected.
+- **Improved:** Profiles and the Locker with a moving background put less load on your graphics card and use less graphics memory, and look the same.
+- **Fixed:** Avatar frames no longer turn off the blur behind the tab strip on profiles.
+
+### Game servers
+- **New:** A LAN region's TeamSpeak server can run on a set of chosen nodes and moves to another one when its node goes down. The region also picks TeamSpeak 3 or 6, so players no longer have to choose.
+- **Improved:** Demos are now recorded from CS2's second TV, which has no delay, so servers with a long TV delay no longer run out of memory when a match ends. Viewers still get the delay, and ending a match from the site stops this recording too.
+- **Fixed:** On servers without the CS2 server plugin, a match's round restart delay now takes priority over the server's own config.
+
+### Self-hosting
+- **Improved:** Memory alerts for a match now make clear that it was the match's own server that ran out of memory, not the whole machine.
+
+### General
+- **Improved:** The Noise Suppression switch in voice chat now filters out typing and fan noise on your own computer, so typing no longer opens your mic. It covers voice chat, calls and the match camera's microphone.
+- **Improved:** Removing a picture's background in the image crop dialog and the roster photo editor no longer freezes the page.
+- **Improved:** Search engines now link straight to match pages and news posts. Events shared with friends and personal recaps are kept out of search.
+
 ## Wednesday, December 23, 2026
 
 Today's update brings automatic YouTube Shorts for grenade lineups, sharper and smoother replays, and fixes for leagues and tournaments.
@@ -618,60 +665,5 @@ Today brings a reworked Studio producer desk, city choice for rented servers, a 
 ### General
 - **New:** Signed-out visitors can pick their language, and titles now show tooltips.
 - **Fixed:** Russian and Ukrainian plurals now read correctly.
-
-## Monday, December 7, 2026
-
-Studio gets instant replays, a new Studio page and a chat with casters, alongside stream quality settings and fixes for tournaments, game servers and self-hosted panels.
-
-### Matchmaking
-- **Fixed:** Scrim Finder screens, including the scrim board, team sheets and "looking for scrims" cards, now show region names instead of codes. The scrim board's Region and Maps filters work again.
-
-### Tournaments
-- **Fixed:** Organizers can now create custom awards from a placement picker. The podium updates as soon as awards are switched on or off.
-- **Fixed:** On panels installed before competitive seasons, finishing a map in a tournament with ELO turned off works again, and so does turning on tournament awards. Updating fixes this.
-- **Fixed:** Accepting an invite to a tournament that is still in Setup no longer opens a broken page.
-
-### Coach
-- **New:** Settings › Application › AI collects the AI settings in one place. It has a switch for match reviews, AI chat moderation (moved here from Chat), Rokkan's daily and monthly question limits per player, and a monthly budget for Rokkan.
-
-### Demos & Replays
-- **Fixed:** Demo and highlight file sizes now count a GB as 1,000,000,000 bytes, matching the panel's storage totals.
-- **Fixed:** A branded panel no longer imports its own match demos again as outside matches.
-
-### Streams & Highlights
-- **New:** Settings › Application › Video Encoding has advanced stream quality options for match streams, the Studio program, Twitch, YouTube and other RTMP destinations: resolution, frame rate, video bitrate and audio bitrate. You can also set the bitrate of highlight and utility videos and the NVIDIA encoder preset for live streams and highlights.
-- **Improved:** Live streams encoded on NVIDIA GPUs stall less after a scene change on a limited upload.
-- **Fixed:** Live streams no longer show torn frames during camera pans.
-- **Fixed:** Player cameras on the stream HUD keep their shape and are no longer zoomed in when boxes of different shapes, such as the side panel and the round MVP card, are on screen together. Both cameras stay live, and the horizontal HUD's narrow panel now fits a long K/D/A line and a three-digit ADR.
-
-### Studio
-- **New:** Studio has instant replays. The producer desk's Replay desk lets you pick any aired kill, watch it from any player or in slow motion off air, then send it to air. Auto replays show the round's best play in freeze time and recent big plays in tactical timeouts. A show with replays needs two GPU nodes.
-- **New:** The match page has one Open Studio button that goes straight to the producer desk. On the desk, the Live monitor walks you through going live, waiting for a GPU and starting the show. A status strip with stream links under the player replaces the Streams tab.
-- **New:** The Control Room is now part of Studio. The desk has a Game camera panel with player cameras, the auto-director and HUD controls. A new Studio page lists your studios and live and upcoming matches.
-- **New:** Notes to casters are now a chat. Everyone shares one room, each caster has a private room with the producers, and you can see who has read your latest message. Casters can reply from the caster booth.
-- **New:** Studio programs can now run on AMD GPU nodes as well as NVIDIA ones. Live streams sent straight to Twitch still need NVIDIA.
-- **Fixed:** On the Studio producer desk, output rows, the countdown and the casters' status line up properly on narrow screens and phones.
-
-### Stats & Leaderboards
-- **Fixed:** In a season's Awards section, long award names and prize lists now wrap instead of overflowing. One click outside the award editor now closes both the editor and the season panel.
-
-### Players & Teams
-- **Fixed:** Daily team suggestions work again.
-
-### Discord
-- **New:** Discord Tables are now Auto Matchmaking, which keeps one 10-Man voice channel with a free seat in every region. When a region's 10-Mans fill up, the bot opens another one, up to 4 per region, and deletes the extra once it is empty. The #play board is now called the Activity.
-
-### Game servers
-- **New:** The in-game server name, the "Log in at …" join line and the scoreboard's website button now use your panel's brand and website. Unbranded self-hosted panels no longer send players to 5stack.gg.
-- **Fixed:** A dedicated server's plugin config now includes your panel's website, and the docs explain what it is for.
-
-### Self-hosting
-- **Improved:** The GPU nodes page now lists running Studio programs, each with a Stop button, and nodes in use by them no longer show as idle.
-- **Fixed:** On Backblaze B2 and other versioned storage, pruned database backups and deleted files are now actually removed instead of hidden. Existing buckets shrink back to the newest 7 backups, and deleted backups can still be recovered for a week.
-- **Fixed:** Demo and highlight storage limits now count a GB as 1,000,000,000 bytes, so a 30 GB limit stays at 30 GB. A panel close to its limit trims its oldest demos or highlights once on the next cleanup.
-- **Fixed:** Panels on k3s 1.37.3 now repair the Gateway API chart that kept failing to install.
-
-### General
-- **Improved:** The site's dark theme is now a neutral black with grey topo lines, removing the faint purple tint seen on some screens.
 
 Older days are in [entries](entries).

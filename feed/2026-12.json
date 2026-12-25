@@ -2,6 +2,118 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-24",
+      "summary": "Today brings a full-screen match screen for casters, faster Studio replays, live changes to freeze time and round restart delay, and a smoother 3D replay.",
+      "sections": {
+        "new": [
+          {
+            "area": "Matches",
+            "text": "Match settings have a Freeze Time field next to Round Restart Delay. Both can be changed while a match is live, including tournament matches whose other rules stay locked, and the change reaches the game server right away. The match and tournament guides explain how."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "A Studio show that starts before its match now plays on the Watch page, and its viewers stay with it when the match takes over. A live match's own players and coaches don't see its show."
+          },
+          {
+            "area": "Studio",
+            "text": "Casters get a Match screen button that opens a full-screen window with lineups, the map veto and each team's earlier matches in the tournament. Tabs, arrow keys or a presentation clicker change the topic, it follows the show's match, and long names and large map pools fit on screen."
+          },
+          {
+            "area": "Studio",
+            "text": "Setup has a Round timers section for changing Round Restart Delay and Freeze Time of the show's match without leaving the Studio."
+          },
+          {
+            "area": "Studio",
+            "text": "Auto replays can air seconds after a round, using the stream's own picture when it showed every kill of the round's best play. Otherwise the replay camera's view airs as before."
+          },
+          {
+            "area": "Career",
+            "text": "Moving backgrounds, banners and frames hold still while you are on a match server and start again when you leave. A small notice explains this once, and phones are not affected."
+          },
+          {
+            "area": "Game servers",
+            "text": "A LAN region's TeamSpeak server can run on a set of chosen nodes and moves to another one when its node goes down. The region also picks TeamSpeak 3 or 6, so players no longer have to choose."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Utility",
+            "text": "Lineup aim close-ups are shown as filmed, with a ring on the exact point to aim at. \"Jump\" now reads \"Jump throw\" wherever a lineup says how it is thrown."
+          },
+          {
+            "area": "Utility",
+            "text": "Pressing play in a lineup clears the picture at once, and the controls come back when you move the mouse. Highlights and the media viewer do the same."
+          },
+          {
+            "area": "Utility",
+            "text": "Collecting a match's grenade lineups no longer slows down the rest of the site."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "The 3D replay keeps one steady see-through opening around everyone alive. Nearby players share one opening with a soft edge, sealed buildings like Nuke's silo fade as a whole, and nothing pops open or shut as players move."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Maps in the 3D replay open without freezing the page and draw faster."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The Watch page knows what is live almost immediately and no longer jumps while a show loads. A show displays its name and status until its video starts."
+          },
+          {
+            "area": "Studio",
+            "text": "Replays from the replay camera are ready sooner, so more of them air before the next round. A replay that would be late now starts later in the play instead of being dropped. The live streaming guide notes that replays for a live audience need a TV delay of at least 1 second."
+          },
+          {
+            "area": "Career",
+            "text": "Profiles and the Locker with a moving background put less load on your graphics card and use less graphics memory, and look the same."
+          },
+          {
+            "area": "Game servers",
+            "text": "Demos are now recorded from CS2's second TV, which has no delay, so servers with a long TV delay no longer run out of memory when a match ends. Viewers still get the delay, and ending a match from the site stops this recording too."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Memory alerts for a match now make clear that it was the match's own server that ran out of memory, not the whole machine."
+          },
+          {
+            "area": "General",
+            "text": "The Noise Suppression switch in voice chat now filters out typing and fan noise on your own computer, so typing no longer opens your mic. It covers voice chat, calls and the match camera's microphone."
+          },
+          {
+            "area": "General",
+            "text": "Removing a picture's background in the image crop dialog and the roster photo editor no longer freezes the page."
+          },
+          {
+            "area": "General",
+            "text": "Search engines now link straight to match pages and news posts. Events shared with friends and personal recaps are kept out of search."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Demos & Replays",
+            "text": "The 2D replay no longer shows a dark circle on Nuke, or shadows from anything else it hides."
+          },
+          {
+            "area": "Studio",
+            "text": "Replays load again on the current CS2 build."
+          },
+          {
+            "area": "Studio",
+            "text": "Casters keep the K/D and starting five of the show's match after it ends, and when many matches are live."
+          },
+          {
+            "area": "Career",
+            "text": "Avatar frames no longer turn off the blur behind the tab strip on profiles."
+          },
+          {
+            "area": "Game servers",
+            "text": "On servers without the CS2 server plugin, a match's round restart delay now takes priority over the server's own config."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-23",
       "summary": "Today's update brings automatic YouTube Shorts for grenade lineups, sharper and smoother replays, and fixes for leagues and tournaments.",
       "sections": {
