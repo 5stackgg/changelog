@@ -2,6 +2,86 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-25",
+      "summary": "Studio instant replays now work without a second GPU server, and phones get clear ways out of full-screen views, the match player and demos.",
+      "sections": {
+        "new": [
+          {
+            "area": "Studio",
+            "text": "Instant replays work without a replay camera or a second GPU server. They are taken from the live picture, using the round's best play that the stream showed, and the producer desk now explains this."
+          },
+          {
+            "area": "Studio",
+            "text": "At a LAN with Direct links on, instant replays now run without a TV delay, and a Direct broadcast no longer waits for the match's TV delay."
+          },
+          {
+            "area": "Studio",
+            "text": "The caster screen can show a match from a tournament the studio isn't part of. It moves to auto-follow's next match at a Break or 5 minutes after the match ends."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "GPU nodes download the game-streamer image before a job needs it and check for a new version every hour. They never download while a match or stream runs on the panel, and only when the disk stays under 80%."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "A GPU node's panel shows the state of its game-streamer image: ready, downloading, not downloaded yet, update pending, or failing with the last error."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "If the image source can't be reached, jobs start from the node's own copy of the game-streamer image. Downloading the licensed image ahead of time needs the updated panel, and without it jobs still download the image themselves."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "The pop-ups for a match moving to veto or going live, and for your turn to veto, now also appear while you watch a replay or demo in the same tab."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "On a phone, the 2D and 3D match player and the demo watch page always show a close button in the top right, including on the \"Rotate your device\" screen. On a touch screen they open in the same tab, so Back returns to the match, and closing a player opened from a shared link takes you to the match page."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "On a phone, the match player's buttons no longer cover the score, and a team call keeps going while you watch a match or demo in the same tab."
+          },
+          {
+            "area": "Studio",
+            "text": "The caster screen's veto shows which side a team chose on each pick."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "The GPU Nodes guide explains how nodes keep the game-streamer image and what happens when its source is unavailable."
+          },
+          {
+            "area": "General",
+            "text": "On a phone, photos, lineup videos and full-window streams always show a clear, easy-to-tap close button in the top right, and Back closes the view first instead of leaving the page."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Matches",
+            "text": "Finishing a match, such as a tournament match, no longer sometimes loses a change made at the same moment to its players' next matches."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "Leaving a demo and quickly opening one again no longer ends or empties the new one."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The hourly highlight cleanup no longer deletes Shorts when storage is well under its limit."
+          },
+          {
+            "area": "Studio",
+            "text": "A replay taken from the live picture now ends before the stream moves away from the player who got the kill."
+          },
+          {
+            "area": "Studio",
+            "text": "Studio home reconnects after an error."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-24",
       "summary": "Today brings a full-screen match screen for casters, faster Studio replays, live changes to freeze time and round restart delay, and a smoother 3D replay.",
       "sections": {
