@@ -2,6 +2,37 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Saturday, December 26, 2026
+
+Today's update makes demo uploads more reliable, fixes layout issues on iPhones and makes the Studio producer desk clearer.
+
+### Demos & Replays
+- **Fixed:** Demos over 2 GB are now accepted after upload. A node also keeps each demo until the panel confirms it has it, and keeps trying to send it for up to an hour.
+- **Fixed:** Demos are no longer uploaded cut off while the game server is still finishing the file. They are also complete sooner after a map ends.
+- **Fixed:** Reparsing a large demo kept in your panel's own storage no longer runs out of time.
+
+### Streams & Highlights
+- **Improved:** Highlight clips from demos linked from elsewhere, such as Valve match links, now show the player's key presses like other highlights.
+
+### Studio
+- **New:** The producer desk shows "Encoding on CPU" next to On air when a show is encoding on the CPU. Once the show is live, the On air menu explains what this means.
+- **Improved:** The player switching button is now called "Observer controls" and is always on the Live desk. Until you can use it, it is grayed out and says why.
+
+### Notifications
+- **Fixed:** Event and league reminders are only sent while events or leagues are switched on.
+
+### Game servers
+- **Fixed:** A CS:GO match waiting for a server no longer holds back CS2 matches. Moving a CS:GO match to a new server only offers nodes that have CS:GO installed and are not updating it.
+- **Fixed:** CS:GO servers keep edited SourceMod configs across restarts and no longer start in developer mode. A plugin file that two plugins share now stays in place as long as either plugin is installed.
+
+### Self-hosting
+- **Fixed:** When the panel fails to start, it now reports the error that stopped it.
+
+### General
+- **Improved:** Each role, including when using an API key, now gets only the data its pages show in the panel. Hidden awards and match demos are only visible to those allowed to see them.
+- **Fixed:** On iPhones, tall pop-ups, the notifications and chat panel, and the floating call panel stay clear of the clock and home bar.
+- **Fixed:** Long links on the Creator Night page stay inside their card.
+
 ## Friday, December 25, 2026
 
 Studio instant replays now work without a second GPU server, and phones get clear ways out of full-screen views, the match player and demos.
@@ -575,31 +606,5 @@ Today brings saved instant replay clips for stream studios, play nights on playe
 - **Improved:** Many pages now appear in one piece instead of shifting as late sections load, including match pages, player pages, the leaderboard, scrims, team pages, news, the Play page and the draft room. Page entrance animations are also quicker.
 - **Fixed:** The loading placeholder now fades out beneath the incoming page instead of briefly covering it with a grey veil.
 - **Fixed:** Several translations are corrected:
-
-## Wednesday, December 9, 2026
-
-Draft rooms gain ping limits and a check-in that reopens the room, and today also brings a batch of map veto fixes and working instant replays on streams.
-
-### Matchmaking
-- **Fixed:** New players now start with a 100 ms ping limit instead of the panel's maximum, so far-away regions no longer count as their matchmaking regions. Players with no working region that close keep the panel's maximum.
-
-### Draft Rooms
-- **New:** Draft rooms can set a max ping, and players above it can't join unless the host invites them. Region pickers show your ping to each region, and the rooms list shows your ping for each room, with Regions and Max ping filters and a Best ping sort.
-- **New:** When someone misses a draft match's one-minute check-in, the match cancels and the room reopens with everyone still in it. Before starting again, the host chooses whether to keep or drop the players who missed check-in.
-
-### Matches
-- **Improved:** On phones, the match's connect card and header now show "Join from your PC" instead of Join Server and the connect command, and the Discord Activity does the same.
-- **Fixed:** The map veto now waits for the region veto to finish, including map bans made in Discord, so matches no longer go live without a region. Discord now shows "Banning regions" or "Banning cities" only when the site does.
-- **Fixed:** Resuming a match that was canceled during its map veto now keeps its region, whether the teams picked it or an organizer set it, so the veto no longer gets stuck.
-- **Fixed:** While the teams are banning cities, organizers can no longer change the match's region, and Select server is hidden.
-- **Fixed:** During a region or city veto, Fix a Problem's "Act for" and "Give more time" now name the team that is on the clock.
-- **Fixed:** The city veto no longer resets the header city or the match status when you sign in. It also stops waiting after 10 seconds if it gets no answer.
-
-### Studio
-- **Fixed:** Instant replays on live streams play again. Replay demos now open and record correctly in CS2, and a replay that CS2 can't load fails right away instead of leaving the desk on "Getting it ready".
-
-### Self-hosting
-- **Improved:** The NVIDIA driver guide now works on Ubuntu 26.04 as well as 22.04 and 24.04. It also adds a check to run before rebooting that the driver will load on the next kernel.
-- **Fixed:** CS2 crashes on GPU nodes no longer fill the node's disk with crash dumps, which could stop the replay camera from running.
 
 Older days are in [entries](entries).
