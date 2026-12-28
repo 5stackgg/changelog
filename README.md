@@ -2,6 +2,28 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Sunday, December 27, 2026
+
+Paused tournaments now hold their matches, lineup links are shorter to share, and self-hosted panels get more dependable node updates.
+
+### Tournaments
+- **Fixed:** Scheduled matches no longer open for check-in while their tournament is paused. When the tournament resumes, teams get the full check-in time from that moment, and a veto that starts late is timed from when it starts.
+
+### Utility
+- **New:** On 5stack.gg, Copy Link and every share button on a public lineup copy its short link. Administrators can see a public lineup's visits by source, such as YouTube, TikTok or Discord, under Technical details.
+- **Fixed:** A flashbang no longer crashes a practice server when the player it hits has already left.
+
+### Game servers
+- **Fixed:** Installing CS:S or CS 1.6 no longer hangs on nodes that were set up before those games were added, and installs already stuck this way start again on their own. An installed CS:S or CS 1.6 now also shows as installed and gets matches on nodes that haven't applied the newer setup.
+
+### Self-hosting
+- **Fixed:** Updates to the node connector, the NVIDIA device plugin and the Studio helpers now reach every running node, even when some or most of your nodes are switched off. A Kubernetes rollout that was already stuck carries on once the update is applied, and running matches are not interrupted.
+
+### General
+- **Improved:** Sliders and the labels next to switches now show the hand cursor, so it is clear they can be pressed.
+- **Fixed:** Files no longer sometimes fail to load in the browser when two pages ask for the same new file at once.
+- **Fixed:** On phones, the floating call window stays on screen after you turn the phone and follows your finger for the whole drag. A call taller than the screen scrolls inside the window, so its handle and close button stay visible.
+
 ## Saturday, December 26, 2026
 
 Today's update makes demo uploads more reliable, fixes layout issues on iPhones and makes the Studio producer desk clearer.
@@ -570,41 +592,5 @@ The broadcast Studio can now follow a tournament on its own, gets CS2 watch chan
 
 ### Moderation & Support
 - **Improved:** Staff can now moderate players at or below their own role, but never themselves, so admins can act on other admins. Reports about players with your own role now appear in your moderation queue, except reports about you, and the moderation guides explain the new rule.
-
-## Thursday, December 10, 2026
-
-Today brings saved instant replay clips for stream studios, play nights on player profiles, and pages that load in one piece across the site.
-
-### Draft Rooms
-- **Improved:** The draft room form now gives Region settings its own step after Game Settings, as match creation does, instead of hiding it in Advanced Settings.
-
-### Matches
-- **Improved:** A finished match's page now shows its score, MVP, team flags and scoreboard stats together, so the page no longer freezes or jumps when you scroll right after opening it. Finished matches also load faster because they skip map veto history they never show.
-
-### Tournaments
-- **Improved:** Stage results and bracket times update faster when a tournament match finishes or a stage changes.
-- **Fixed:** In the award drawer, pressing Save with no name now opens the Award tab and highlights the name field. Before, the button did nothing.
-
-### Studio
-- **New:** The replay camera saves each round's top 3 plays as clips that can air straight away. Replay tiles show whether a play is Ready, Saving or still in progress, along with the clip's length and the killer's picture. Ready plays preview from the saved clip and can be lined up in an Up next row to air in order.
-- **New:** Saved plays join the Break reel, and the replay lower third shows the killer's picture and the clip's length.
-- **New:** Diagonal and Shutters transitions are available. Every wipe now holds the old picture until it covers the frame. The default wipe is now 1 second, and studios using a cut or a 600 ms wipe move to a 1-second wipe.
-- **Improved:** A ready replay loops in Preview until you press Take. Take then airs it from the play's first frame.
-- **Improved:** Replays of recent plays now start almost instantly instead of taking about 8 seconds to load. Replays queued while the camera is idle also wait less often.
-
-### Players & Teams
-- **New:** Play nights group your matches by session on your profile's Matches tab, the Recent Matches card and the hub. Each night shows its record, your stats compared with your usual, highlights, and the people you played with and against. Nights where a team mostly played itself are shown as in-house. The Matches tab now lists only matches inside nights, so canceled and practice matches no longer appear there.
-
-### Discord
-- **Fixed:** The Discord match overview now shows Join Match and the connect string once the match's server is up.
-
-### Game servers
-- **Improved:** The game server node connector has been rebuilt to use less memory and CPU, leaving more room for game servers.
-- **Fixed:** Commands that time out on a node are now stopped completely, so stuck processes no longer pile up.
-
-### General
-- **Improved:** Many pages now appear in one piece instead of shifting as late sections load, including match pages, player pages, the leaderboard, scrims, team pages, news, the Play page and the draft room. Page entrance animations are also quicker.
-- **Fixed:** The loading placeholder now fades out beneath the incoming page instead of briefly covering it with a grey veil.
-- **Fixed:** Several translations are corrected:
 
 Older days are in [entries](entries).
