@@ -2,6 +2,41 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Monday, December 28, 2026
+
+Today's update adds sounds for big pack pulls and sharable item cards, warns admins when Valve match imports stop, and fixes tournament matches that are missing a server region.
+
+### Matches
+- **New:** Admins now get a bell and Discord alert when Valve match imports stop working, and another when they work again. This covers a missing or refused Steam Web API key, a missing or broken import bot login, and several failed imports in a row.
+- **Improved:** Valve match imports recover by themselves when the saved Steam login expires, and imports that waited on the login are retried once it works again. Players are now told when the site's Steam key is the problem instead of being told their own code is wrong.
+
+### Tournaments
+- **Fixed:** A match without a server region, or without an available server, no longer stops a paused tournament from resuming or loses the result that leads to it. The match waits, and organizers get one notice that links to it.
+- **Fixed:** Organizers can now set the region of a tournament match that is waiting for one, from Match Settings in the bracket's menu. Links to a match now open its stage and group and scroll to it.
+
+### Leagues & Events
+- **Fixed:** Captains are now told about suggested times for relegation matches and the answers, and reminded two days before the default time, like for other league matches.
+
+### Streams & Highlights
+- **Fixed:** The key overlay on highlights now starts off each time the highlight player opens, instead of staying on for later visits.
+
+### Studio
+- **Fixed:** Studio feeds no longer drop or reset over and over. They keep playing, follow a match change and recover after a viewer password change.
+
+### Career
+- **New:** When the last card of a pack is a good one, it lands with a bigger sound, and the best pulls get the biggest. A new Big Pulls option in the sound menu of packs, pack battles and upgrades lets you choose Big Hit, The Crowd, Just Cards or Off.
+- **New:** Sharing the address of one of your items now shows its card in chat, and anyone who opens it sees that card. The card does not name the owner.
+- **Improved:** Item cards in the Locker show their market price again. When an item has no listing of its own, the price comes from a similar item and is marked as such.
+- **Improved:** Moving between Locker pages no longer flashes an empty screen, and packs draw faster. Pack names now show only on the pack itself, not in a tooltip.
+- **Fixed:** In a pack battle with worn cards, a StatTrak card no longer shows its back after Skip.
+
+### Self-hosting
+- **Improved:** Updates bring Traefik's latest security releases and a newer certificate manager. Panels still on ingress-nginx are moved to Traefik during the update.
+- **Fixed:** Setup and updates now stop with a clear error when a secret can't be created or saved, for example when the disk is full. Nothing is left half-written, so you can run them again.
+
+### General
+- **Fixed:** The header, Stacks count, friends, live match counts and notifications now recover by themselves after a brief outage instead of staying empty or frozen until a reload.
+
 ## Sunday, December 27, 2026
 
 Paused tournaments now hold their matches, lineup links are shorter to share, and self-hosted panels get more dependable node updates.
@@ -569,28 +604,5 @@ Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament scr
 - **Improved:** The self-hosting page has a new address, and old links redirect to it.
 - **Fixed:** Names with flags, emoji, styled letters or non-Latin scripts now show whole in initials, team tags, shortened names and share pictures, including Thai, Cyrillic, Greek, Georgian, Chinese, Japanese and Korean.
 - **Fixed:** Link previews refresh when a share picture changes.
-
-## Friday, December 11, 2026
-
-The broadcast Studio can now follow a tournament on its own, gets CS2 watch channels and a new scoreboard, and staff can now moderate others with the same role.
-
-### Matches
-- **Fixed:** Opening a match that had a region veto no longer plays the "pick made" sound, even on finished matches.
-
-### Coach
-- **New:** Admin › Overview has a Rokkan Quality section that shows whether each new Rokkan version scored better or worse than the one before. Click a card to see each version's scores and how they changed.
-
-### Streams & Highlights
-- **Improved:** The stream HUD shows the tournament's logo next to its name and stage.
-- **Improved:** Ending or switching a live stream is quicker.
-
-### Studio
-- **New:** Studios can auto-follow a tournament. They show the best match no other studio is showing, with matches in play or about to start first, then the next scheduled one. The desk shows what's up next and explains why if auto-follow stops, and each studio in the studio manager has its own auto-follow switch.
-- **New:** Each Studio gets a lettered Playcast channel that players can watch in CS2 by copying its command. The tournament page lists the channels on its matches, and the match page's TV bar shows the match's channel, which organizers can assign or remove.
-- **New:** The Studio's Scoreboard and Casters scenes now look like the in-game HUD, with team tables, round history and the series' maps. The scoreboard can sit in the centre or along the bottom, with one of the Studio's cameras showing behind it.
-- **Improved:** The Studio scoreboard counts rounds and halves correctly for Wingman and overtime. Its ADR now matches the match stats.
-
-### Moderation & Support
-- **Improved:** Staff can now moderate players at or below their own role, but never themselves, so admins can act on other admins. Reports about players with your own role now appear in your moderation queue, except reports about you, and the moderation guides explain the new rule.
 
 Older days are in [entries](entries).

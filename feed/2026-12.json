@@ -2,6 +2,78 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-28",
+      "summary": "Today's update adds sounds for big pack pulls and sharable item cards, warns admins when Valve match imports stop, and fixes tournament matches that are missing a server region.",
+      "sections": {
+        "new": [
+          {
+            "area": "Matches",
+            "text": "Admins now get a bell and Discord alert when Valve match imports stop working, and another when they work again. This covers a missing or refused Steam Web API key, a missing or broken import bot login, and several failed imports in a row."
+          },
+          {
+            "area": "Career",
+            "text": "When the last card of a pack is a good one, it lands with a bigger sound, and the best pulls get the biggest. A new Big Pulls option in the sound menu of packs, pack battles and upgrades lets you choose Big Hit, The Crowd, Just Cards or Off."
+          },
+          {
+            "area": "Career",
+            "text": "Sharing the address of one of your items now shows its card in chat, and anyone who opens it sees that card. The card does not name the owner."
+          }
+        ],
+        "improved": [
+          {
+            "area": "Matches",
+            "text": "Valve match imports recover by themselves when the saved Steam login expires, and imports that waited on the login are retried once it works again. Players are now told when the site's Steam key is the problem instead of being told their own code is wrong."
+          },
+          {
+            "area": "Career",
+            "text": "Item cards in the Locker show their market price again. When an item has no listing of its own, the price comes from a similar item and is marked as such."
+          },
+          {
+            "area": "Career",
+            "text": "Moving between Locker pages no longer flashes an empty screen, and packs draw faster. Pack names now show only on the pack itself, not in a tooltip."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Updates bring Traefik's latest security releases and a newer certificate manager. Panels still on ingress-nginx are moved to Traefik during the update."
+          }
+        ],
+        "fixed": [
+          {
+            "area": "Tournaments",
+            "text": "A match without a server region, or without an available server, no longer stops a paused tournament from resuming or loses the result that leads to it. The match waits, and organizers get one notice that links to it."
+          },
+          {
+            "area": "Tournaments",
+            "text": "Organizers can now set the region of a tournament match that is waiting for one, from Match Settings in the bracket's menu. Links to a match now open its stage and group and scroll to it."
+          },
+          {
+            "area": "Leagues & Events",
+            "text": "Captains are now told about suggested times for relegation matches and the answers, and reminded two days before the default time, like for other league matches."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "The key overlay on highlights now starts off each time the highlight player opens, instead of staying on for later visits."
+          },
+          {
+            "area": "Studio",
+            "text": "Studio feeds no longer drop or reset over and over. They keep playing, follow a match change and recover after a viewer password change."
+          },
+          {
+            "area": "Career",
+            "text": "In a pack battle with worn cards, a StatTrak card no longer shows its back after Skip."
+          },
+          {
+            "area": "Self-hosting",
+            "text": "Setup and updates now stop with a clear error when a secret can't be created or saved, for example when the disk is full. Nothing is left half-written, so you can run them again."
+          },
+          {
+            "area": "General",
+            "text": "The header, Stacks count, friends, live match counts and notifications now recover by themselves after a brief outage instead of staying empty or frozen until a reload."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-27",
       "summary": "Paused tournaments now hold their matches, lineup links are shorter to share, and self-hosted panels get more dependable node updates.",
       "sections": {
