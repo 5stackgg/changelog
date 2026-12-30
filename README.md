@@ -2,6 +2,51 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Tuesday, December 29, 2026
+
+Today brings a single Replay button and a phone-friendly HQ timeline, a sharper auto director for delayed streams, server chat and per-game seasons for CS:GO servers, and consistent team colors across the site.
+
+### Matches
+- **New:** Organizers can pick the game when they create a match. In ranked CS:GO matches, players are put on the side the panel assigns them.
+
+### Demos & Replays
+- **New:** The match page has one Replay button at the top. With several maps it asks which one, showing map pictures with their score. The 2D and 3D buttons are gone from the map cards, and the button that plays the demo in CS2 stays.
+- **New:** The replay player has a map switch next to 2D, 3D and HQ. Switching maps keeps your current view, including HQ.
+- **New:** On phones held upright, the HQ timeline shows every kill and grenade as a thin colored mark. While your finger is on it, a large timeline opens above it with kills and grenades on separate lines and what happened at that moment. Tapping a kill still jumps to two seconds before it.
+- **Improved:** In HQ the mouse pointer only shows while it moves, even when paused, and becomes a grab hand in the free camera.
+- **Fixed:** The armor shield is now wide enough to show 100, and HQ no longer uses more and more memory as rounds go by.
+
+### Streams & Highlights
+- **New:** On delayed streams, the auto director now reaches a fight before the kill without knowing who wins. It only cuts when both players can see each other, so ambushes stay a surprise, and it never swaps between the two players mid-fight.
+
+### Stats & Leaderboards
+- **New:** Leaderboards, server overviews and season podiums are kept separately for each game. Recalculating a season that already has awards can change its results.
+- **Improved:** The guides now explain Fairer Starting ELO: where new players start, placement matches and how many they take, and the soft reset at the start of a season.
+
+### Players & Teams
+- **Improved:** Team invites now show a message when an invite is sent or explain why it was refused. Pending invites are listed under the starting five, and the Invite button stays on the team page when the five are full.
+
+### Notifications
+- **New:** When a team or tournament team invite is declined, the sender is notified once. Declined invites are listed by name in the notification settings.
+
+### Moderation & Support
+- **New:** Chat moderators can select several messages and delete them at once, or delete everything one player wrote in that chat.
+- **Improved:** Each staff member now reads and clears alerts for themselves. An alert closes for everyone once all staff have handled it, or after 14 days.
+
+### Game servers
+- **New:** A server's page has a Chat tab that shows the server's live chat, including team chat, with a field to write back. Anyone who can open the server's console can see it.
+- **New:** A CS:GO server can use its own Steam game server token instead of the panel's. The token can be saved and deleted but is never shown again.
+- **New:** Admins can turn off Valve's server guidelines on the page of a CS:GO plugin that needs this, with a warning about token bans. The setting applies to every CS:GO server that uses the plugin.
+- **Fixed:** CS:GO servers no longer crash on map change.
+- **Fixed:** Nodes with an older port range can again run more than one on-demand server at a time, because matches now find all of their free servers.
+
+### Self-hosting
+- **Improved:** The Nginx and Cloudflare Tunnel guides now pass the host name to the panel, which some plugins need to avoid a 421 error. The panel also warns when a plugin needs this.
+- **Fixed:** Panel updates no longer delete the team voice recorded for a map in progress. Recordings are still deleted after a day. Installing this update restarts streaming once: live streams, cameras and voice drop for a few seconds, and the voice of a map being played during the update is lost.
+
+### General
+- **Improved:** Colors are consistent across the site. CT and T use one blue and one orange everywhere, which also applies to drafts and charts, and blue-tinted greys are now neutral. Status colors use one green and one red.
+
 ## Monday, December 28, 2026
 
 Today's update adds sounds for big pack pulls and sharable item cards, warns admins when Valve match imports stop, and fixes tournament matches that are missing a server region.
@@ -514,95 +559,5 @@ Today adds recorded team calls with captions in the 2D replay, smoother stream r
 
 ### General
 - **Fixed:** Player names in any script now draw correctly on share and recap link pictures instead of as boxes, including Hindi, Arabic, Urdu, Hebrew, Korean, Chinese, Japanese, Thai and accented letters. Long names no longer run into the flag.
-
-## Monday, December 14, 2026
-
-Today adds LAN ELO beside matchmaking ELO, team voice recordings, tournament screens for Studio, and many fixes to tournaments and match settings.
-
-### Draft Rooms
-- **Fixed:** A draft room's veto is no longer canceled a minute after check-in opens.
-
-### Matches
-- **New:** Matches, tournaments and league seasons can choose who starts the veto: Random, Higher seed, Higher ELO, Team 1 or Team 2. The same team opens the region and map veto, and the choice also shows in the region settings when only the region veto is on.
-- **New:** Max Rounds has a Custom option for any number from 1 to 30, in match settings, draft rooms and tournaments.
-- **New:** Set Match Winner, Cancel Match, and Set Map Winner when it decides the match now ask a second time while people are still playing.
-- **New:** A match page shows Finished, the final score and the winner as soon as a series is decided. A strip below lists what is still on the way, such as rating, stats, replay and highlights.
-- **Improved:** Every organizer of a match, including a tournament's own organizers, can use Force Ready once the map is in warmup.
-- **Improved:** Picking a match winner on the site while a map is being played now ends the game on the server with its end screen. Servers on an older plugin keep playing as before.
-- **Fixed:** The region veto now runs when maps are picked by hand or Map Veto is off, so these matches no longer go live without a region. A resumed match picks up its city bans where they stopped.
-- **Fixed:** A map cut short by a forfeit or a tie now finishes on dedicated and rented servers too. Its demo is kept on dedicated servers that run on a node.
-- **Fixed:** Match, draft room, bracket, stage and tournament settings keep the saved region and maps, and Discard restores everything. Settings that load late no longer show the Save bar, and the team picker keeps showing the picked team.
-- **Fixed:** Matches and draft rooms on an older map pool show that pool's maps, and re-hosted draft rooms keep their custom maps.
-
-### Tournaments
-- **New:** Organizers can drag teams to swap them on a drawn elimination bracket until the tournament starts. Captains are told when a move clears the match time they had agreed.
-- **New:** Round robin stages with two or more groups can split seeds In Order or in a Snake. New stages start on Snake.
-- **New:** New Swiss stages play their advancement and elimination matches as best of 3 when the map pool has three or more maps.
-- **Improved:** Swiss stages now pair, rank and seed teams by Valve's Major rules, and a Swiss can finish with any number of teams.
-- **Fixed:** A Swiss or round robin that follows a group stage now takes the best teams from its results, not the original seeds.
-- **Fixed:** Any stage type can follow an elimination stage, and the next stage fills correctly, including teams with byes. Winners going into a double elimination no longer land in its losers bracket.
-- **Fixed:** Matches can no longer be scheduled or reopened before the tournament starts. Moving the start also moves round 1 and open no-show deadlines.
-- **Fixed:** Captains can propose times when the tournament start is weeks away, and the schedule dialog shows why a time was refused.
-- **Fixed:** The Seed box hides once the bracket is drawn, and the tournament wizard keeps custom maps after the match type changes.
-
-### Leagues & Events
-- **Improved:** Awarding a forfeit win on a league season page now asks first and names both teams.
-
-### Coach
-- **New:** Ask Rokkan can read what your own team said in a map's voice transcripts. Match reviews never use them.
-
-### Demos & Replays
-- **New:** Players can hear what their team said in demos that carry voice, such as FACEIT demos, and read a transcript on request.
-- **New:** A match can record its teams' voice call while a map is being played. Each lineup can listen back and read a transcript, and can upload its own recording lined up with the demo. Players can opt out or delete their own recordings, and everything is deleted after 30 days.
-- **New:** Administrators can turn on recording of in-game voice on the panel's own servers, kept with the replay for 30 days. Each player hears only their own team.
-- **New:** Administrators choose which role can download FACEIT demos under Settings › Application › Demos. A match's own players and coaches can always download them.
-- **Improved:** Voice in the replay now jumps to the right spot in every browser, including Safari. Existing voice files are converted automatically.
-- **Fixed:** A call that is being recorded no longer says it isn't.
-
-### Streams & Highlights
-- **Improved:** The player chip on highlight clips now draws in about 2 seconds instead of 27. Emoji in names now show in a single color.
-- **Fixed:** HUD digits roll straight to the new value. Teams without a tag no longer all show as TEA.
-
-### Studio
-- **New:** Studio can put a running tournament on screen with Bracket, Standings, Results, Teams and Rotation scenes. Each scene is only offered when it has something to show.
-- **New:** End show now also deletes the studio, and off-air studios can be deleted from the Studios list and the desk.
-- **Improved:** Studios whose show ended more than a day ago and whose match or tournament is over are cleared with this update, and can't be restored.
-- **Improved:** Studio and the GPU node panel show the current boot step and offer Skip shaders while a stream starts.
-- **Improved:** The lines behind Studio's full-screen scenes no longer move, so text is easier to read.
-- **Fixed:** Auto replay no longer occasionally skips a round's play.
-
-### Stats & Leaderboards
-- **New:** LAN matches now have their own LAN ELO, shown beside matchmaking ELO on profiles, LAN rosters, the ELO hover card and a LAN season podium. Seasons choose where each rating starts, and new seasons start matchmaking ELO at the bottom of the tier a player finished in.
-- **New:** On panels with LAN ELO, the leaderboard has an Online / LAN switch that flips every board.
-- **Fixed:** Profiles show LAN ELO only for players who play on LAN.
-- **Fixed:** The last season's peak label on the profile chart sits above its dot.
-- **Fixed:** The leaderboard's tab strip no longer fades after picking the last tab.
-
-### Players & Teams
-- **New:** Teammates from even one match in a session now get their own group under your team's name.
-- **Fixed:** A session only lists people from matches that were played to an end.
-- **Fixed:** Picking an opponent in the team page's veto simulator now loads their veto history.
-
-### Discord
-- **Improved:** On Community Edition panels, the Discord bot and Activity now offer rooms and 10-Mans instead of a queue. The Activity lists open rooms from any voice channel, the #play board shows open rooms, and scrim posts are taken down.
-
-### Notifications
-- **Fixed:** Links in Rokkan's and the Steam bot's messages no longer show a site banner under the message.
-
-### Game servers
-- **Improved:** New game server nodes start in the LAN region. Move nodes your players reach over the internet to an online region so their matches count for matchmaking ELO.
-
-### Self-hosting
-- **New:** A guide for running game server and GPU nodes in Proxmox LXC containers. The join command now prints the correct container lines and links to it.
-- **Improved:** Deploying the Backblaze, Playcast or stream worker to Cloudflare now uses the panel's Cloudflare key when it can. Otherwise it prints a single sign-in link, with no menus or questions.
-- **Improved:** The Backblaze proxy moves to version 3, and downloads of uploaded demos through it now need a link the panel signs. The panel asks you to deploy the worker again; update the panel first.
-
-### General
-- **Improved:** Upcoming match times show the day and time instead of "in 4 days," and hovering shows the time zone. Date pickers follow your language and first day of the week.
-- **Improved:** Site updates no longer reload open pages or briefly fail requests. Older tabs get the New version notice within seconds, and a page opened during an update recovers on refresh.
-- **Improved:** The welcome page's Live now row fills up with recent matches. Its veto demo plays faster, through every ban, on repeat.
-- **Improved:** The self-hosting page has a new address, and old links redirect to it.
-- **Fixed:** Names with flags, emoji, styled letters or non-Latin scripts now show whole in initials, team tags, shortened names and share pictures, including Thai, Cyrillic, Greek, Georgian, Chinese, Japanese and Korean.
-- **Fixed:** Link previews refresh when a share picture changes.
 
 Older days are in [entries](entries).
