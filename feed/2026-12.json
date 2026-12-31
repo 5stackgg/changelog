@@ -2,6 +2,49 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-30",
+      "summary": "Today adds server plugins for older Counter-Strike games, makes replays more reliable and keeps placement ratings hidden everywhere.",
+      "sections": {
+        "new": [
+          {
+            "area": "Game servers",
+            "text": "The plugin directory now lists plugins for CS:GO, CS:S and CS 1.6, starting with twelve: Deathmatch, Surf and map vote for each game, plus Retakes, Arena and Inventory Simulator for CS:GO. Inventory Simulator requires turning off the server guidelines and can get a server's login token banned by Valve, and its entry warns about this."
+          }
+        ],
+        "improved": [],
+        "fixed": [
+          {
+            "area": "Demos & Replays",
+            "text": "The HQ replay is now offered only on maps that support it, so workshop maps such as most Duel and Wingman maps no longer end in \"This replay could not be loaded\". New maps get HQ automatically once their files are published."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "The HQ replay now shows how many spare magazines each player has next to their bullets. Rounds stored before this change look the same as before until they are processed again."
+          },
+          {
+            "area": "Demos & Replays",
+            "text": "A replay that is already open stays on screen when reloading it fails, for example during a short loss of internet, and tries again on the next update."
+          },
+          {
+            "area": "Streams & Highlights",
+            "text": "Search engines now show a highlight clip's own page, with its title and video. People and link previews in apps like Discord still open the clip in 5Stack as before."
+          },
+          {
+            "area": "Stats & Leaderboards",
+            "text": "A player's rating now stays hidden everywhere while they are in placement. Draft rooms, nights and the Discord Activity show their placement status instead, and room and team averages count only the ratings that are shown."
+          },
+          {
+            "area": "Moderation & Support",
+            "text": "FACEIT ban checks now wait and try again when FACEIT is handling too many requests, so every player is actually checked."
+          },
+          {
+            "area": "General",
+            "text": "The demo draft on the welcome page no longer breaks when it starts over with only the captains."
+          }
+        ]
+      }
+    },
+    {
       "date": "2026-12-29",
       "summary": "Today brings a single Replay button and a phone-friendly HQ timeline, a sharper auto director for delayed streams, server chat and per-game seasons for CS:GO servers, and consistent team colors across the site.",
       "sections": {
