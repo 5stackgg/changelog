@@ -2,6 +2,13 @@
 
 What changed in 5Stack each day: new features, improvements and fixes across the web app, game servers and self-hosted panels, grouped by the section of 5Stack they touch. Each entry is written automatically from that day's merged changes (US Eastern time).
 
+## Thursday, December 31, 2026
+
+Items in the Locker now move smoothly from picture to 3D model.
+
+### Career
+- **Improved:** In the Locker, an item's 3D model now grows smoothly out of its picture instead of appearing all at once. Where the picture shows a different pose, such as gloves, agents or stickers, it fades over to the model, and the final view is unchanged.
+
 ## Wednesday, December 30, 2026
 
 Today adds server plugins for older Counter-Strike games, makes replays more reliable and keeps placement ratings hidden everywhere.
@@ -508,31 +515,5 @@ Today's update brings matches on servers without the 5Stack plugin, themes and s
 - **Improved:** The FAQ and Terms now fit Community Edition panels. The Getting Around guide now matches the current navigation.
 - **Fixed:** Flipping a switch on the Matchmaking, Events, News, Streaming or Highlights settings no longer throws away edits you haven't saved, and Discard returns to the current saved values.
 - **Fixed:** Staff with fewer than three admin pages no longer see a pin star that did nothing.
-
-## Wednesday, December 16, 2026
-
-Today adds a larger speech model for match voice, evens out voice volume in demos, and fixes several issues in live streams, Studio and notifications.
-
-### Demos & Replays
-- **New:** Turning voice into text can now use the Whisper Large v3 speech model. The model picker checks each model against the machine it would actually run on, including a GPU.
-- **New:** Administrators can re-read a match's voice from its demos and rewrite the text, including for matches that were never read. Voice that players deleted does not come back.
-- **Improved:** Every player's voice in a demo now plays at the same loudness, so a quiet microphone is no longer drowned out by a loud one.
-- **Improved:** The "Turn voice into text" setting now says each model needs RAM. When a model would run on a GPU, it also shows the graphics memory needed and how much the card has free.
-- **Improved:** When captions aren't available, the replay's voice bar says why. They may still be in progress, they may have failed, or nothing said could be made out. Captions switch on by themselves when they arrive.
-- **Improved:** Turning voice into text recognizes more Nuke callouts, such as Marshmallow, Main, Red, Crane, Catwalk, top Hut, top Mini and under Heaven.
-
-### Streams & Highlights
-- **Improved:** The Live stream latency help text now explains that streams on a TV delay never go below 1000 ms.
-- **Fixed:** The live game camera on a TV delay now holds up much better on lossy connections, with far fewer broken frames.
-- **Fixed:** Live streams and highlight clips no longer briefly fall about 50 to 100 ms behind the sound and then jump forward.
-- **Fixed:** Teams without a logo now show their initials on the stream HUD, such as T1 and T2 instead of T for both. Custom HUDs and the HUD guide's example follow the same rule.
-
-### Studio
-- **Improved:** Studio shows can now use an AMD GPU on nodes without AppArmor, such as a Debian container on Proxmox. The AMD GPU guide has been updated to match.
-- **Fixed:** Starting a show next to a game already streaming from an AMD GPU node now shares that GPU. Before, the show ran on the CPU or failed to start.
-- **Fixed:** When a Studio show can't start on an AMD GPU node, it now ends properly and releases the game and GPU it was holding.
-
-### Notifications
-- **Fixed:** A new article now appears and counts only once in the notification bell and in the phone app's icon badge.
 
 Older days are in [entries](entries).

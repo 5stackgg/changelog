@@ -2,6 +2,20 @@
   "month": "2026-12",
   "days": [
     {
+      "date": "2026-12-31",
+      "summary": "Items in the Locker now move smoothly from picture to 3D model.",
+      "sections": {
+        "new": [],
+        "improved": [
+          {
+            "area": "Career",
+            "text": "In the Locker, an item's 3D model now grows smoothly out of its picture instead of appearing all at once. Where the picture shows a different pose, such as gloves, agents or stickers, it fades over to the model, and the final view is unchanged."
+          }
+        ],
+        "fixed": []
+      }
+    },
+    {
       "date": "2026-12-30",
       "summary": "Today adds server plugins for older Counter-Strike games, makes replays more reliable and keeps placement ratings hidden everywhere.",
       "sections": {
